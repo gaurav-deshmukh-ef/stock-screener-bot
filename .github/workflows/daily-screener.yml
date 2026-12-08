@@ -29,6 +29,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          ENABLE_US_MARKET: "true"
           MIN_SCORE: "7"
           MIN_CHECKLIST: "10"
           MAX_STOCKS: "30"
