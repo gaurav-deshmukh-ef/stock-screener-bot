@@ -19,7 +19,7 @@ def analyse(company_name: str, symbol: str, screener_text: str) -> tuple[str, di
                                     screener_data=screener_text)
     msg = _client.messages.create(
         model=MODEL,
-        max_tokens=8000,
+        max_tokens=16000,
         system=SYSTEM,
         messages=[{"role": "user", "content": prompt}],
     )
