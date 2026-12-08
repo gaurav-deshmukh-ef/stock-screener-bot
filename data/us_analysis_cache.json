@@ -764,5 +764,56 @@
       "one_line": "High-quality, cash-generative P&C insurer with record earnings and strong coverage; slowing growth and sub-15% ROE temper an otherwise solid long-term profile."
     },
     "report_file": "reports/us/CB.md"
+  },
+  "AMZN": {
+    "date": "2026-12-08T20:02:08.432636",
+    "summary": {
+      "symbol": "AMZN",
+      "score": 8,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2817146.7,
+      "roce_latest": 9.49,
+      "roe_latest": 18.89,
+      "debt_to_equity_latest": 0.37,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY25 FCF fell to $7.7B on $131.8B capex; Yahoo trailing FCF -$34.7B",
+        "FY25 pretax income includes $15.3B securities gains (~15.7%)",
+        "Asset turnover declined from 1.11 to 0.88 over FY22-FY25",
+        "Current ratio ~1.05 and $87.3B lease obligations",
+        "Equity inflated by ~$28.2B unrealized gains/OCI",
+        "Yahoo trailing ratios (ROE, ROA, P/E, P/B, D/E, earnings growth) inconsistent with financial statements"
+      ],
+      "one_line": "High-quality, cash-generative compounder with expanding margins, but the heavy capex cycle, falling asset turnover and non-operating gains in earnings warrant monitoring."
+    },
+    "report_file": "reports/us/AMZN.md"
+  },
+  "BRO": {
+    "date": "2026-12-08T20:03:21.259432",
+    "summary": {
+      "symbol": "BRO",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 25228.5,
+      "roce_latest": 3.51,
+      "roe_latest": 8.4,
+      "debt_to_equity_latest": 0.63,
+      "pledge_pct": null,
+      "red_flags": [
+        "Total debt up 95% to $7.9B after large 2025 acquisition",
+        "Tangible book value -$7.45B; goodwill and intangibles about 67% of assets",
+        "ROE fell from 15.5% to 8.4% after equity doubled",
+        "Interest coverage fell to 4.9x",
+        "Share count up about 17.5%, diluting per-share earnings",
+        "Net income growth slowed to 6.1% vs revenue growth 22.5%",
+        "Yahoo data inconsistencies (ratio units, trailing FCF and growth vs statements)"
+      ],
+      "one_line": "High-margin, cash-generative broker with strong FCF compounding, but the debt- and equity-funded 2025 acquisition has diluted returns and raised leverage and integration risk."
+    },
+    "report_file": "reports/us/BRO.md"
   }
 }
