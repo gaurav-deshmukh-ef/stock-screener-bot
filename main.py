@@ -170,10 +170,11 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
         s = r["summary"]
         entry = picks_history.get(key, {"market": market, "symbol": sym,
                                         "first_picked": today, "pick_count": 0})
+        already_today = entry.get("last_picked") == today
         entry.update({
             "name": _name_from_report(r.get("report", ""), sym) or entry.get("name", sym),
             "last_picked": today,
-            "pick_count": entry.get("pick_count", 0) + 1,
+            "pick_count": entry.get("pick_count", 0) + (0 if already_today else 1),
             "score": s.get("score"),
             "suitable_for": s.get("suitable_for"),
             "one_line": s.get("one_line", ""),
