@@ -36,7 +36,7 @@ notify.py          Step 4  Telegram (recommended) / SMTP e-mail / Twilio WhatsAp
 
 ## Tuning (env vars)
 `MIN_SCORE` (7) · `MIN_CHECKLIST` (10 of 15) · `MIN_MCAP_CR` (0) ·
-`MAX_STOCKS` (30, cost guard) · `CACHE_DAYS` (30 – re-analyse a stock at most monthly) ·
+`MAX_STOCKS` (30, cost guard) · `CACHE_DAYS` (365 – a stock's report is reused for a year, then re-analysed and replaced) ·
 `CLAUDE_MODEL` (claude-sonnet-5-5; use claude-opus-5-5 for deeper reports).
 
 ## Known data limits

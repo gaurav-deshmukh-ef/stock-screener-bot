@@ -32,6 +32,7 @@ jobs:
           MIN_SCORE: "7"
           MIN_CHECKLIST: "10"
           MAX_STOCKS: "30"
+          CACHE_DAYS: "365"
         run: python main.py
       - name: Save reports and cache
         run: |
