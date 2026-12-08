@@ -619,5 +619,58 @@
       "one_line": "Fast-scaling deposit franchise with strong FII interest, but sub-5% ROE and volatile earnings make 1.46x book valuation demanding; suited to medium-term tracking of profitability improvement."
     },
     "report_file": "reports/IDFCFIRSTB.md"
+  },
+  "TVSSRICHAK": {
+    "date": "2026-12-08T13:25:15.534680",
+    "summary": {
+      "symbol": "TVSSRICHAK",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 3405,
+      "roce_latest": 7.85,
+      "roe_latest": 5.87,
+      "debt_to_equity_latest": 0.64,
+      "pledge_pct": null,
+      "red_flags": [
+        "ROCE fell from 32% (FY17) to 8% (FY26)",
+        "Net profit below FY17 level despite 86% higher sales",
+        "FY25 interest coverage only 1.6x and EPS Rs 26.92",
+        "Negative CFO in FY22; CFO < net profit in 3 of 10 years",
+        "Borrowings up from Rs 208 Cr (FY21) to Rs 767 Cr (FY26)",
+        "Promoter pledge data not available",
+        "Supplied FCF for FY23-26 inconsistent with capex implied by fixed assets",
+        "FII holding only ~1%; P/BV 2.7x vs ROE ~6%"
+      ],
+      "one_line": "Steady sales growth, low leverage and improving cash conversion are offset by a decade of eroding margins and returns (ROCE 32% to 8%, ROE ~6%) at a 2.7x P/BV, so it needs a visible profitability recovery and pledge verification."
+    },
+    "report_file": "reports/TVSSRICHAK.md"
+  },
+  "WINDLAS": {
+    "date": "2026-12-08T13:26:17.887115",
+    "summary": {
+      "symbol": "WINDLAS",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2018,
+      "roce_latest": 15.9,
+      "roe_latest": 12.2,
+      "debt_to_equity_latest": 0.06,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY19 profit inflated by \u20b954 Cr other income; FY21 other income negative \u20b919 Cr",
+        "Weak CFO vs profit in FY21-22 (CFO/EBITDA 33-34%)",
+        "Debtor days rose to 92 in FY26; negative CCC relies on 156 payable days",
+        "OPM stuck at ~12% and ROE below 15%",
+        "FII holding only 0.60% (Mar 2026)",
+        "Promoter pledge data not available; needs verification",
+        "Valuation rich at 30.4x P/E"
+      ],
+      "one_line": "Near-debt-free CDMO with ~16% revenue CAGR, improving cash conversion and ~16% ROCE, but thin margins, ~12% ROE, uneven earnings history and a 30x P/E cap the upside; pledge status unverified."
+    },
+    "report_file": "reports/WINDLAS.md"
   }
 }
