@@ -30,6 +30,7 @@ ROOT = Path(__file__).parent
 CACHE_FILE = ROOT / "data" / "analysis_cache.json"
 REPORT_DIR = ROOT / "reports"            # one file per stock: reports/<SYMBOL>.md (overwritten on refresh)
 OUTPUT_DIR = ROOT / "output"             # today's shortlist + summary (not committed)
+DOCS_DIR   = ROOT / "docs"              # static site published via GitHub Pages
 MODEL_NAME = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 
 
@@ -77,6 +78,56 @@ def passes(summary: dict) -> bool:
     if MIN_MCAP_CR and (summary.get("market_cap_cr") or 0) < MIN_MCAP_CR:
         ok = False
     return ok
+
+
+def _name_from_report(report_md: str, sym: str) -> str:
+    m = re.search(r"\*\*Company Name:\*\*\s*(.+?)(?:\s*\(NSE|\n|$)", report_md)
+    return m.group(1).strip() if m else sym
+
+
+def generate_site(screened: list, results: list, cache: dict) -> None:
+    DOCS_DIR.mkdir(exist_ok=True)
+
+    # Build {sym: {name, report_md}} from today's results first, then fill from cache files
+    lookup: dict = {}
+    for r in results:
+        md = r.get("report", "")
+        lookup[r["symbol"]] = {"name": _name_from_report(md, r["symbol"]), "report_md": md}
+    for sym, entry in cache.items():
+        if sym not in lookup:
+            rf = entry.get("report_file")
+            md = (ROOT / rf).read_text(encoding="utf-8") if rf and (ROOT / rf).exists() else ""
+            lookup[sym] = {"name": _name_from_report(md, sym), "report_md": md}
+
+    def _row(sym: str, s: dict, extra: dict | None = None) -> dict:
+        info = lookup.get(sym, {})
+        d = {"symbol": sym, "name": info.get("name", sym),
+             "score": s.get("score"), "suitable_for": s.get("suitable_for"),
+             "checklist_passed": s.get("checklist_passed"),
+             "checklist_total_applicable": s.get("checklist_total_applicable", 15),
+             "one_line": s.get("one_line", ""), "report_md": info.get("report_md", "")}
+        if extra:
+            d.update(extra)
+        return d
+
+    run_results = [
+        _row(r["symbol"], r["summary"],
+             {"pass": r["pass"], "analysed_on": r["analysed_on"], "cached": r.get("cached", False)})
+        for r in sorted(results, key=lambda x: -(x["summary"].get("score") or 0))
+    ]
+    fundamentals = [
+        _row(sym, entry["summary"], {"date": entry["date"][:10]})
+        for sym, entry in sorted(cache.items(), key=lambda x: x[1]["date"], reverse=True)
+    ]
+
+    site_data = {
+        "generated_at": datetime.now().isoformat(),
+        "runs": [{"screen_name": "Minervini Trend Template", "date": date.today().isoformat(),
+                  "screened_count": len(screened), "results": run_results}],
+        "fundamentals": fundamentals,
+    }
+    (DOCS_DIR / "site_data.json").write_text(json.dumps(site_data, ensure_ascii=False), encoding="utf-8")
+    print(f"Site data → docs/site_data.json ({len(fundamentals)} stocks)")
 
 
 def build_messages(screened: list, results: list, errors: list,
@@ -181,6 +232,8 @@ def main(dry_run: bool = False) -> None:
     bundle.write_text(f"# {subject}\n\n" + "\n\n---\n\n".join(
         r["report"] for r in picks) if picks else plain_msg)
     (OUTPUT_DIR / "summary.txt").write_text(plain_msg, encoding="utf-8")
+
+    generate_site(screened, results, cache)
 
     from notify import broadcast
     broadcast(subject, html_msg, plain_msg, bundle if picks else None)
