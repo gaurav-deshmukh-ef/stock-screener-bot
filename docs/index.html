@@ -64,6 +64,17 @@
 
 <!-- Picks -->
 <div id="page-picks" class="max-w-6xl mx-auto px-4 py-6 hidden">
+  <div class="flex flex-wrap gap-3 mb-5">
+    <input id="picks-search" type="text" placeholder="Search by symbol or company name…"
+      oninput="filterPicks()"
+      class="flex-1 min-w-[200px] px-4 py-2 border border-slate-300 rounded-lg bg-white shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm">
+    <select id="picks-market" onchange="filterPicks()"
+      class="px-3 py-2 border border-slate-300 rounded-lg bg-white shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <option value="IN" selected>🇮🇳 India</option>
+      <option value="">All Markets</option>
+      <option value="US">🇺🇸 US</option>
+    </select>
+  </div>
   <div id="picks-container">
     <p class="text-slate-400 italic">Loading…</p>
   </div>
@@ -238,19 +249,38 @@ function displayFund(list) {
 
 // ── picks ─────────────────────────────────────────────────────────────────────
 
+let allPicks = [];
+
 function renderPicks(data) {
-  const picks = data.picks || [];
-  const el = document.getElementById('picks-container');
-  if (!picks.length) {
-    el.innerHTML = '<p class="text-slate-400 italic">No picks yet — stocks appear here after they pass the daily screen.</p>';
-    return;
-  }
-  const rows = picks.map(p => {
+  allPicks = data.picks || [];
+  allPicks.forEach(p => {
     const key = p.key || ((p.market || 'IN') + ':' + p.symbol);
     rptStore[key] = {name: p.name, report_md: p.report_md || ''};
+  });
+  filterPicks();
+}
+
+function filterPicks() {
+  const q = document.getElementById('picks-search').value.toLowerCase();
+  const mkt = document.getElementById('picks-market').value;
+  displayPicks(allPicks.filter(p =>
+    (!mkt || (p.market || 'IN') === mkt) &&
+    (!q || p.symbol.toLowerCase().includes(q) || (p.name||'').toLowerCase().includes(q))
+  ));
+}
+
+function displayPicks(list) {
+  const el = document.getElementById('picks-container');
+  if (!list.length) {
+    el.innerHTML = '<p class="text-slate-400 italic">No matching picks.</p>';
+    return;
+  }
+  const rows = list.map(p => {
+    const key = p.key || ((p.market || 'IN') + ':' + p.symbol);
     const rsiVal = p.rsi != null ? p.rsi : null;
     const rsiCls = rsiVal == null ? 'text-slate-300'
-      : rsiVal >= 60 ? 'text-green-600 font-semibold' : 'text-red-500 font-semibold';
+      : rsiVal >= 60 ? 'text-green-600 font-semibold'
+      : rsiVal <= 40 ? 'text-red-500 font-semibold' : 'text-slate-600';
     const macdCell = p.macd_bullish != null
       ? (p.macd_bullish
           ? '<span class="text-green-600 font-semibold text-xs">✅ Bullish</span>'

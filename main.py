@@ -207,6 +207,7 @@ def generate_site(screened_in: list, results_in: list, cache_in: dict,
              "results": run_in}]
     fundamentals = fund_in
 
+    lookup_us: dict = {}
     if results_us is not None and cache_us is not None:
         lookup_us = _build_lookup(results_us, cache_us, us=True)
         run_us, fund_us = _make_rows(results_us, cache_us, lookup_us, "US")
@@ -215,8 +216,11 @@ def generate_site(screened_in: list, results_in: list, cache_in: dict,
                      "screened_count": len(screened_us or []), "results": run_us})
         fundamentals = fundamentals + fund_us
 
+    rpt_lookup = {f"IN:{sym}": info.get("report_md", "") for sym, info in lookup_in.items()}
+    rpt_lookup.update({f"US:{sym}": info.get("report_md", "") for sym, info in lookup_us.items()})
     picks = sorted(
-        [{"key": k, **v} for k, v in (picks_history or {}).items()],
+        [{"key": k, "report_md": rpt_lookup.get(k, ""), **v}
+         for k, v in (picks_history or {}).items()],
         key=lambda x: x.get("last_picked", ""), reverse=True,
     )
     site_data = {"generated_at": datetime.now().isoformat(), "runs": runs,
