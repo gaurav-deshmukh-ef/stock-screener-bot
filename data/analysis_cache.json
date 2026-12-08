@@ -276,5 +276,159 @@
       "one_line": ""
     },
     "report_file": "reports/IDFCFIRSTB.md"
+  },
+  "POWERINDIA": {
+    "date": "2026-12-08T10:14:26.924676",
+    "summary": {
+      "symbol": "POWERINDIA",
+      "score": 8,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 29,
+      "roe_latest": 19.1,
+      "debt_to_equity_latest": 0.02,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available",
+        "Valuation data (market cap, P/E, P/BV) not available",
+        "Duplicate-looking cash flow values for Dec-21 and Mar-22",
+        "Asset turnover declining from 0.94x to 0.68x",
+        "OPM of 15.6% only recently expanded; sustainability unproven",
+        "Heavy dependence on Other Liabilities for funding"
+      ],
+      "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven."
+    },
+    "report_file": "reports/POWERINDIA.md"
+  },
+  "GVT&D": {
+    "date": "2026-12-08T10:15:38.248325",
+    "summary": {
+      "symbol": "GVT&D",
+      "score": 7.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 12,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 108284,
+      "roce_latest": 77.4,
+      "roe_latest": 57.4,
+      "debt_to_equity_latest": 0.01,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "Premium valuation: P/E 73.1x, P/BV ~32.8x",
+        "OPM of 27-28% is only about 3 years old; history is loss-prone (FY20, FY22, FY23)",
+        "Cash conversion cycle worsened versus FY17 (90 vs -58 days)",
+        "Large and growing Other Liabilities (Rs 5,367 Cr) support operating cash flow",
+        "Promoter stake cut from 75% to 51% in FY25, reason not in data"
+      ],
+      "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety."
+    },
+    "report_file": "reports/GVT&D.md"
+  },
+  "NEPHROPLUS": {
+    "date": "2026-12-08T10:16:44.370348",
+    "summary": {
+      "symbol": "NEPHROPLUS",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 6814,
+      "roce_latest": 15.3,
+      "roe_latest": 8.83,
+      "debt_to_equity_latest": 0.13,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 63.85% to 58.32% in six months",
+        "Promoter pledge data not available",
+        "High debtor days (116-132 days)",
+        "FY26 interest of Rs 60 Cr unexplained vs low year-end borrowings",
+        "Rich valuation: P/E 53.2x vs ROE 8.83%",
+        "Profitable track record only since FY24",
+        "Only FY21-FY26 data supplied; 10-year history incomplete"
+      ],
+      "one_line": "Fast-growing, de-leveraged dialysis operator with improving margins and cash flows, but 53x P/E, 8.8% ROE, high receivable days and promoter dilution warrant caution."
+    },
+    "report_file": "reports/NEPHROPLUS.md"
+  },
+  "SKIPPER": {
+    "date": "2026-12-08T10:18:07.638295",
+    "summary": {
+      "symbol": "SKIPPER",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 6297,
+      "roce_latest": 23.6,
+      "roe_latest": 14.3,
+      "debt_to_equity_latest": 0.62,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding down from 71.89% (FY23) to 61.48% (Sep-26)",
+        "Pledge data not available - unverifiable",
+        "Interest coverage below 3x for eight consecutive years (2.3x in FY26)",
+        "Negative FCF in FY25 and FY26 due to capex",
+        "Debtor days rose to 98 in FY26 from 55",
+        "OPM compressed from 16% (FY17) to about 10%"
+      ],
+      "one_line": "High-growth, deleveraging T&D and pipes play with ROCE at about 24% and good cumulative cash conversion, but thin margins, weak interest coverage, negative recent FCF, falling promoter stake and unverified pledge status cap conviction at 25.6x P/E."
+    },
+    "report_file": "reports/SKIPPER.md"
+  },
+  "NAHARINDUS": {
+    "date": "2026-12-08T10:19:16.083706",
+    "summary": {
+      "symbol": "NAHARINDUS",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 550,
+      "roce_latest": 3.79,
+      "roe_latest": 4.9,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "Other income (\u20b999 Cr FY26, \u20b996 Cr TTM) exceeds or nearly equals PBT; core earnings near zero",
+        "Negative FCF for three consecutive years (FY24-FY26) with borrowings rising from \u20b9276 Cr to \u20b9682 Cr",
+        "ROCE at 3.8% and revenue stagnant for a decade",
+        "Inventory days above 200 and CCC about 225 days",
+        "Promoter pledge data unavailable",
+        "Screener headline ROE (-0.59%) inconsistent with derived ROE",
+        "Near-zero FII/DII holding and falling shareholder count"
+      ],
+      "one_line": "Low-leverage but low-return, stagnant textile and sugar business with profits reliant on other income and negative FCF; P/BV of about 0.5x reflects weak capital efficiency."
+    },
+    "report_file": "reports/NAHARINDUS.md"
+  },
+  "MODTHREAD": {
+    "date": "2026-12-08T10:20:28.629701",
+    "summary": {
+      "symbol": "MODTHREAD",
+      "score": 4,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 176,
+      "roce_latest": 10.9,
+      "roe_latest": 7.39,
+      "debt_to_equity_latest": 0.3,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative net worth FY17-FY22 with borrowings of about 190-215 Cr",
+        "FY23 profit driven by 193 Cr other income",
+        "CFO below net profit in 7 of last 10 years",
+        "Negative CFO and FCF in FY25 and FY26",
+        "CCC deteriorated to 201 days; inventory days 236",
+        "Borrowings rising again (2 Cr to 47 Cr since FY24)",
+        "Pledge data not supplied",
+        "No FII holding; micro-cap illiquidity"
+      ],
+      "one_line": "Balance sheet repaired and sales at a decade high, but weak margins, a 201-day CCC, negative cash flows, rising debt and other-income-dependent profits make it a speculative turnaround to avoid."
+    },
+    "report_file": "reports/MODTHREAD.md"
   }
 }
