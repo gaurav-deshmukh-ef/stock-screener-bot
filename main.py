@@ -202,12 +202,12 @@ def build_messages(screened: list, results: list, errors: list,
 
 def run_us_market(dry_run: bool = False) -> tuple[list, list, dict]:
     """Run the US Minervini screen + fundamental analysis. Returns (screened, results, cache)."""
-    from us_screen import fetch_finviz
+    from us_screen import fetch_us_minervini
     from us_fundamentals import fetch_us_fundamentals, NoFundamentalsError as USNoFundamentalsError
 
     US_PROMPT = Path(__file__).with_name("prompts").joinpath("us_fundamental_prompt.md").read_text()
 
-    screened = fetch_finviz()
+    screened = fetch_us_minervini()
     print(f"Finviz returned {len(screened)} US stocks")
     if not screened:
         return [], [], load_cache(US_CACHE_FILE)
@@ -329,7 +329,10 @@ def main(dry_run: bool = False) -> None:
     screened_us, results_us, cache_us = None, None, None
     if ENABLE_US and not dry_run:
         print("\n── US Market ──")
-        screened_us, results_us, cache_us = run_us_market(dry_run=False)
+        try:
+            screened_us, results_us, cache_us = run_us_market(dry_run=False)
+        except Exception as e:
+            print(f"US market run failed (India results unaffected): {e}")
 
     generate_site(screened, results, cache,
                   screened_us=screened_us, results_us=results_us, cache_us=cache_us)
