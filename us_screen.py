@@ -4,16 +4,25 @@ Finviz blocks cloud-server IPs; this implementation pulls S&P 500 tickers from
 Wikipedia and applies the Minervini criteria directly on price history from Yahoo Finance.
 """
 import time
+from io import StringIO
+
 import pandas as pd
+import requests
 import yfinance as yf
 
 BATCH = 50          # stocks per yf.download call
 MIN_PRICE = 10.0    # minimum share price
+_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; stock-screener-bot/1.0)"}
 
 
 def _sp500_symbols() -> list[str]:
     """Return current S&P 500 tickers from Wikipedia."""
-    df = pd.read_html("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies")[0]
+    resp = requests.get(
+        "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+        headers=_HEADERS, timeout=30,
+    )
+    resp.raise_for_status()
+    df = pd.read_html(StringIO(resp.text))[0]
     # Wikipedia uses '.' (BRK.B) but yfinance wants '-' (BRK-B)
     return df["Symbol"].str.replace(".", "-", regex=False).tolist()
 
