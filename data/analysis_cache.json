@@ -222,5 +222,402 @@
       "one_line": "Balance sheet repaired and sales at a decade high, but weak margins, a 201-day CCC, negative cash flows, rising debt and other-income-dependent profits make it a speculative turnaround to avoid."
     },
     "report_file": "reports/MODTHREAD.md"
+  },
+  "SIEMENS": {
+    "date": "2026-12-08T10:40:12.347359",
+    "summary": {
+      "symbol": "SIEMENS",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 131839,
+      "roce_latest": 21.4,
+      "roe_latest": 19.2,
+      "debt_to_equity_latest": 0.02,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not provided",
+        "Stated P/E 86.4 conflicts with TTM EPS-derived 40.0x",
+        "CFO below net profit in 8 of 10 reported periods; 18M Mar-26 CFO negative",
+        "Other income about 58% of TTM PBT",
+        "Core OPM compressing to 10.2% TTM from 13.6% in FY24",
+        "Working-capital days rose to 71; CCC worsened to 23 days",
+        "FY25 balance sheet discontinuity (reserves and assets down sharply) unexplained",
+        "FII holding low at 6.76% and declining"
+      ],
+      "one_line": "Debt-free, high-ROCE industrial franchise with stable promoter ownership, but modest core margins, earnings reliant on other income, weak cash conversion and a rich valuation limit the upside."
+    },
+    "report_file": "reports/SIEMENS.md"
+  },
+  "ETHOSLTD": {
+    "date": "2026-12-08T10:41:21.873738",
+    "summary": {
+      "symbol": "ETHOSLTD",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 7323,
+      "roce_latest": 10.4,
+      "roe_latest": 7.69,
+      "debt_to_equity_latest": 0.27,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO below net profit in 7 of 10 years; cumulative FCF FY17-26 about -111 Cr",
+        "ROCE down from 18% (FY23) to 10%; ROE below 8%",
+        "FY26 net profit flat at 96 Cr despite 29% sales growth; OPM down to 13%",
+        "Asset turnover fell from 1.51x to 0.73x; CCC 180 days with inventory days above 220",
+        "Premium valuation: P/E 66.2x, P/BV about 4.4x",
+        "Promoter holding diluted from 64.67% to 50.58%; FII holding falling to 8.85%",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "High-growth luxury watch retail leader with low leverage, but sub-10% ROE, weak cash conversion and a 66x P/E limit conviction."
+    },
+    "report_file": "reports/ETHOSLTD.md"
+  },
+  "CHOLAFIN": {
+    "date": "2026-12-08T10:42:42.761843",
+    "summary": {
+      "symbol": "CHOLAFIN",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 150839,
+      "roce_latest": 9.71,
+      "roe_latest": 19.4,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in all 10 years (structural to lending, fully reliant on external funding)",
+        "Borrowings about 6.7x net worth (Sep-26)",
+        "Promoter holding declined from 53.08% to 48.93%",
+        "Promoter pledge data not provided",
+        "Asset quality (GNPA/NNPA) and NIM data not available",
+        "Premium valuation: P/BV 4.36x, P/E 24.3x",
+        "Interest coverage thin at about 1.5x"
+      ],
+      "one_line": "High-quality compounding lender with a steady 18-21% ROE and about 27-28% 5-year growth, but 6.7x leverage, a 4.36x P/BV valuation and missing asset-quality and pledge data call for staggered accumulation."
+    },
+    "report_file": "reports/CHOLAFIN.md"
+  },
+  "TATACOMM": {
+    "date": "2026-12-08T10:43:47.838470",
+    "summary": {
+      "symbol": "TATACOMM",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 50004,
+      "roce_latest": 14.6,
+      "roe_latest": 32.6,
+      "debt_to_equity_latest": 3.93,
+      "pledge_pct": null,
+      "red_flags": [
+        "D/E about 3.9x on thin net worth",
+        "Net worth negative in FY19-FY20",
+        "Net profit down 46% in FY26 despite 7% revenue growth",
+        "5-yr profit CAGR negative (~-4.5%)",
+        "Erratic tax rates and volatile other income",
+        "OPM eroded from 25% to ~19-20%",
+        "FII holding down from 24.4% to 13.55%",
+        "Promoter pledge data unavailable",
+        "P/E 41.3x against weak profit growth"
+      ],
+      "one_line": "Strong cash generation and revenue recovery, offset by high leverage, volatile profits, ROCE near 15% and a rich 41x P/E; medium-term hold rather than a long-term compounder."
+    },
+    "report_file": "reports/TATACOMM.md"
+  },
+  "PNBHOUSING": {
+    "date": "2026-12-08T10:44:59.941024",
+    "summary": {
+      "symbol": "PNBHOUSING",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 30011,
+      "roce_latest": 9.4,
+      "roe_latest": 12.7,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify independently",
+        "ROE 12.7% and ROCE 9.4% below 15% benchmark",
+        "Operating cash flow negative for four consecutive years (FY23-FY26)",
+        "5-yr revenue CAGR only 2.2%",
+        "Public holding collapsed to 8.5%; FII holding down from 25% to 14.2%, DII concentration at 49%",
+        "Borrowings about 3.9x equity; interest coverage only about 1.6x",
+        "No asset quality (GNPA/NIM) data supplied"
+      ],
+      "one_line": "Margin-led earnings turnaround at a fair valuation (12.8x P/E, 1.48x P/BV), but sub-15% ROE, high leverage, negative cash flow and missing asset-quality/pledge data limit it to a medium-term monitored holding."
+    },
+    "report_file": "reports/PNBHOUSING.md"
+  },
+  "VMART": {
+    "date": "2026-12-08T10:46:01.191964",
+    "summary": {
+      "symbol": "VMART",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 11,
+      "market_cap_cr": null,
+      "roce_latest": 13,
+      "roe_latest": 13.0,
+      "debt_to_equity_latest": 1.01,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "Net losses in FY21, FY23 and FY24 despite revenue growth",
+        "ROCE fell from 35% (FY18) to 1% (FY24); only 13% in FY26",
+        "Interest coverage thin at 3.08x in FY26 (0.08x in FY24)",
+        "Borrowings rising again to Rs 1,062 Cr at Sep 2026",
+        "FY18 shareholding data anomaly (promoter 12.73%)",
+        "Promoter holding drifted from 54.5% to 44.1%"
+      ],
+      "one_line": "Strong operating and cash-flow turnaround, but returns and interest cover remain below prior levels and valuation and pledge data are unavailable."
+    },
+    "report_file": "reports/VMART.md"
+  },
+  "KIMS": {
+    "date": "2026-12-08T10:47:06.805174",
+    "summary": {
+      "symbol": "KIMS",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 32198,
+      "roce_latest": 9.5,
+      "roe_latest": 11.3,
+      "debt_to_equity_latest": 0.9,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 net profit -42% despite 29% revenue growth",
+        "FCF negative FY23-FY26 (cumulative about -1,547 Cr)",
+        "ROCE fell from 34% (FY22) to about 10%",
+        "Interest coverage down to about 2.0x on TTM",
+        "Promoter holding fell from 38.82% to 32.65%",
+        "Stock P/E 158 and P/BV about 8.2 leave little margin of safety",
+        "Pledge data not available"
+      ],
+      "one_line": "Strong cash-backed revenue compounding, but expansion-led collapse in ROCE, interest cover and FCF, combined with a 158x P/E, limits the fundamental case."
+    },
+    "report_file": "reports/KIMS.md"
+  },
+  "CHOICEIN": {
+    "date": "2026-12-08T10:48:20.924257",
+    "summary": {
+      "symbol": "CHOICEIN",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 17178,
+      "roce_latest": 18,
+      "roe_latest": 14.2,
+      "debt_to_equity_latest": 0.54,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in 8 of 10 years; cumulative CFO -699 Cr vs cumulative PAT +699 Cr",
+        "Cumulative FCF about -1,057 Cr funded by borrowings and equity",
+        "Debtor days rose from 91 (FY24) to 140 (FY26)",
+        "Borrowings up from 206 Cr (FY23) to 1,213 Cr (Sep-26); interest cost 106 Cr TTM",
+        "Promoter holding down from 73.4% to 53.7%; FII down to 9.97%",
+        "Promoter pledge data not available - verify",
+        "Rich valuation: P/E 71.6x, P/BV ~9.5x vs ROE ~14-16%"
+      ],
+      "one_line": "High-growth, high-ROCE financial services compounder, but negative cash flows, rising leverage and a 71.6x P/E leave limited margin of safety."
+    },
+    "report_file": "reports/CHOICEIN.md"
+  },
+  "ITDC": {
+    "date": "2026-12-08T10:49:40.207862",
+    "summary": {
+      "symbol": "ITDC",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 5659,
+      "roce_latest": 29.9,
+      "roe_latest": 19.4,
+      "debt_to_equity_latest": 0.0,
+      "pledge_pct": null,
+      "red_flags": [
+        "Valuation rich: P/E 66.8x, P/BV ~13.4x vs revenue down 7% in FY26",
+        "Other income ~26-31% of PBT",
+        "CFO below net profit in 8 of last 10 years (FY26: 70 vs 82)",
+        "Unexplained ~Rs 80 Cr reserve reduction in FY24",
+        "Volatile Other Liabilities (Rs 300 Cr to 708 Cr to 339 Cr) distorting CCC",
+        "Promoter pledge data not available",
+        "Negligible FII holding (0.02%) and thin free float"
+      ],
+      "one_line": "Debt-free, high-ROCE CPSE turnaround held back by a 67x P/E, falling sales, other-income dependence and weak cash conversion; cautious medium-term view."
+    },
+    "report_file": "reports/ITDC.md"
+  },
+  "RAMCOSYS": {
+    "date": "2026-12-08T10:50:43.052953",
+    "summary": {
+      "symbol": "RAMCOSYS",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2164,
+      "roce_latest": 19.7,
+      "roe_latest": 12.0,
+      "debt_to_equity_latest": 0.12,
+      "pledge_pct": null,
+      "red_flags": [
+        "Cumulative net loss of Rs 556 Cr over FY22-FY25",
+        "Zero dividends in 10 years",
+        "About 22% equity dilution since FY17",
+        "DII holding fell from 14.31% to 1.79%",
+        "Reported P/E of 42.7 inconsistent with TTM EPS (about 74x)",
+        "Negative other income of Rs 15 Cr in FY26 and TTM",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Credible FY26 turnaround with 23% OPM, 20% ROCE and positive FCF on low debt, but weak 5-year growth, thin net margins and ~6.2x P/BV limit the quality case."
+    },
+    "report_file": "reports/RAMCOSYS.md"
+  },
+  "AIIL": {
+    "date": "2026-12-08T10:52:13.775536",
+    "summary": {
+      "symbol": "AIIL",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 47077,
+      "roce_latest": 13.3,
+      "roe_latest": 12.8,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Earnings highly volatile; FY26 net profit down 54%",
+        "FY23 PBT almost entirely other income; FY24 negative expenses of Rs 1,642 Cr of undisclosed nature",
+        "CFO below net profit for 5 consecutive years",
+        "Reserves diverge from reported profit, indicating large valuation/OCI swings",
+        "Near-zero or negative effective tax in FY23-FY25",
+        "Borrowings rose 3.4x in FY26 and interest cost rose to Rs 199 Cr",
+        "Promoter holding fell about 6.1 pp in FY26",
+        "Promoter pledge data not available (unverified)"
+      ],
+      "one_line": "Rapid net-worth compounding with low leverage, but lumpy, partly non-cash earnings, ROE/ROCE of about 13% and unverified pledge data limit conviction at 2.5x P/BV."
+    },
+    "report_file": "reports/AIIL.md"
+  },
+  "THYROCARE": {
+    "date": "2026-12-08T10:53:29.834400",
+    "summary": {
+      "symbol": "THYROCARE",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 11,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 8355,
+      "roce_latest": 35.4,
+      "roe_latest": 28.4,
+      "debt_to_equity_latest": 0.09,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 71.06% (Mar 25) to 51.02% (Sep 26); reason NA",
+        "Promoter pledge data not available",
+        "Negative other income in TTM (-32 Cr) pulled TTM profit below FY26",
+        "Cash conversion cycle flattered by stretched payables (146 days FY25, 109 days FY26)",
+        "High valuation: P/E 47.7 (about 58x on TTM profit), P/BV 15.1",
+        "Dividend payout above 100% in 6 of 10 years; FY26 payout 137%",
+        "FY23 net profit fell 64% on margin collapse (OPM 40% to 23%)",
+        "Screener P/E does not reconcile with reported TTM profit"
+      ],
+      "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation."
+    },
+    "report_file": "reports/THYROCARE.md"
+  },
+  "RAMCOIND": {
+    "date": "2026-12-08T10:54:45.866719",
+    "summary": {
+      "symbol": "RAMCOIND",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2770,
+      "roce_latest": 4.57,
+      "roe_latest": 6.75,
+      "debt_to_equity_latest": 0.04,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data unavailable - verify",
+        "CFO below net profit in 9 of last 10 years",
+        "ROCE stuck at 3-5% for a decade",
+        "Inventory days ~235 and CCC ~242 days",
+        "Net profit well above PBT less tax (non-operating or associate income, not itemised)",
+        "Negligible FII holding (0.69%)",
+        "Minimal dividend payout"
+      ],
+      "one_line": "Debt-free and cheap at 0.6x book and ~8.5x earnings, but ROCE of ~5%, weak cash conversion and unverified pledge status limit quality; suited to medium-term value investors."
+    },
+    "report_file": "reports/RAMCOIND.md"
+  },
+  "SUVEN": {
+    "date": "2026-12-08T10:55:45.352939",
+    "summary": {
+      "symbol": "SUVEN",
+      "score": 2,
+      "suitable_for": "Avoid",
+      "checklist_passed": 1,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 8266,
+      "roce_latest": -79.5,
+      "roe_latest": -81.5,
+      "debt_to_equity_latest": 0.04,
+      "pledge_pct": null,
+      "red_flags": [
+        "Revenue collapsed from Rs 625 Cr (FY18) to Rs 7 Cr (FY26)",
+        "Net losses every year since FY19; TTM loss Rs 382 Cr",
+        "Operating cash burn Rs 300 Cr in FY26 with indicative runway of about 1-1.5 years",
+        "ROE -81.5% and ROCE -79.5%",
+        "P/BV about 18x on negligible revenue",
+        "Repeated equity dilution",
+        "FII holding 0.45% and DII 2.17%",
+        "Promoter holding fell from 70.15% to 65.47% in Sep 2026; pledge data not available"
+      ],
+      "one_line": "Debt-free but cash-burning, pre-revenue CNS biotech at 18x book with widening losses and a short funding runway; avoid on fundamentals."
+    },
+    "report_file": "reports/SUVEN.md"
+  },
+  "IDFCFIRSTB": {
+    "date": "2026-12-08T10:56:59.315791",
+    "summary": {
+      "symbol": "IDFCFIRSTB",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 72032,
+      "roce_latest": 5.98,
+      "roe_latest": 3.76,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Low ROE (3.76%) and ROCE (5.98%)",
+        "Losses in FY19 and FY20",
+        "Volatile earnings: FY25 profit down 49%, FY26 up only 8%",
+        "Thin interest coverage (~1.1x)",
+        "Promoter holding reported at 0%; pledge data NA",
+        "Asset quality, NIM and CASA data not available",
+        "Equity dilution of ~52% over FY21-FY26",
+        "Borrowings up ~47% between Mar 2026 and Sep 2026"
+      ],
+      "one_line": "Fast-scaling deposit franchise with strong FII interest, but sub-5% ROE and volatile earnings make 1.46x book valuation demanding; suited to medium-term tracking of profitability improvement."
+    },
+    "report_file": "reports/IDFCFIRSTB.md"
   }
 }
