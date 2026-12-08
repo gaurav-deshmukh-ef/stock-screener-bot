@@ -47,9 +47,17 @@
 
 <!-- Fundamentals -->
 <div id="page-fundamentals" class="max-w-6xl mx-auto px-4 py-6 hidden">
-  <input id="search" type="text" placeholder="Search by symbol or company name…"
-    oninput="filterFund()"
-    class="w-full px-4 py-2 border border-slate-300 rounded-lg bg-white shadow-sm mb-5 focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm">
+  <div class="flex flex-wrap gap-3 mb-5">
+    <input id="search" type="text" placeholder="Search by symbol or company name…"
+      oninput="filterFund()"
+      class="flex-1 min-w-[200px] px-4 py-2 border border-slate-300 rounded-lg bg-white shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm">
+    <select id="market-filter" onchange="filterFund()"
+      class="px-3 py-2 border border-slate-300 rounded-lg bg-white shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <option value="">All Markets</option>
+      <option value="IN">🇮🇳 India</option>
+      <option value="US">🇺🇸 US</option>
+    </select>
+  </div>
   <div id="fund-container"></div>
 </div>
 
@@ -131,20 +139,24 @@ function showTab(tab) {
 
 // ── home ─────────────────────────────────────────────────────────────────────
 
+const MARKET_LABEL = { IN: '🇮🇳 Indian Market', US: '🇺🇸 US Market' };
+
 function renderHome(data) {
   const html = (data.runs || []).map(run => {
     const dt = new Date(run.date + 'T00:00:00').toLocaleDateString('en-IN',
       {day:'numeric', month:'short', year:'numeric'});
     const picks = run.results.filter(r => r.pass).length;
+    const mktLabel = MARKET_LABEL[run.market] || run.market || '';
 
     const rows = run.results.map((r, i) => {
-      rptStore[r.symbol] = {name: r.name, report_md: r.report_md};
+      const key = (run.market || 'IN') + ':' + r.symbol;
+      rptStore[key] = {name: r.name, report_md: r.report_md};
       const cachedNote = r.cached
         ? `<span class="text-xs text-slate-400 ml-1">(${r.analysed_on})</span>` : '';
       const status = r.pass
         ? '<span class="text-green-600 font-semibold text-xs">✅ Pick</span>'
         : '<span class="text-slate-300 text-xs">—</span>';
-      return `<tr class="hover:bg-blue-50/40 cursor-pointer transition-colors" onclick="openReport('${r.symbol}')">
+      return `<tr class="hover:bg-blue-50/40 cursor-pointer transition-colors" onclick="openReport('${key}')">
         <td class="px-4 py-3 text-slate-400 text-xs">${i+1}</td>
         <td class="px-4 py-3 font-mono font-bold text-blue-700 text-sm">${r.symbol}${cachedNote}</td>
         <td class="px-4 py-3">${scoreCell(r.score)}</td>
@@ -155,6 +167,7 @@ function renderHome(data) {
     }).join('');
 
     return `<div class="mb-10">
+      <div class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-1">${mktLabel}</div>
       <div class="flex flex-wrap items-baseline gap-3 mb-3">
         <h2 class="text-base font-bold text-slate-800">${run.screen_name}</h2>
         <span class="text-slate-400 text-sm">${dt} &nbsp;·&nbsp; ${run.screened_count} screened &nbsp;·&nbsp;
@@ -174,32 +187,45 @@ let allFund = [];
 
 function renderFundamentals(data) {
   allFund = data.fundamentals || [];
-  allFund.forEach(f => { rptStore[f.symbol] = {name: f.name, report_md: f.report_md}; });
+  allFund.forEach(f => {
+    const key = (f.market || 'IN') + ':' + f.symbol;
+    rptStore[key] = {name: f.name, report_md: f.report_md};
+  });
   displayFund(allFund);
 }
 
 function filterFund() {
   const q = document.getElementById('search').value.toLowerCase();
+  const mkt = document.getElementById('market-filter').value;
   displayFund(allFund.filter(f =>
-    f.symbol.toLowerCase().includes(q) || (f.name||'').toLowerCase().includes(q)
+    (!mkt || f.market === mkt) &&
+    (f.symbol.toLowerCase().includes(q) || (f.name||'').toLowerCase().includes(q))
   ));
+}
+
+function mktBadge(mkt) {
+  const map = { IN: '🇮🇳', US: '🇺🇸' };
+  return `<span class="text-sm">${map[mkt] || ''}</span>`;
 }
 
 function displayFund(list) {
   const el = document.getElementById('fund-container');
   if (!list.length) { el.innerHTML = '<p class="text-slate-400 italic">No matching stocks.</p>'; return; }
 
-  const rows = list.map(f => `
-    <tr class="hover:bg-blue-50/40 cursor-pointer transition-colors" onclick="openReport('${f.symbol}')">
+  const rows = list.map(f => {
+    const key = (f.market || 'IN') + ':' + f.symbol;
+    return `<tr class="hover:bg-blue-50/40 cursor-pointer transition-colors" onclick="openReport('${key}')">
       <td class="px-4 py-3 text-slate-400 font-mono text-xs">${f.date}</td>
+      <td class="px-4 py-3 text-center">${mktBadge(f.market)}</td>
       <td class="px-4 py-3 font-mono font-bold text-blue-700 text-sm">${f.symbol}</td>
       <td class="px-4 py-3 text-slate-700 text-sm max-w-[200px]">${f.name||'—'}</td>
       <td class="px-4 py-3">${scoreCell(f.score)}</td>
       <td class="px-4 py-3">${badge(f.suitable_for)}</td>
       <td class="px-4 py-3 text-slate-500 text-xs max-w-sm truncate">${f.one_line||''}</td>
-    </tr>`).join('');
+    </tr>`;
+  }).join('');
 
-  el.innerHTML = tbl(rows, 'Date', 'Symbol', 'Company', 'Score /10', 'Suitable For', 'Summary');
+  el.innerHTML = tbl(rows, 'Date', '', 'Symbol', 'Company', 'Score /10', 'Suitable For', 'Summary');
 }
 
 // ── boot ─────────────────────────────────────────────────────────────────────
