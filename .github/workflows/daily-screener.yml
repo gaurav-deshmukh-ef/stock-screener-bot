@@ -2,8 +2,8 @@ name: Daily stock screener
 
 on:
   schedule:
-    # 11:00 UTC = 4:30 PM IST, Monday–Friday (after NSE close & EOD data update)
-    - cron: "0 11 * * 1-5"
+    # 22:00 UTC = 3:30 AM IST next day — after NYSE close (21:00 UTC) and before NSE open (03:45 UTC)
+    - cron: "0 22 * * 1-5"
   workflow_dispatch: {}        # "Run workflow" button for manual runs
 
 permissions:

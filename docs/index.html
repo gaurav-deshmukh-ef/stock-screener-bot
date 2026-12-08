@@ -33,6 +33,7 @@
     <div class="flex gap-1 ml-2">
       <button onclick="showTab('home')" id="tab-home" class="tab-btn active">Home</button>
       <button onclick="showTab('fundamentals')" id="tab-fundamentals" class="tab-btn">Fundamentals</button>
+      <button onclick="showTab('picks')" id="tab-picks" class="tab-btn">Picks</button>
     </div>
     <span id="last-updated" class="ml-auto text-xs text-slate-400"></span>
   </div>
@@ -59,6 +60,13 @@
     </select>
   </div>
   <div id="fund-container"></div>
+</div>
+
+<!-- Picks -->
+<div id="page-picks" class="max-w-6xl mx-auto px-4 py-6 hidden">
+  <div id="picks-container">
+    <p class="text-slate-400 italic">Loading…</p>
+  </div>
 </div>
 
 <!-- Modal -->
@@ -131,7 +139,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal()
 // ── tabs ─────────────────────────────────────────────────────────────────────
 
 function showTab(tab) {
-  ['home','fundamentals'].forEach(t => {
+  ['home','fundamentals','picks'].forEach(t => {
     document.getElementById('page-'+t).classList.toggle('hidden', t !== tab);
     document.getElementById('tab-'+t).classList.toggle('active', t === tab);
   });
@@ -228,6 +236,42 @@ function displayFund(list) {
   el.innerHTML = tbl(rows, 'Date', '', 'Symbol', 'Company', 'Score /10', 'Suitable For', 'Summary');
 }
 
+// ── picks ─────────────────────────────────────────────────────────────────────
+
+function renderPicks(data) {
+  const picks = data.picks || [];
+  const el = document.getElementById('picks-container');
+  if (!picks.length) {
+    el.innerHTML = '<p class="text-slate-400 italic">No picks yet — stocks appear here after they pass the daily screen.</p>';
+    return;
+  }
+  const rows = picks.map(p => {
+    const key = p.key || ((p.market || 'IN') + ':' + p.symbol);
+    rptStore[key] = {name: p.name, report_md: p.report_md || ''};
+    const rsiVal = p.rsi != null ? p.rsi : null;
+    const rsiCls = rsiVal == null ? 'text-slate-300'
+      : rsiVal >= 60 ? 'text-green-600 font-semibold' : 'text-red-500 font-semibold';
+    const macdCell = p.macd_bullish != null
+      ? (p.macd_bullish
+          ? '<span class="text-green-600 font-semibold text-xs">✅ Bullish</span>'
+          : '<span class="text-slate-400 text-xs">❌ Bearish</span>')
+      : '<span class="text-slate-300 text-xs">—</span>';
+    const pickCount = p.pick_count > 1
+      ? `<span class="ml-1 text-xs text-slate-400">(×${p.pick_count})</span>` : '';
+    return `<tr class="hover:bg-blue-50/40 cursor-pointer transition-colors" onclick="openReport('${key}')">
+      <td class="px-4 py-3 font-mono text-xs text-slate-500">${p.last_picked||'—'}</td>
+      <td class="px-4 py-3 text-center">${mktBadge(p.market)}</td>
+      <td class="px-4 py-3 font-mono font-bold text-blue-700 text-sm">${p.symbol}${pickCount}</td>
+      <td class="px-4 py-3 text-slate-700 text-sm max-w-[180px] truncate">${p.name||'—'}</td>
+      <td class="px-4 py-3">${scoreCell(p.score)}</td>
+      <td class="px-4 py-3 font-mono text-sm ${rsiCls}">${rsiVal != null ? rsiVal : '—'}</td>
+      <td class="px-4 py-3">${macdCell}</td>
+      <td class="px-4 py-3">${badge(p.suitable_for)}</td>
+    </tr>`;
+  }).join('');
+  el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Verdict');
+}
+
 // ── boot ─────────────────────────────────────────────────────────────────────
 
 async function init() {
@@ -237,6 +281,7 @@ async function init() {
       'Updated ' + new Date(data.generated_at).toLocaleString('en-IN', {dateStyle:'medium', timeStyle:'short'});
     renderHome(data);
     renderFundamentals(data);
+    renderPicks(data);
   } catch(e) {
     document.getElementById('runs-container').innerHTML =
       `<div class="text-red-600 bg-red-50 border border-red-200 rounded-lg p-4 text-sm">

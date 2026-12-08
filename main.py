@@ -34,6 +34,7 @@ REPORT_DIR    = ROOT / "reports"         # India: reports/<SYMBOL>.md
 US_REPORT_DIR = ROOT / "reports" / "us"  # US:    reports/us/<SYMBOL>.md
 OUTPUT_DIR    = ROOT / "output"          # today's shortlist + summary (not committed)
 DOCS_DIR      = ROOT / "docs"           # static site published via GitHub Pages
+PICKS_FILE    = ROOT / "data" / "picks_history.json"
 MODEL_NAME = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 
 
@@ -76,6 +77,31 @@ def is_fresh(entry: dict) -> bool:
     return datetime.fromisoformat(entry["date"]) > datetime.now() - timedelta(days=CACHE_DAYS)
 
 
+def _rsi(close, period=14):
+    delta = close.diff()
+    gain = delta.clip(lower=0).ewm(com=period - 1, min_periods=period).mean()
+    loss = (-delta.clip(upper=0)).ewm(com=period - 1, min_periods=period).mean()
+    rs = gain / loss.replace(0, float("nan"))
+    return round(float((100 - 100 / (1 + rs)).iloc[-1]), 1)
+
+
+def _macd_bullish(close):
+    ema12 = close.ewm(span=12, adjust=False).mean()
+    ema26 = close.ewm(span=26, adjust=False).mean()
+    macd = ema12 - ema26
+    return bool(macd.iloc[-1] > macd.ewm(span=9, adjust=False).mean().iloc[-1])
+
+
+def compute_technicals(yf_symbol: str) -> dict:
+    import yfinance as yf
+    df = yf.download(yf_symbol, period="6mo", auto_adjust=True, progress=False)
+    if df.empty or len(df) < 30:
+        return {}
+    close = df["Close"].squeeze().dropna()
+    return {"rsi": _rsi(close), "macd_bullish": _macd_bullish(close),
+            "last_price": round(float(close.iloc[-1]), 2)}
+
+
 def passes(summary: dict) -> bool:
     score = summary.get("score") or 0
     ok = score >= MIN_SCORE and summary.get("suitable_for") in ("Long-term", "Medium-term")
@@ -88,6 +114,10 @@ def passes(summary: dict) -> bool:
 
 def _name_from_report(report_md: str, sym: str) -> str:
     m = re.search(r"\*\*Company Name:\*\*\s*(.+?)(?:\s*\(NSE|\n|$)", report_md)
+    if m:
+        return m.group(1).strip()
+    # US reports: # Apple Inc. (AAPL)
+    m = re.search(r"^#\s+(.+?)\s+\(" + re.escape(sym) + r"\)", report_md, re.MULTILINE)
     return m.group(1).strip() if m else sym
 
 
@@ -129,9 +159,44 @@ def _make_rows(results: list, cache: dict, lookup: dict, market: str) -> tuple[l
     return run_rows, fund_rows
 
 
+def update_picks_history(picks_history: dict, results: list, market: str, today: str) -> None:
+    """Record newly picked stocks and refresh RSI/MACD for all past picks in this market."""
+    suffix = ".NS" if market == "IN" else ""
+    for r in results:
+        if not r.get("pass"):
+            continue
+        sym = r["symbol"]
+        key = f"{market}:{sym}"
+        s = r["summary"]
+        entry = picks_history.get(key, {"market": market, "symbol": sym,
+                                        "first_picked": today, "pick_count": 0})
+        entry.update({
+            "name": _name_from_report(r.get("report", ""), sym) or entry.get("name", sym),
+            "last_picked": today,
+            "pick_count": entry.get("pick_count", 0) + 1,
+            "score": s.get("score"),
+            "suitable_for": s.get("suitable_for"),
+            "one_line": s.get("one_line", ""),
+        })
+        picks_history[key] = entry
+
+    market_keys = [k for k, v in picks_history.items() if v.get("market") == market]
+    print(f"  Refreshing technicals for {len(market_keys)} {market} picks…")
+    for key in market_keys:
+        sym = picks_history[key]["symbol"]
+        try:
+            tech = compute_technicals(f"{sym}{suffix}")
+            if tech:
+                picks_history[key].update(tech)
+                picks_history[key]["updated_at"] = today
+        except Exception as e:
+            print(f"  Technicals refresh failed for {sym}: {e}")
+        time.sleep(0.3)
+
+
 def generate_site(screened_in: list, results_in: list, cache_in: dict,
                   screened_us: list | None = None, results_us: list | None = None,
-                  cache_us: dict | None = None) -> None:
+                  cache_us: dict | None = None, picks_history: dict | None = None) -> None:
     DOCS_DIR.mkdir(exist_ok=True)
 
     lookup_in = _build_lookup(results_in, cache_in, us=False)
@@ -150,10 +215,14 @@ def generate_site(screened_in: list, results_in: list, cache_in: dict,
                      "screened_count": len(screened_us or []), "results": run_us})
         fundamentals = fundamentals + fund_us
 
+    picks = sorted(
+        [{"key": k, **v} for k, v in (picks_history or {}).items()],
+        key=lambda x: x.get("last_picked", ""), reverse=True,
+    )
     site_data = {"generated_at": datetime.now().isoformat(), "runs": runs,
-                 "fundamentals": fundamentals}
+                 "fundamentals": fundamentals, "picks": picks}
     (DOCS_DIR / "site_data.json").write_text(json.dumps(site_data, ensure_ascii=False), encoding="utf-8")
-    print(f"Site data → docs/site_data.json ({len(fundamentals)} stocks)")
+    print(f"Site data → docs/site_data.json ({len(fundamentals)} stocks, {len(picks)} picks)")
 
 
 def build_messages(screened: list, results: list, errors: list,
@@ -334,8 +403,17 @@ def main(dry_run: bool = False) -> None:
         except Exception as e:
             print(f"US market run failed (India results unaffected): {e}")
 
+    today_str = date.today().isoformat()
+    ph = load_cache(PICKS_FILE)
+    print("\n── Picks History ──")
+    update_picks_history(ph, results, "IN", today_str)
+    if results_us:
+        update_picks_history(ph, results_us, "US", today_str)
+    save_cache(ph, PICKS_FILE)
+
     generate_site(screened, results, cache,
-                  screened_us=screened_us, results_us=results_us, cache_us=cache_us)
+                  screened_us=screened_us, results_us=results_us, cache_us=cache_us,
+                  picks_history=ph)
 
     from notify import broadcast
     broadcast(subject, html_msg, plain_msg, bundle if picks else None)
