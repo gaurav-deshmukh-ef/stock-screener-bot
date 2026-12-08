@@ -6,6 +6,7 @@ analysis is grounded in real numbers instead of the model's memory.
 """
 import time
 from io import StringIO
+from urllib.parse import quote
 
 import pandas as pd
 import requests
@@ -20,6 +21,10 @@ SECTIONS = {
     "ratios": "RATIOS (annual)",
     "shareholding": "SHAREHOLDING PATTERN",
 }
+
+class NoFundamentalsError(RuntimeError):
+    """Symbol has no company fundamentals (ETF, index fund, etc.)."""
+
 
 _session = requests.Session()
 _session.headers.update({"User-Agent": UA})
@@ -55,8 +60,9 @@ def _table_to_csv(section) -> str:
 def fetch_screener(symbol: str) -> dict:
     """Return {'url','symbol','about','top_ratios','text'} or raise."""
     soup, used_url = None, None
-    for path in (f"https://www.screener.in/company/{symbol}/consolidated/",
-                 f"https://www.screener.in/company/{symbol}/"):
+    sym = quote(symbol, safe="")             # e.g. J&KBANK -> J%26KBANK
+    for path in (f"https://www.screener.in/company/{sym}/consolidated/",
+                 f"https://www.screener.in/company/{sym}/"):
         r = _get(path)
         if not r:
             continue
@@ -67,7 +73,7 @@ def fetch_screener(symbol: str) -> dict:
             soup, used_url = s, path
             break
     if soup is None:
-        raise RuntimeError(f"No Screener.in data for {symbol}")
+        raise NoFundamentalsError(f"No Screener.in data for {symbol} (likely an ETF/index)")
 
     name = soup.find("h1").get_text(strip=True) if soup.find("h1") else symbol
     about = soup.select_one(".company-profile .about")
