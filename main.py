@@ -85,10 +85,20 @@ def build_messages(screened: list, results: list, errors: list,
     picks = sorted([r for r in results if r["pass"]], key=lambda r: -(r["summary"].get("score") or 0))
     subject = f"📈 Daily Minervini + Fundamentals – {today}: {len(picks)} pick(s)"
 
-    h = [f"<b>{html.escape(subject)}</b>",
-         f"Technical screen: {len(screened)} stocks | Analysed: {len(results)} "
-         f"({sum(not r['cached'] for r in results)} new, {sum(r['cached'] for r in results)} reused) | "
-         f"Passed (score ≥ {MIN_SCORE:g}): <b>{len(picks)}</b>", ""]
+    # Telegram: simple pick list + full reports attached
+    if picks:
+        tg = [f"<b>📈 Today's Picks – {today}</b>", ""]
+        for i, r in enumerate(picks, 1):
+            s = r["summary"]
+            tg.append(f"{i}. <b>{r['symbol']}</b>  ⭐ {s.get('score')}/10 · {s.get('suitable_for')}")
+        tg += ["", "<i>Full reports attached.</i>"]
+    else:
+        tg = [f"<b>📊 Daily Screen – {today}</b>", "",
+              "No stocks met the criteria today.",
+              f"<i>Screened: {len(screened)} stocks</i>"]
+    tg.append("\n<i>Automated research – not investment advice.</i>")
+
+    # Plain text (email / fallback): verbose
     p = [subject, f"Technical screen: {len(screened)} | Analysed: {len(results)} | Passed: {len(picks)}", ""]
     for i, r in enumerate(picks, 1):
         s = r["summary"]
@@ -99,27 +109,18 @@ def build_messages(screened: list, results: list, errors: list,
         line = (f"{i}. {r['symbol']} – ⭐ {s.get('score')}/10 | {s.get('suitable_for')}{when} | "
                 f"CMP ₹{r.get('close')} | ROCE {s.get('roce_latest')}% | D/E {s.get('debt_to_equity_latest')}"
                 f"{pledge_txt}")
-        h += [f"<b>{html.escape(line)}</b>", f"   {html.escape(s.get('one_line', ''))}",
-              f"   Red flags: {html.escape(flags)}",
-              f'   <a href="https://www.screener.in/company/{r["symbol"]}/">Screener</a> · '
-              f'<a href="https://www.tradingview.com/chart/?symbol=NSE:{r["symbol"]}">Chart</a>', ""]
         p += [line, f"   {s.get('one_line', '')}", f"   Red flags: {flags}", ""]
     if not picks:
-        h.append("No stock met the fundamental threshold today.")
         p.append("No stock met the fundamental threshold today.")
     rejected = [f"{r['symbol']}({r['summary'].get('score')})" for r in results if not r["pass"]]
     if rejected:
-        h.append("<i>Rejected: " + html.escape(", ".join(rejected)) + "</i>")
         p.append("Rejected: " + ", ".join(rejected))
     if errors:
-        h.append("<i>Skipped (data error): " + html.escape(", ".join(errors)) + "</i>")
         p.append("Skipped (data error): " + ", ".join(errors))
     if skipped:
-        h.append("<i>Skipped (ETF / no fundamentals): " + html.escape(", ".join(skipped)) + "</i>")
         p.append("Skipped (ETF / no fundamentals): " + ", ".join(skipped))
-    h.append("\n<i>Automated research – not investment advice.</i>")
     p.append("\nAutomated research – not investment advice.")
-    return subject, "\n".join(h), "\n".join(p)
+    return subject, "\n".join(tg), "\n".join(p)
 
 
 def main(dry_run: bool = False) -> None:
