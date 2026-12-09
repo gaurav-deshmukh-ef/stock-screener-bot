@@ -1038,5 +1038,31 @@
       "one_line": "Low-margin, volatile trading business with low debt and 16% ROCE but poor earnings quality and cash conversion; cheap at ~7x P/E and ~1x book, yet best avoided for quality-focused investing."
     },
     "report_file": "reports/AUSOMENT.md"
+  },
+  "PIXTRANS": {
+    "date": "2026-12-09T07:26:34.683531",
+    "summary": {
+      "symbol": "PIXTRANS",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2331,
+      "roce_latest": 21.7,
+      "roe_latest": 16.4,
+      "debt_to_equity_latest": 0.02,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "TTM other income Rs 46 Cr (~25% of PBT) inflates TTM profit",
+        "Cash conversion cycle of 225 days; inventory days 189",
+        "CFO below net profit in FY21, FY22 and FY25",
+        "FY26 revenue -2% and net profit -5%",
+        "Growing investment book (Rs 262 Cr) lowering asset turnover",
+        "FII holding only 0.61%"
+      ],
+      "one_line": "Debt-free, high-margin belts maker with ROCE above 20% and strong cash flows, but weighed down by heavy working capital, lumpy growth and thin institutional ownership; verify pledge status."
+    },
+    "report_file": "reports/PIXTRANS.md"
   }
 }
