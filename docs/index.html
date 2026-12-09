@@ -260,7 +260,6 @@ function techCell(p) {
   const sig = t.signal || '';
   const pattern = (t.pattern && t.pattern !== 'null') ? t.pattern : '—';
   return `<div class="text-xs space-y-1 min-w-[180px]">
-    <div class="font-semibold text-slate-500 uppercase tracking-wide text-[10px]">Technical · Past 180 days</div>
     <div class="space-y-0.5">
       <div><span class="text-slate-400">Trend:</span> <span class="${trendCls} font-semibold">${trendIcon} ${t.trend||'—'}</span></div>
       <div><span class="text-slate-400">Pattern:</span> <span class="text-slate-600">${pattern}</span></div>
