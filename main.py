@@ -133,17 +133,27 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
         model=TECH_MODEL, max_tokens=400,
         messages=[{"role": "user", "content": prompt}])
     raw = "".join(b.text for b in msg.content if b.type == "text").strip()
-    m = re.search(r"```json\s*(\{.*?\})\s*```", raw, re.DOTALL)
+    print(f"      Claude raw ({len(raw)} chars): {raw[:300]!r}")
+    # Try bare JSON first (whole response)
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        pass
+    # Extract from ```json ... ``` block
+    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.DOTALL)
     if m:
         text = m.group(1)
     else:
-        m = re.search(r"\{[^{}]*\}", raw, re.DOTALL)
+        # Last resort: grab first {...} blob
+        m = re.search(r"\{.+\}", raw, re.DOTALL)
         text = m.group(0) if m else None
     if not text:
+        print(f"      Could not extract JSON from response")
         return {}
     try:
         return json.loads(text)
-    except json.JSONDecodeError:
+    except json.JSONDecodeError as e:
+        print(f"      JSON parse error: {e} | text={text[:200]!r}")
         return {}
 
 
