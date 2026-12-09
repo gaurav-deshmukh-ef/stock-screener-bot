@@ -1064,5 +1064,57 @@
       "one_line": "Debt-free, high-margin belts maker with ROCE above 20% and strong cash flows, but weighed down by heavy working capital, lumpy growth and thin institutional ownership; verify pledge status."
     },
     "report_file": "reports/PIXTRANS.md"
+  },
+  "ASHIANA": {
+    "date": "2026-12-09T07:58:02.924735",
+    "summary": {
+      "symbol": "ASHIANA",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 3701,
+      "roce_latest": 14.0,
+      "roe_latest": 13.8,
+      "debt_to_equity_latest": 0.38,
+      "pledge_pct": null,
+      "red_flags": [
+        "Highly volatile revenue and profit (net losses in FY20 and FY22; FY25 profit down 78%)",
+        "Operating margin far below earlier levels (11% vs 24-27% in FY16-17)",
+        "10-year ROE/ROCE mostly below 15%; book value barely compounded",
+        "Other liabilities up from Rs 954 Cr (FY22) to Rs 3,313 Cr (Sep 2026) with no breakup",
+        "Unreliable CCC and inventory-days data",
+        "CFO below net profit in 5 of last 10 years",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Strong balance sheet and a record FY26, but a decade of low returns, volatile earnings and a 4.1x P/BV valuation mean sustained improvement must be proven first."
+    },
+    "report_file": "reports/ASHIANA.md"
+  },
+  "BHARATSE": {
+    "date": "2026-12-09T07:59:08.041451",
+    "summary": {
+      "symbol": "BHARATSE",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 20,
+      "roe_latest": 18.3,
+      "debt_to_equity_latest": 0.48,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available",
+        "Thin OPM of about 5% with FY26 margin contraction despite 51% sales growth",
+        "Cyclical revenue and profit (FY20 sales -35%, FY21 profit -62%)",
+        "Negative FCF in FY23 and FY24 as debt rose to Rs 160 Cr",
+        "Heavy reliance on other liabilities (about 54% of total liabilities)",
+        "Negligible institutional (FII/DII) ownership",
+        "Unexplained rise in equity capital in FY25"
+      ],
+      "one_line": "Cash-generative, low-leverage auto seating supplier with improving returns, held back by thin cyclical margins, supplier-funded working capital and unverified valuation and pledge data."
+    },
+    "report_file": "reports/BHARATSE.md"
   }
 }
