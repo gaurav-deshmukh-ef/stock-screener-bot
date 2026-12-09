@@ -1,9 +1,15 @@
 # Strategy Backtest Index
 
-No strategies have been run yet. Push a strategy under `strategies/<slug>/` to trigger a backtest.
+Generated: 2026-12-09
 
 ## Verdict Rules
 
 - **Pass**: OOS net return (after all costs) is positive; average return per trade ≥ target_pct; max drawdown within the strategy's limit; result holds across the majority of the sensitivity grid.
 - **Fail**: OOS results are negative, or the edge disappears outside in-sample.
-- **Needs Review**: Anything in between, or fewer than 20 trades.
+- **Needs Review**: Anything in between, or fewer than 20 trades — state the count.
+
+## Results
+
+| Strategy | Date Run | Instrument | Total Return | CAGR | Max DD | Trades | Win Rate | OOS Return | Verdict |
+|----------|----------|------------|-------------|------|--------|--------|----------|------------|---------|
+| [EMA Crossover (Template)](example_ema_crossover.md) | 2026-12-09 | Nifty Futures | -0.2% | -0.9% | -1.6% | 3 | 33.3% | -0.2% | **Needs Review (only 3 trades — insufficient sample)** |
