@@ -8,8 +8,10 @@ import anthropic
 
 MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 PROMPT_TEMPLATE = Path(__file__).with_name("prompts").joinpath("fundamental_prompt.md").read_text()
+TECH_PROMPT_TEMPLATE = Path(__file__).with_name("prompts").joinpath("technical_prompt.md").read_text()
 SYSTEM = ("You are a meticulous sell-side equity research analyst. You never fabricate "
           "figures: anything not present in, or derivable from, the supplied data is 'NA'.")
+TECH_SYSTEM = "You are a professional technical analyst. Return only the JSON block requested."
 
 _client = anthropic.Anthropic()          # reads ANTHROPIC_API_KEY
 
@@ -39,6 +41,31 @@ def parse_summary(report: str, symbol: str) -> dict:
     return {"symbol": symbol, "score": float(m.group(1)) if m else 0,
             "suitable_for": "Avoid" if "Avoid" in report[-600:] else "Unknown",
             "checklist_passed": None, "red_flags": ["summary JSON missing"], "one_line": ""}
+
+
+def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
+    """Call Claude with OHLCV data; return {trend, support, resistance, pattern, breakout, signal}."""
+    prompt = (TECH_PROMPT_TEMPLATE
+              .replace("{symbol}", symbol)
+              .replace("{name}", name)
+              .replace("{ohlcv_data}", ohlcv_text))
+    msg = _client.messages.create(
+        model=MODEL, max_tokens=600,
+        system=TECH_SYSTEM,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    # Try bare JSON, then ```json block, then first {...} blob
+    for text in [raw,
+                 (re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(1),
+                 (re.search(r"\{.+\}", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(0)]:
+        if not text:
+            continue
+        try:
+            return json.loads(text)
+        except (json.JSONDecodeError, TypeError):
+            continue
+    return {}
 
 
 def strip_json(report: str) -> str:

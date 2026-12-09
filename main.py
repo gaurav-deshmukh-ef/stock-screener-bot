@@ -36,7 +36,6 @@ OUTPUT_DIR    = ROOT / "output"          # today's shortlist + summary (not comm
 DOCS_DIR      = ROOT / "docs"           # static site published via GitHub Pages
 PICKS_FILE    = ROOT / "data" / "picks_history.json"
 MODEL_NAME     = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
-TECH_MODEL     = "claude-haiku-5-5"
 TECH_CACHE_DAYS = 5    # days between Claude technical-analysis refreshes per stock
 
 
@@ -118,43 +117,6 @@ def compute_technicals(yf_symbol: str) -> dict:
     }
 
 
-_TECH_PROMPT: str | None = None
-
-
-def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
-    import anthropic
-    global _TECH_PROMPT
-    if _TECH_PROMPT is None:
-        _TECH_PROMPT = (ROOT / "prompts" / "technical_prompt.md").read_text()
-    prompt = _TECH_PROMPT.replace("{symbol}", symbol).replace("{name}", name) \
-                         .replace("{ohlcv_data}", ohlcv_text)
-    client = anthropic.Anthropic()
-    msg = client.messages.create(
-        model=TECH_MODEL, max_tokens=400,
-        messages=[{"role": "user", "content": prompt}])
-    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
-    print(f"      Claude raw ({len(raw)} chars): {raw[:300]!r}")
-    # Try bare JSON first (whole response)
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        pass
-    # Extract from ```json ... ``` block
-    m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.DOTALL)
-    if m:
-        text = m.group(1)
-    else:
-        # Last resort: grab first {...} blob
-        m = re.search(r"\{.+\}", raw, re.DOTALL)
-        text = m.group(0) if m else None
-    if not text:
-        print(f"      Could not extract JSON from response")
-        return {}
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError as e:
-        print(f"      JSON parse error: {e} | text={text[:200]!r}")
-        return {}
 
 
 def passes(summary: dict) -> bool:
@@ -256,10 +218,14 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
                 if stale and ohlcv_text:
                     print(f"    {sym}: analysing chart pattern…")
                     try:
+                        from analyst import analyse_technicals
                         ta = analyse_technicals(sym, entry.get("name", sym), ohlcv_text)
                         if ta:
                             entry["technical"] = ta
                             entry["technical_date"] = today
+                            print(f"    {sym}: {ta.get('trend')} · {ta.get('pattern')} · {ta.get('breakout')}")
+                        else:
+                            print(f"    {sym}: technical analysis returned empty")
                     except Exception as te:
                         print(f"    {sym}: technical analysis failed: {te}")
         except Exception as e:
