@@ -1116,5 +1116,112 @@
       "one_line": "Cash-generative, low-leverage auto seating supplier with improving returns, held back by thin cyclical margins, supplier-funded working capital and unverified valuation and pledge data."
     },
     "report_file": "reports/BHARATSE.md"
+  },
+  "SUDARSCHEM": {
+    "date": "2026-12-09T19:36:21.846683",
+    "summary": {
+      "symbol": "SUDARSCHEM",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 9026,
+      "roce_latest": 5.46,
+      "roe_latest": 1.2,
+      "debt_to_equity_latest": 0.72,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 52.89% to 8.20% (Mar-26); pledge data NA",
+        "ROCE fell from 22% (FY17) to 5% (FY26); ROE about 1%",
+        "OPM compressed to 6% in FY26 despite ~3x revenue",
+        "Interest coverage 1.9x in FY26 (2.7x TTM)",
+        "Dividend payout 176% of FY26 profit",
+        "FY24 profit driven by one-off other income of Rs 332 Cr",
+        "FY26 tax rate 74%",
+        "Rich valuation: 59.9x P/E vs 5.5% ROCE",
+        "Data inconsistencies in ROE, P/E and EPS vs net profit"
+      ],
+      "one_line": "Scale has jumped about 3x but ROCE (~5%), OPM (6-8%), interest cover (<3x) and promoter holding (8%) have all deteriorated, while a ~60x P/E demands a recovery not yet visible."
+    },
+    "report_file": "reports/SUDARSCHEM.md"
+  },
+  "INDOBORAX": {
+    "date": "2026-12-09T19:37:37.574888",
+    "summary": {
+      "symbol": "INDOBORAX",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 1305,
+      "roce_latest": 15.4,
+      "roe_latest": 10.1,
+      "debt_to_equity_latest": 1.03,
+      "pledge_pct": null,
+      "red_flags": [
+        "Borrowings jumped from Rs 1 Cr to Rs 296 Cr (Mar 2026 to Sep 2026); D/E about 0 to 1.03",
+        "Unexplained balance sheet shift: total assets 405 to 708 Cr, fixed assets 48 to 264 Cr, reserves 383 to 284 Cr",
+        "Promoter holding fell from 55.42% to 30.80% (Mar 2026), 38.41% at Sep 2026",
+        "Cumulative 10-yr CFO about 61% of net profit; FY25 CFO -104 Cr",
+        "ROCE declined from 30% (FY21) to 15.4%; asset turnover down to 0.33-0.53",
+        "Other income about 34-37% of PBT in FY26/TTM",
+        "Promoter pledge data not available",
+        "Dividend yield (2.46%) inconsistent with reported payout (6%)"
+      ],
+      "one_line": "Debt-free high-margin niche chemicals business with fading returns and weak cash conversion, now with a sharply changed leveraged balance sheet and lower promoter stake at 30.7x P/E; caution until clarity."
+    },
+    "report_file": "reports/INDOBORAX.md"
+  },
+  "GEECEE": {
+    "date": "2026-12-09T19:38:35.705602",
+    "summary": {
+      "symbol": "GEECEE",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 762,
+      "roce_latest": 6.29,
+      "roe_latest": 5.19,
+      "debt_to_equity_latest": 0,
+      "pledge_pct": null,
+      "red_flags": [
+        "10-yr cumulative CFO Rs 82 Cr vs net profit Rs 278 Cr; CFO negative in 5 of 10 years",
+        "Other liabilities rose from Rs 83 Cr (FY24) to Rs 578 Cr (FY26) and Rs 650 Cr (Sep-26), composition unknown",
+        "Single-digit ROE and ROCE for 10 years",
+        "Extremely high inventory days (27,985 in FY26)",
+        "Lumpy revenue and earnings",
+        "Nil FII and negligible DII holding",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Debt-free and trading at ~0.8x book, but low returns, erratic earnings, weak cash conversion and unexplained liability growth limit quality."
+    },
+    "report_file": "reports/GEECEE.md"
+  },
+  "PONNIERODE": {
+    "date": "2026-12-09T19:39:38.882552",
+    "summary": {
+      "symbol": "PONNIERODE",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 7,
+      "roe_latest": 8.4,
+      "debt_to_equity_latest": 0,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 PBT ~72% from other income (Rs 65 Cr vs operating profit Rs 36 Cr)",
+        "CFO below net profit in 7 of last 10 years",
+        "FII holding fell from 22.64% (Mar-24) to 5.91% (Sep-26)",
+        "Inventory days 179 and cash conversion cycle 168 days in FY26",
+        "ROE ~8% and ROCE 7% with OPM only 9%",
+        "Promoter pledge data not supplied (NA)",
+        "FY26 effective tax rate 47%"
+      ],
+      "one_line": "Debt-free, cash-rich but low-return cyclical sugar company whose FY26 profit rebound is driven by other income, so caution is warranted until valuation, pledge and earnings quality are verified."
+    },
+    "report_file": "reports/PONNIERODE.md"
   }
 }
