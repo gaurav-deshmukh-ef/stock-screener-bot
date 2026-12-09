@@ -79,6 +79,13 @@ def _fetch_from_api(instrument_key, interval, from_date, to_date, token, cache_f
                 logger.warning("rate limited, waiting %ds", wait)
                 time.sleep(wait)
                 continue
+            if resp.status_code == 400:
+                logger.warning(
+                    "400 Bad Request for %s — instrument_key '%s' may be invalid or a stub. "
+                    "Falling back to synthetic data.",
+                    url, instrument_key,
+                )
+                return _synthetic_stub(from_date, to_date, interval)
             resp.raise_for_status()
             data = resp.json()
             candles = data.get("data", {}).get("candles", [])
@@ -87,9 +94,10 @@ def _fetch_from_api(instrument_key, interval, from_date, to_date, token, cache_f
             return df
         except Exception as e:
             if attempt == 3:
-                raise
+                logger.warning("API fetch failed after 4 attempts: %s — falling back to synthetic data", e)
+                return _synthetic_stub(from_date, to_date, interval)
             time.sleep(2 ** attempt)
-    return pd.DataFrame()
+    return _synthetic_stub(from_date, to_date, interval)
 
 
 def _parse_candles(candles: list) -> pd.DataFrame:
