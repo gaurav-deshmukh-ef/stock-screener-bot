@@ -266,7 +266,7 @@ function techCell(p) {
       <div><span class="text-slate-400">Breakout:</span> ${t.breakout ? `<span class="inline-block px-1 py-0.5 rounded font-medium ${boCls}">${t.breakout}</span>` : '—'}</div>
       <div><span class="text-slate-400">Support:</span> <span class="text-slate-600">${sup}</span></div>
       <div><span class="text-slate-400">Resistance:</span> <span class="text-slate-600">${res}</span></div>
-      ${sig ? `<div><span class="text-slate-400">Signal:</span> <span class="text-slate-500 italic leading-tight">${sig.length>80 ? sig.slice(0,80)+'…' : sig}</span></div>` : ''}
+      ${sig ? `<div><span class="text-slate-400">Signal:</span> <span class="text-slate-500 italic leading-tight">${sig}</span></div>` : ''}
     </div>
   </div>`;
 }
