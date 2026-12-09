@@ -672,5 +672,318 @@
       "one_line": "Near-debt-free CDMO with ~16% revenue CAGR, improving cash conversion and ~16% ROCE, but thin margins, ~12% ROE, uneven earnings history and a 30x P/E cap the upside; pledge status unverified."
     },
     "report_file": "reports/WINDLAS.md"
+  },
+  "BAJAJHLDNG": {
+    "date": "2026-12-09T06:24:17.590139",
+    "summary": {
+      "symbol": "BAJAJHLDNG",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 127787,
+      "roce_latest": 11.0,
+      "roe_latest": 11.9,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net profit includes non-cash associate earnings; CFO below net profit in all 10 years",
+        "Negative CFO in FY17 and FY25",
+        "ROE and ROCE persistently below 15%",
+        "FII holding declined to 9.57% from 15.97%",
+        "Other Liabilities rose to Rs 14,437 Cr (Sep 2026) with composition unexplained",
+        "Promoter pledge data not available",
+        "Lumpy revenue; 'Incorporated in 2024' inconsistent with financial history"
+      ],
+      "one_line": "Debt-free holding company compounding profit at about 20% with modest ROE of about 11-13% and weak cash conversion; suited to long-term holders at about 13.7x P/E and 1.7x P/BV."
+    },
+    "report_file": "reports/BAJAJHLDNG.md"
+  },
+  "SJS": {
+    "date": "2026-12-09T06:25:38.006037",
+    "summary": {
+      "symbol": "SJS",
+      "score": 8,
+      "suitable_for": "Long-term",
+      "checklist_passed": 12,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 6842,
+      "roce_latest": 28.6,
+      "roe_latest": 22.0,
+      "debt_to_equity_latest": 0.02,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 50.37% (Mar 2023) to 19.99% (Sep 2026); pledge data NA",
+        "TTM other income of Rs 50 Cr (about 17% of PBT) flatters TTM profit",
+        "Reported P/E of 33.3 inconsistent with TTM PAT (derived about 30.1x)",
+        "Rich valuation: about 6.9x P/BV and about 22.6x EV/EBITDA",
+        "CFO below net profit in FY18 and FY19",
+        "Working-capital intensive: CCC about 81 days",
+        "FY16 data missing from export; current ratio NA"
+      ],
+      "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry."
+    },
+    "report_file": "reports/SJS.md"
+  },
+  "GRANULES": {
+    "date": "2026-12-09T06:26:54.981973",
+    "summary": {
+      "symbol": "GRANULES",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 22718,
+      "roce_latest": 15.5,
+      "roe_latest": 13.8,
+      "debt_to_equity_latest": 0.17,
+      "pledge_pct": null,
+      "red_flags": [
+        "Inventory days rose from 205 (FY21) to 326 (FY26); CCC widened to 256 days",
+        "Asset turnover fell from 0.92 (FY23) to 0.66 (TTM)",
+        "ROE derived at 11.7% (FY26), below 15% threshold",
+        "5-yr profit CAGR only 1.6% off FY21 peak base",
+        "Promoter holding fell from 53.45% to 37.39%",
+        "Sep-26 reserves jump suggests equity issuance (inferred, not confirmed)",
+        "Promoter pledge data not available (NA)",
+        "Premium valuation: P/E 32.4, P/BV ~3.5"
+      ],
+      "one_line": "Strong margins, low leverage and solid cash generation, offset by mid-teens returns, bloated working capital and a rich 32x P/E; suited to medium-term accumulation on dips."
+    },
+    "report_file": "reports/GRANULES.md"
+  },
+  "APCOTEXIND": {
+    "date": "2026-12-09T06:28:02.185938",
+    "summary": {
+      "symbol": "APCOTEXIND",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2815,
+      "roce_latest": 19.8,
+      "roe_latest": 17.1,
+      "debt_to_equity_latest": 0.2,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify from exchange filings",
+        "Highly cyclical margins and returns (OPM 7-16%, ROE 6.8%-25.0%)",
+        "CFO below net profit in 4 of last 10 years; negative FCF in FY20, FY22, FY23",
+        "Sep-26 borrowings, other assets and CWIP rising (new capex / working capital build)",
+        "Negligible institutional ownership (FII 1.56%, DII 0.51%)"
+      ],
+      "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline."
+    },
+    "report_file": "reports/APCOTEXIND.md"
+  },
+  "ARVIND": {
+    "date": "2026-12-09T06:29:25.550532",
+    "summary": {
+      "symbol": "ARVIND",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 14184,
+      "roce_latest": 14.7,
+      "roe_latest": 10.8,
+      "debt_to_equity_latest": 0.69,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - must verify",
+        "Borrowings up 77% from Mar-26 to Sep-26 (1,660 to 2,941 Cr); D/E 0.41x to 0.69x",
+        "Equity capital up 262 to 272 Cr (about 3.8% dilution); promoter holding down to 38.09%",
+        "Revenue flat over 9 years (FY17-FY26 CAGR ~0.1%)",
+        "ROE about 11% vs P/E 30.6x - rich valuation",
+        "Structural break in FY19 (reserves and assets drop, CFO 304% of EBITDA) limits comparability",
+        "Current ratio and historical valuation multiples not available"
+      ],
+      "one_line": "Cleaner balance sheet and strong cash conversion, but flat revenue, ~11% ROE, 11% OPM and a P/E of 30.6x leave little margin for error, with debt up 77% since Mar-26 and promoter pledge unverified."
+    },
+    "report_file": "reports/ARVIND.md"
+  },
+  "SOFTTECH": {
+    "date": "2026-12-09T06:30:33.847953",
+    "summary": {
+      "symbol": "SOFTTECH",
+      "score": 4,
+      "suitable_for": "Avoid",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 601,
+      "roce_latest": 6.31,
+      "roe_latest": 2.77,
+      "debt_to_equity_latest": 0.23,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 43.4% (FY21) to 18.9% (FY25); pledge data not available",
+        "Zero FII and DII holding; very thin shareholder base (2,355)",
+        "ROE 2.77% and ROCE 6.31% versus P/E of 121",
+        "Free cash flow negative in 8 of last 10 years",
+        "Net margin eroded from 13.5% to about 3.5% as depreciation rose",
+        "Days payable of 450/259 distorts cash conversion cycle; needs verification"
+      ],
+      "one_line": "Strong revenue growth and operating cash flow, but ROE of about 3%, negative free cash flow, falling promoter stake and a P/E of 121 make it an Avoid."
+    },
+    "report_file": "reports/SOFTTECH.md"
+  },
+  "KRBL": {
+    "date": "2026-12-09T06:31:49.799093",
+    "summary": {
+      "symbol": "KRBL",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 9252,
+      "roce_latest": 15.2,
+      "roe_latest": 11.7,
+      "debt_to_equity_latest": 0.03,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - must verify",
+        "CFO below net profit in 6 of last 10 years",
+        "ROE declined from 20.9% (FY17) to ~11% (FY26)",
+        "Cash conversion cycle 300-430 days; inventory-heavy working capital",
+        "Investments surged to Rs 2,886 Cr (Sep-26) from Rs 115 Cr (FY24)",
+        "FY26 fixed asset jump (Rs 411 Cr) inconsistent with implied capex of ~Rs 67 Cr",
+        "Earnings volatility: profit fell 18%, 15%, 20% in three of last five years"
+      ],
+      "one_line": "Debt-free basmati leader at ~10.9x P/E with solid cash flow but declining ROE, heavy working capital and modest growth; medium-term hold pending pledge verification."
+    },
+    "report_file": "reports/KRBL.md"
+  },
+  "NIRAJISPAT": {
+    "date": "2026-12-09T06:32:53.613988",
+    "summary": {
+      "symbol": "NIRAJISPAT",
+      "score": 3.5,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 11,
+      "market_cap_cr": null,
+      "roce_latest": 11.28,
+      "roe_latest": 10.17,
+      "debt_to_equity_latest": 0.29,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative CFO for 4 consecutive years (cumulative FY23-26 -7.14 Cr vs net profit +5.44 Cr)",
+        "Other income ~66% of FY26 PBT",
+        "Working capital days at 1,906 and other assets rising sharply",
+        "Revenue down ~49% since FY17; asset turnover 0.44x to 0.17x",
+        "Borrowings rose to 4.56 Cr in FY25 to fund cash burn",
+        "Pledge, FII and valuation data not available",
+        "Extremely thin liquidity (~6 lakh shares, ~850 shareholders)"
+      ],
+      "one_line": "Debt-light but shrinking micro-cap whose profits rest on other income, with four straight years of negative operating cash flow and unverifiable valuation and pledge data."
+    },
+    "report_file": "reports/NIRAJISPAT.md"
+  },
+  "BELRISE": {
+    "date": "2026-12-09T06:34:14.986985",
+    "summary": {
+      "symbol": "BELRISE",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 22631,
+      "roce_latest": 14.5,
+      "roe_latest": 12.6,
+      "debt_to_equity_latest": 0.2,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 66.46% to 61.14% in six months",
+        "Promoter pledge data not available",
+        "Premium valuation: P/E 41.6 vs ROE 12.6%",
+        "OPM eroded from ~14% to ~12%",
+        "Negative FCF in FY21, FY22 and FY25",
+        "FY22 balance sheet anomaly (fixed assets shown as 0)",
+        "FY18/FY20 standalone vs later consolidated; FY19 and pre-FY18 data missing",
+        "Large equity base expansion in FY24 and FY26 diluting ROE"
+      ],
+      "one_line": "Fast-growing auto-component maker with strong cash conversion and a deleveraged balance sheet, but thin margins, mid-teens returns and a 41.6x P/E limit upside; medium-term hold."
+    },
+    "report_file": "reports/BELRISE.md"
+  },
+  "J&KBANK": {
+    "date": "2026-12-09T06:35:39.949792",
+    "summary": {
+      "symbol": "J&KBANK",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 15863,
+      "roce_latest": 5.84,
+      "roe_latest": 15.4,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net losses in FY17 and FY20",
+        "Negative operating cash flow in 6 of last 10 years, including FY26",
+        "FY26 profit growth tax-driven: PBT +0.9%, tax rate 29% to 20%",
+        "TTM financing profit and margin below FY26; TTM net profit flat",
+        "Zero dividend payout in FY26",
+        "Borrowings up from 3,431 Cr to 5,381 Cr between Mar 2026 and Sep 2026",
+        "Asset quality, NIM and promoter pledge data not available"
+      ],
+      "one_line": "A turnaround bank with mid-teens ROE at about 0.9x book and 6.7x earnings, but flat TTM profit, a tax-aided FY26 and unverified asset quality and pledge limit conviction."
+    },
+    "report_file": "reports/J&KBANK.md"
+  },
+  "JAYBARMARU": {
+    "date": "2026-12-09T06:36:56.109796",
+    "summary": {
+      "symbol": "JAYBARMARU",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 1395,
+      "roce_latest": 16.6,
+      "roe_latest": 22.3,
+      "debt_to_equity_latest": 0.71,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 tax rate only 7% vs ~33% norm; profit and P/E flattered",
+        "Profit jumped 4.2x on 11% revenue growth; sustainability unproven",
+        "ROE below 8% and ROCE 8-11% for FY20-FY25",
+        "Interest coverage only 2.1-2.6x in FY20-FY25",
+        "Negative free cash flow in 4 of last 10 years",
+        "Promoter pledge data not available; must be verified",
+        "FII holding only 1.16% and DII 0.03%",
+        "FY17-FY18 figures are standalone (S), limiting comparability"
+      ],
+      "one_line": "Cash-generative but low-margin cyclical auto-component maker; the 9.2x P/E is flattered by a 7% FY26 tax rate (normalised ~14x), so sustainability of the margin and ROCE recovery is unproven."
+    },
+    "report_file": "reports/JAYBARMARU.md"
+  },
+  "LAMBODHARA": {
+    "date": "2026-12-09T06:37:52.179411",
+    "summary": {
+      "symbol": "LAMBODHARA",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 12,
+      "roe_latest": 8.6,
+      "debt_to_equity_latest": 0.3,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 interest cost jumped to Rs 9 Cr despite lower year-end borrowings",
+        "FY26 profit flattered by 7% tax rate (41% in FY24-25)",
+        "Other income ~42% of FY26 PBT",
+        "Interest coverage fell to 2.2x in FY26",
+        "5-yr profit CAGR ~0% and OPM stuck at 9-11% since FY24",
+        "Promoter pledge data not available",
+        "Negligible FII/DII holding (0.16% / 0%)",
+        "Sep-26 other assets and borrowings rising"
+      ],
+      "one_line": "Conservatively financed, cash-generative niche yarn maker with mediocre, cyclical returns (ROE 8.6%, ROCE 12%, OPM 11%); valuation and pledge data unavailable."
+    },
+    "report_file": "reports/LAMBODHARA.md"
   }
 }
