@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-09",
+  "strategies": [
+    {
+      "slug": "example_ema_crossover",
+      "name": "Intraday EMA Crossover (Template)",
+      "instrument": "Nifty Futures",
+      "date_run": "2026-12-09",
+      "verdict": "Needs Review (only 13 trades \u2014 insufficient sample)",
+      "report_md": "# Intraday EMA Crossover (Template)\n\n> **Verdict: Needs Review (only 13 trades \u2014 insufficient sample)**\n> Generated: 2026-12-09\n\n## 1. Hypothesis\n\nWhen the 9-bar EMA crosses above the 21-bar EMA on Nifty futures 30-minute bars, price tends to continue higher intraday. We enter long on the bar after the crossover, target a fixed R:R of 1.5, trail with ATR, and force-close any open position by 15:15 IST to avoid overnight risk. This is a classic intraday trend-following template \u2014 it has NOT been tuned or validated for live trading.\n\n\n## 2. Parameters and Assumptions\n\n| Parameter | Value |\n|-----------|-------|\n| Instrument | Nifty Futures |\n| Timeframe | 30minute |\n| In-sample period | 2024-06-01 \u2192 2024-09-30 |\n| Out-of-sample period | 2024-10-01 \u2192 2024-11-30 |\n| Target | 0.4% |\n| Initial stop | 0.25% |\n| Trail type | atr |\n| Initial capital | \u20b9500,000 |\n| Lot size | 25 |\n| Slippage | 0.05% per leg |\n| Costs included | Brokerage \u20b920/order, STT, exchange charges, GST, SEBI charges |\n\n## 3. Metrics\n\n### In-sample (2024-06-01 \u2192 2024-09-30)\n\n| Metric | Value |\n|--------|-------|\n| Total Return | -6.1% |\n| CAGR | -1.1% |\n| Max Drawdown | -6.9% |\n| Sharpe Ratio | -3.17 |\n| Win Rate | 50.0% |\n| Avg Win | 0.9% |\n| Avg Loss | -1.2% |\n| Profit Factor | 0.72 |\n| Trade Count | 28 |\n| Avg Holding (days) | 0.0 |\n| % Hit Target | 50.0% |\n| % Hit Stop | 50.0% |\n\n### Out-of-sample (2024-10-01 \u2192 2024-11-30)\n\n| Metric | Value |\n|--------|-------|\n| Total Return | 1.1% |\n| CAGR | 0.4% |\n| Max Drawdown | -1.8% |\n| Sharpe Ratio | -3.98 |\n| Win Rate | 61.5% |\n| Avg Win | 0.8% |\n| Avg Loss | -0.8% |\n| Profit Factor | 1.54 |\n| Trade Count | 13 |\n| Avg Holding (days) | 0.0 |\n| % Hit Target | 61.5% |\n| % Hit Stop | 38.5% |\n\n## 4. In-sample vs Out-of-sample\n\n| Metric | In-Sample | Out-of-Sample |\n|--------|-----------|---------------|\n| Total Return | -6.1% | 1.1% |\n| CAGR | -1.1% | 0.4% |\n| Max Drawdown | -6.9% | -1.8% |\n| Sharpe | -3.17 | -3.98 |\n| Win Rate | 50.0% | 61.5% |\n| Trade Count | 28 | 13 |\n\n## 5. Sensitivity Analysis\n\n|   target_pct |   initial_stop_pct |   total_return_pct |   cagr_pct |   max_drawdown_pct |   sharpe |   win_rate_pct |   avg_win_pct |   avg_loss_pct |   profit_factor |   trade_count |   avg_holding_days |   pct_hit_target |   pct_hit_stop |\n|-------------:|-------------------:|-------------------:|-----------:|-------------------:|---------:|---------------:|--------------:|---------------:|----------------:|--------------:|-------------------:|-----------------:|---------------:|\n|          0.3 |               0.2  |           -7.48948 |  -1.3625   |           -8.03259 | -3.33884 |             50 |      0.731674 |       -1.19803 |        0.61073  |            28 |                  0 |               50 |             50 |\n|          0.3 |               0.25 |           -7.48948 |  -1.3625   |           -8.03259 | -3.33884 |             50 |      0.731674 |       -1.19803 |        0.61073  |            28 |                  0 |               50 |             50 |\n|          0.3 |               0.3  |           -7.48948 |  -1.3625   |           -8.03259 | -3.33884 |             50 |      0.731674 |       -1.19803 |        0.61073  |            28 |                  0 |               50 |             50 |\n|          0.4 |               0.2  |           -6.14635 |  -1.11162  |           -6.87413 | -3.17025 |             50 |      0.857539 |       -1.19803 |        0.71579  |            28 |                  0 |               50 |             50 |\n|          0.4 |               0.25 |           -6.14635 |  -1.11162  |           -6.87413 | -3.17025 |             50 |      0.857539 |       -1.19803 |        0.71579  |            28 |                  0 |               50 |             50 |\n|          0.4 |               0.3  |           -6.14635 |  -1.11162  |           -6.87413 | -3.17025 |             50 |      0.857539 |       -1.19803 |        0.71579  |            28 |                  0 |               50 |             50 |\n|          0.5 |               0.2  |           -5.44285 |  -0.981402 |           -6.34502 | -3.09377 |             50 |      0.916479 |       -1.19803 |        0.764987 |            28 |                  0 |               50 |             50 |\n|          0.5 |               0.25 |           -5.44285 |  -0.981402 |           -6.34502 | -3.09377 |             50 |      0.916479 |       -1.19803 |        0.764987 |            28 |                  0 |               50 |             50 |\n|          0.5 |               0.3  |           -5.44285 |  -0.981402 |           -6.34502 | -3.09377 |             50 |      0.916479 |       -1.19803 |        0.764987 |            28 |                  0 |               50 |             50 |\n\n## 6. Equity Curves\n\n### In-sample\n![In-sample equity curve](assets/example_ema_crossover/equity_is.png)\n\n### Out-of-sample\n![Out-of-sample equity curve](assets/example_ema_crossover/equity_oos.png)\n\n## 7. Conclusion\n\n**Verdict: Needs Review (only 13 trades \u2014 insufficient sample)**\n\nThe strategy requires further review. Needs Review (only 13 trades \u2014 insufficient sample). Collect more trade data before drawing conclusions.\n",
+      "is": {
+        "total_return_pct": -6.15,
+        "cagr_pct": -1.11,
+        "max_drawdown_pct": -6.87,
+        "sharpe": -3.17,
+        "win_rate_pct": 50.0,
+        "profit_factor": 0.72,
+        "trade_count": 28
+      },
+      "oos": {
+        "total_return_pct": 1.05,
+        "cagr_pct": 0.38,
+        "max_drawdown_pct": -1.77,
+        "sharpe": -3.98,
+        "win_rate_pct": 61.54,
+        "profit_factor": 1.54,
+        "trade_count": 13
+      }
+    }
+  ]
+}
