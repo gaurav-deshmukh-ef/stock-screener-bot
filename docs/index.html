@@ -267,6 +267,29 @@ function techCell(p) {
   </div>`;
 }
 
+function verdictCell(p) {
+  const parts = [badge(p.suitable_for)];
+  const t = p.technical;
+  const price = p.last_price;
+  const cur = (p.market || 'IN') === 'US' ? '$' : '₹';
+  if (t && price) {
+    const res = (t.resistance || []).map(Number).filter(r => r > price).sort((a,b) => a-b);
+    const sup = (t.support    || []).map(Number).filter(s => s < price).sort((a,b) => b-a);
+    if (t.breakout === 'Positive' && res.length) {
+      const pct = ((res[0] - price) / price * 100).toFixed(1);
+      parts.push(`<div class="text-green-600 text-xs font-medium mt-0.5">↑ +${pct}% → ${cur}${res[0].toLocaleString()}</div>`);
+    } else if (t.breakout === 'Negative' && sup.length) {
+      const pct = ((price - sup[0]) / price * 100).toFixed(1);
+      parts.push(`<div class="text-red-500 text-xs font-medium mt-0.5">↓ −${pct}% → ${cur}${sup[0].toLocaleString()}</div>`);
+    } else if (sup.length && res.length) {
+      const dPct = ((price - sup[0]) / price * 100).toFixed(1);
+      const uPct = ((res[0] - price) / price * 100).toFixed(1);
+      parts.push(`<div class="text-slate-500 text-xs mt-0.5">−${dPct}% / +${uPct}%</div>`);
+    }
+  }
+  return `<div>${parts.join('')}</div>`;
+}
+
 let allPicks = [];
 
 function renderPicks(data) {
@@ -314,11 +337,11 @@ function displayPicks(list) {
       <td class="px-4 py-3">${scoreCell(p.score)}</td>
       <td class="px-4 py-3 font-mono text-sm ${rsiCls}">${rsiVal != null ? rsiVal : '—'}</td>
       <td class="px-4 py-3">${macdCell}</td>
-      <td class="px-4 py-3">${badge(p.suitable_for)}</td>
       <td class="px-4 py-3">${techCell(p)}</td>
+      <td class="px-4 py-3">${verdictCell(p)}</td>
     </tr>`;
   }).join('');
-  el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Verdict', 'Technical');
+  el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Technical', 'Verdict');
 }
 
 // ── boot ─────────────────────────────────────────────────────────────────────
