@@ -255,15 +255,20 @@ function techCell(p) {
   const trendIcon = {Bullish:'▲', Bearish:'▼', Sideways:'→'}[t.trend] || '—';
   const trendCls  = {Bullish:'text-green-600', Bearish:'text-red-500', Sideways:'text-amber-500'}[t.trend] || 'text-slate-500';
   const boCls     = {Positive:'text-green-700 bg-green-50', Negative:'text-red-700 bg-red-50', Neutral:'text-slate-600 bg-slate-100'}[t.breakout] || 'text-slate-500 bg-slate-50';
-  const sr = [];
-  if (t.support?.length)    sr.push('S: ' + t.support.map(v => Number(v).toLocaleString()).join(', '));
-  if (t.resistance?.length) sr.push('R: ' + t.resistance.map(v => Number(v).toLocaleString()).join(', '));
+  const sup = t.support?.length    ? t.support.map(v => Number(v).toLocaleString()).join(', ')    : '—';
+  const res = t.resistance?.length ? t.resistance.map(v => Number(v).toLocaleString()).join(', ') : '—';
   const sig = t.signal || '';
-  return `<div class="text-xs space-y-0.5 min-w-[170px]">
-    <div class="${trendCls} font-semibold">${trendIcon} ${t.trend||'—'}${t.pattern && t.pattern !== 'null' ? ' · ' + t.pattern : ''}</div>
-    ${t.breakout ? `<span class="inline-block px-1.5 py-0.5 rounded font-medium ${boCls}">${t.breakout}</span>` : ''}
-    ${sig ? `<div class="text-slate-500 leading-tight" title="${sig.replace(/"/g,'&quot;')}">${sig.length>72 ? sig.slice(0,72)+'…' : sig}</div>` : ''}
-    ${sr.length ? `<div class="text-slate-400">${sr.join(' · ')}</div>` : ''}
+  const pattern = (t.pattern && t.pattern !== 'null') ? t.pattern : '—';
+  return `<div class="text-xs space-y-1 min-w-[180px]">
+    <div class="font-semibold text-slate-500 uppercase tracking-wide text-[10px]">Technical · Past 180 days</div>
+    <div class="space-y-0.5">
+      <div><span class="text-slate-400">Trend:</span> <span class="${trendCls} font-semibold">${trendIcon} ${t.trend||'—'}</span></div>
+      <div><span class="text-slate-400">Pattern:</span> <span class="text-slate-600">${pattern}</span></div>
+      <div><span class="text-slate-400">Breakout:</span> ${t.breakout ? `<span class="inline-block px-1 py-0.5 rounded font-medium ${boCls}">${t.breakout}</span>` : '—'}</div>
+      <div><span class="text-slate-400">Support:</span> <span class="text-slate-600">${sup}</span></div>
+      <div><span class="text-slate-400">Resistance:</span> <span class="text-slate-600">${res}</span></div>
+      ${sig ? `<div><span class="text-slate-400">Signal:</span> <span class="text-slate-500 italic leading-tight">${sig.length>80 ? sig.slice(0,80)+'…' : sig}</span></div>` : ''}
+    </div>
   </div>`;
 }
 
@@ -341,7 +346,7 @@ function displayPicks(list) {
       <td class="px-4 py-3">${verdictCell(p)}</td>
     </tr>`;
   }).join('');
-  el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Technical', 'Verdict');
+  el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Technical (180d)', 'Verdict');
 }
 
 // ── boot ─────────────────────────────────────────────────────────────────────
