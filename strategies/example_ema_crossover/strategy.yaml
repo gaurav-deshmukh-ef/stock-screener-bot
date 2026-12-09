@@ -1,0 +1,44 @@
+# TEMPLATE STRATEGY — not for live trading, used to verify the pipeline end to end.
+name: "EMA Crossover (Template)"
+description: "9/21 EMA crossover on Nifty futures daily bars. Marks-to-market daily. Template only."
+instrument: "Nifty Futures"
+timeframe: "day"
+hypothesis: >
+  When the 9-day EMA crosses above the 21-day EMA on Nifty 50 futures (daily bars),
+  price tends to continue higher. We go long on the crossover and exit on the
+  reverse crossover, a target hit, or a trailing stop. This is a classic trend-following
+  hypothesis and is expected to work in trending markets but suffer in choppy ones.
+  This strategy is a TEMPLATE to verify the pipeline — it has not been tuned or validated.
+
+in_sample:
+  from: "2024-01-01"
+  to:   "2024-09-30"
+
+out_of_sample:
+  from: "2024-10-01"
+  to:   "2025-01-31"
+
+instrument_key: "NSE_FO|STUB"   # placeholder; replace with actual Upstox instrument key
+lot_size: 50
+initial_capital: 1000000
+
+target_pct: 1.5
+initial_stop_pct: 0.75
+trail:
+  type: "atr"
+  atr_period: 14
+  atr_multiplier: 1.5
+
+max_drawdown_limit_pct: 25
+
+costs:
+  brokerage_per_order: 20
+  stt_pct_sell: 0.01
+  exchange_charge_pct: 0.0019
+  gst_pct: 18
+  sebi_charge_pct: 0.0001
+  slippage_pct: 0.05
+
+sensitivity:
+  target_pct: [1.0, 1.5, 2.0]
+  initial_stop_pct: [0.5, 0.75, 1.0]

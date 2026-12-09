@@ -1,0 +1,75 @@
+name: Strategy Backtest
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "strategies/**"
+  workflow_dispatch:
+    inputs:
+      run_all:
+        description: "Run all strategies (set to 'true' to run all, leave empty for changed only)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # Skip commits made by this workflow itself to prevent trigger loops
+    if: "!contains(github.event.head_commit.message, '[backtest-bot]')"
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Determine changed strategies
+        id: changed
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.run_all }}" = "true" ]; then
+            echo "slugs=--all" >> $GITHUB_OUTPUT
+          else
+            SLUGS=$(git diff --name-only HEAD~1 HEAD -- 'strategies/**' \
+              | grep -oP 'strategies/\K[^/]+' | sort -u | tr '\n' ' ')
+            if [ -z "$SLUGS" ]; then
+              echo "No strategy changes detected, skipping."
+              echo "skip=true" >> $GITHUB_OUTPUT
+            else
+              echo "slugs=$SLUGS" >> $GITHUB_OUTPUT
+            fi
+          fi
+
+      - name: Run backtests
+        if: steps.changed.outputs.skip != 'true'
+        env:
+          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+          UPSTOX_API_KEY: ${{ secrets.UPSTOX_API_KEY }}
+          UPSTOX_API_SECRET: ${{ secrets.UPSTOX_API_SECRET }}
+        run: |
+          SLUGS="${{ steps.changed.outputs.slugs }}"
+          if [ "$SLUGS" = "--all" ]; then
+            python -m backtest.run_backtest --all
+          else
+            python -m backtest.run_backtest $SLUGS
+          fi
+
+      - name: Commit generated docs
+        if: steps.changed.outputs.skip != 'true'
+        run: |
+          git config user.name  "backtest-bot"
+          git config user.email "backtest-bot@users.noreply.github.com"
+          git add docs/strategies/ || true
+          git diff --cached --quiet || git commit -m "[backtest-bot] Update strategy docs $(date +%F)"
+          git push || (git pull --rebase origin main && git push)
