@@ -180,8 +180,51 @@ def _save_charts(slug, is_result, oos_result, asset_dir):
 
 
 def update_index(summaries: list[dict]):
+    import json as _json
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     today = date.today()
+
+    # ── Write data.json for the SPA ───────────────────────────────────────────
+    entries = []
+    for s in summaries:
+        om = s["oos_metrics"]
+        im = s["is_metrics"]
+        slug = s["slug"]
+        # Read the generated markdown report for modal rendering
+        md_path = DOCS_DIR / f"{slug}.md"
+        report_md = md_path.read_text(encoding="utf-8") if md_path.exists() else ""
+        entries.append({
+            "slug":        slug,
+            "name":        s["name"],
+            "instrument":  s["instrument"],
+            "date_run":    str(today),
+            "verdict":     s["verdict"],
+            "report_md":   report_md,
+            "is": {
+                "total_return_pct": round(im["total_return_pct"], 2),
+                "cagr_pct":         round(im["cagr_pct"], 2),
+                "max_drawdown_pct": round(im["max_drawdown_pct"], 2),
+                "sharpe":           round(im["sharpe"], 2),
+                "win_rate_pct":     round(im["win_rate_pct"], 2),
+                "profit_factor":    round(im["profit_factor"], 2) if im["profit_factor"] != float("inf") else 999,
+                "trade_count":      im["trade_count"],
+            },
+            "oos": {
+                "total_return_pct": round(om["total_return_pct"], 2),
+                "cagr_pct":         round(om["cagr_pct"], 2),
+                "max_drawdown_pct": round(om["max_drawdown_pct"], 2),
+                "sharpe":           round(om["sharpe"], 2),
+                "win_rate_pct":     round(om["win_rate_pct"], 2),
+                "profit_factor":    round(om["profit_factor"], 2) if om["profit_factor"] != float("inf") else 999,
+                "trade_count":      om["trade_count"],
+            },
+        })
+    data_path = DOCS_DIR / "data.json"
+    data_path.write_text(_json.dumps({"generated_at": str(today), "strategies": entries},
+                                     indent=2), encoding="utf-8")
+    print(f"  Wrote docs/strategies/data.json ({len(entries)} strategies)")
+
+    # ── Keep the markdown index as well ──────────────────────────────────────
     rows = []
     for s in summaries:
         om = s["oos_metrics"]

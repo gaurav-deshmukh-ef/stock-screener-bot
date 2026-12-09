@@ -34,6 +34,7 @@
       <button onclick="showTab('home')" id="tab-home" class="tab-btn active">Home</button>
       <button onclick="showTab('fundamentals')" id="tab-fundamentals" class="tab-btn">Fundamentals</button>
       <button onclick="showTab('picks')" id="tab-picks" class="tab-btn">Picks</button>
+      <button onclick="showTab('strategies')" id="tab-strategies" class="tab-btn">Strategies</button>
     </div>
     <span id="last-updated" class="ml-auto text-xs text-slate-400"></span>
   </div>
@@ -93,6 +94,15 @@
   </div>
 </div>
 
+<!-- Strategies -->
+<div id="page-strategies" class="max-w-6xl mx-auto px-4 py-6 hidden">
+  <div class="flex flex-wrap gap-3 mb-5 items-center justify-between">
+    <h2 class="text-lg font-bold text-slate-800">Strategy Backtests</h2>
+    <span id="strat-updated" class="text-xs text-slate-400"></span>
+  </div>
+  <div id="strat-container"></div>
+</div>
+
 <script>
 const rptStore = {};   // sym -> { name, report_md }
 
@@ -150,7 +160,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal()
 // ── tabs ─────────────────────────────────────────────────────────────────────
 
 function showTab(tab) {
-  ['home','fundamentals','picks'].forEach(t => {
+  ['home','fundamentals','picks','strategies'].forEach(t => {
     document.getElementById('page-'+t).classList.toggle('hidden', t !== tab);
     document.getElementById('tab-'+t).classList.toggle('active', t === tab);
   });
@@ -348,9 +358,95 @@ function displayPicks(list) {
   el.innerHTML = tbl(rows, 'Last Picked', '', 'Symbol', 'Company', 'Score /10', 'RSI', 'MACD Cross', 'Technical (180d)', 'Verdict');
 }
 
+// ── strategies ───────────────────────────────────────────────────────────────
+
+function verdictBadge(v) {
+  if (!v) return '';
+  const cls = v.startsWith('Pass') ? 'bg-green-100 text-green-800'
+            : v.startsWith('Fail') ? 'bg-red-100 text-red-700'
+            : 'bg-amber-100 text-amber-700';
+  return `<span class="inline-block px-2 py-0.5 rounded text-xs font-semibold ${cls}">${v.split('(')[0].trim()}</span>`;
+}
+
+function metricCell(val, suffix='%', up=true) {
+  if (val == null) return '<span class="text-slate-300">—</span>';
+  const pos = up ? val >= 0 : val <= 0;
+  const cls = pos ? 'text-green-600' : 'text-red-500';
+  return `<span class="${cls} font-mono text-xs">${val.toFixed(1)}${suffix}</span>`;
+}
+
+function renderStrategies(data) {
+  document.getElementById('strat-updated').textContent = 'Generated ' + data.generated_at;
+  const el = document.getElementById('strat-container');
+  if (!data.strategies || data.strategies.length === 0) {
+    el.innerHTML = '<div class="text-slate-400 italic text-sm bg-white rounded-xl border border-slate-200 p-6">No strategies have been backtested yet. Push a strategy under <code>strategies/&lt;slug&gt;/</code> to trigger a backtest.</div>';
+    return;
+  }
+
+  const rows = data.strategies.map(s => {
+    const oos = s.oos || {};
+    const iis = s.is || {};
+    return `<tr class="hover:bg-slate-50 cursor-pointer" onclick="openStratModal('${s.slug}')">
+      <td class="px-4 py-3 font-medium text-blue-700 underline-offset-2 hover:underline">${s.name}</td>
+      <td class="px-4 py-3 text-slate-500 text-xs">${s.instrument}</td>
+      <td class="px-4 py-3">${verdictBadge(s.verdict)}</td>
+      <td class="px-4 py-3 text-center">${metricCell(oos.total_return_pct)}</td>
+      <td class="px-4 py-3 text-center">${metricCell(oos.cagr_pct)}</td>
+      <td class="px-4 py-3 text-center">${metricCell(oos.max_drawdown_pct, '%', false)}</td>
+      <td class="px-4 py-3 text-center font-mono text-xs text-slate-600">${oos.trade_count ?? '—'}</td>
+      <td class="px-4 py-3 text-center">${metricCell(oos.win_rate_pct)}</td>
+      <td class="px-4 py-3 text-center">${metricCell(iis.total_return_pct)}</td>
+      <td class="px-4 py-3 text-center">${metricCell(iis.cagr_pct)}</td>
+      <td class="px-4 py-3 text-xs text-slate-400">${s.date_run}</td>
+    </tr>`;
+  }).join('');
+
+  el.innerHTML = `<div class="bg-white rounded-xl shadow-sm overflow-x-auto border border-slate-200">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-50 border-b border-slate-200">
+        <tr>
+          <th class="px-4 py-3 text-left text-slate-600 font-semibold">Strategy</th>
+          <th class="px-4 py-3 text-left text-slate-600 font-semibold">Instrument</th>
+          <th class="px-4 py-3 text-left text-slate-600 font-semibold">Verdict</th>
+          <th class="px-4 py-3 text-center text-slate-600 font-semibold" colspan="4">Out-of-Sample →</th>
+          <th class="px-4 py-3 text-center text-slate-600 font-semibold"></th>
+          <th class="px-4 py-3 text-center text-slate-600 font-semibold" colspan="2">In-Sample →</th>
+          <th class="px-4 py-3 text-left text-slate-600 font-semibold">Date Run</th>
+        </tr>
+        <tr class="text-xs text-slate-400 border-b border-slate-100">
+          <th></th><th></th><th></th>
+          <th class="px-4 py-2 text-center font-normal">Return</th>
+          <th class="px-4 py-2 text-center font-normal">CAGR</th>
+          <th class="px-4 py-2 text-center font-normal">Max DD</th>
+          <th class="px-4 py-2 text-center font-normal">Trades</th>
+          <th class="px-4 py-2 text-center font-normal">Win Rate</th>
+          <th class="px-4 py-2 text-center font-normal">Return</th>
+          <th class="px-4 py-2 text-center font-normal">CAGR</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">${rows}</tbody>
+    </table>
+  </div>
+  <p class="text-xs text-slate-400 mt-3">Click a row to view the full backtest report. OOS = out-of-sample (unseen data). Pass = positive OOS return, within drawdown limit, edge holds across sensitivity grid.</p>`;
+}
+
+const stratStore = {};
+
+function openStratModal(slug) {
+  const s = stratStore[slug];
+  if (!s) return;
+  document.getElementById('modal-title').textContent = s.name + ' — Backtest Report';
+  document.getElementById('modal-body').innerHTML = s.report_md
+    ? marked.parse(s.report_md)
+    : '<p class="text-slate-400 italic">Report not available.</p>';
+  document.getElementById('modal').classList.remove('hidden');
+}
+
 // ── boot ─────────────────────────────────────────────────────────────────────
 
 async function init() {
+  // Load screener data
   try {
     const data = await fetch('site_data.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
     document.getElementById('last-updated').textContent =
@@ -363,6 +459,19 @@ async function init() {
       `<div class="text-red-600 bg-red-50 border border-red-200 rounded-lg p-4 text-sm">
         Could not load site_data.json — run the pipeline first to generate it.<br>
         <span class="text-red-400">${e.message}</span>
+      </div>`;
+  }
+
+  // Load strategies data (independent — doesn't block screener)
+  try {
+    const sdata = await fetch('strategies/data.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    (sdata.strategies || []).forEach(s => { stratStore[s.slug] = s; });
+    renderStrategies(sdata);
+  } catch(e) {
+    document.getElementById('strat-container').innerHTML =
+      `<div class="text-slate-400 italic text-sm bg-white rounded-xl border border-slate-200 p-6">
+        No strategy data yet — run the backtest workflow to generate it.<br>
+        <span class="text-slate-300">${e.message}</span>
       </div>`;
   }
 }
