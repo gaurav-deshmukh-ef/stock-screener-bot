@@ -9,10 +9,25 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
-    "rsi": 51.9,
+    "rsi": 51.5,
     "macd_bullish": false,
-    "last_price": 4287.5,
-    "updated_at": "2026-12-09"
+    "last_price": 4276.0,
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        3700,
+        4025
+      ],
+      "resistance": [
+        4455,
+        4750
+      ],
+      "pattern": "Range-bound consolidation with higher low after October double-bottom near 3700",
+      "breakout": "Neutral",
+      "signal": "Price is range-bound between 3700 and 4455 after a rebound from October lows; wait for a decisive close beyond either level."
+    },
+    "technical_date": "2026-12-09"
   },
   "IN:THYROCARE": {
     "market": "IN",
@@ -24,10 +39,25 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 50.3,
+    "rsi": 50.2,
     "macd_bullish": true,
-    "last_price": 514.05,
-    "updated_at": "2026-12-09"
+    "last_price": 514.0,
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        490,
+        456
+      ],
+      "resistance": [
+        542,
+        560
+      ],
+      "pattern": "Range-bound consolidation between ~500 and ~540 after a November volume-spike rebound",
+      "breakout": "Neutral",
+      "signal": "Price is consolidating in a 500-540 range after the October low rebound; a close above 542 or below 490 decides direction."
+    },
+    "technical_date": "2026-12-09"
   },
   "US:ABNB": {
     "market": "US",
@@ -42,7 +72,22 @@
     "rsi": 58.7,
     "macd_bullish": true,
     "last_price": 185.76,
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        170.4,
+        160.5
+      ],
+      "resistance": [
+        190.3,
+        197.9
+      ],
+      "pattern": "Higher-low recovery after post-earnings gap-up, consolidating in a 170-190 range",
+      "breakout": "Neutral",
+      "signal": "Uptrend intact above 170 after earnings gap; a close above 190 would confirm continuation, below 170 risks pullback."
+    },
+    "technical_date": "2026-12-09"
   },
   "US:ALLE": {
     "market": "US",
@@ -57,7 +102,22 @@
     "rsi": 53.2,
     "macd_bullish": false,
     "last_price": 188.11,
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        183.6,
+        175.0
+      ],
+      "resistance": [
+        195.4,
+        200.0
+      ],
+      "pattern": "Bull flag / tight consolidation below highs after post-earnings gap-up",
+      "breakout": "Neutral",
+      "signal": "Uptrend intact after October gap; consolidating between 184-195, with a close above 195.4 confirming continuation."
+    },
+    "technical_date": "2026-12-09"
   },
   "US:AAPL": {
     "market": "US",
@@ -72,7 +132,22 @@
     "rsi": 55.5,
     "macd_bullish": false,
     "last_price": 354.05,
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        342.5,
+        331.65
+      ],
+      "resistance": [
+        360.83,
+        365.0
+      ],
+      "pattern": "Rectangle consolidation (range-bound) beneath the 360 high",
+      "breakout": "Neutral",
+      "signal": "Uptrend intact, but price is consolidating between 342 and 360; a close above 361 would confirm a bullish breakout."
+    },
+    "technical_date": "2026-12-09"
   },
   "US:ANET": {
     "market": "US",
@@ -102,7 +177,22 @@
     "rsi": 71.9,
     "macd_bullish": true,
     "last_price": 388.74,
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        371.25,
+        350.26
+      ],
+      "resistance": [
+        377.42,
+        400.0
+      ],
+      "pattern": "Higher-high advance with consolidation base near 350-370, now breaking out to new highs",
+      "breakout": "Positive",
+      "signal": "Price closed at 388.74, a new 180-day high above prior 378.83 resistance, confirming a bullish breakout."
+    },
+    "technical_date": "2026-12-09"
   },
   "IN:POWERINDIA": {
     "market": "IN",
@@ -114,10 +204,25 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 53.1,
+    "rsi": 52.5,
     "macd_bullish": true,
-    "last_price": 31235.0,
-    "updated_at": "2026-12-09"
+    "last_price": 31125.0,
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        30000,
+        26300
+      ],
+      "resistance": [
+        32700,
+        35500
+      ],
+      "pattern": "Range-bound consolidation between ~30,000 and ~33,000 after a rebound from the October low",
+      "breakout": "Neutral",
+      "signal": "Price is consolidating between 30,000 and 33,000 after a rebound from 26,300; a close beyond either edge confirms direction."
+    },
+    "technical_date": "2026-12-09"
   },
   "IN:SJS": {
     "market": "IN",
@@ -129,10 +234,25 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 51.8,
+    "rsi": 52.3,
     "macd_bullish": false,
-    "last_price": 2116.5,
-    "updated_at": "2026-12-09"
+    "last_price": 2122.0,
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        2030,
+        1980
+      ],
+      "resistance": [
+        2250,
+        2420
+      ],
+      "pattern": "Range consolidation after V-shaped recovery (higher lows from 1873 base)",
+      "breakout": "Neutral",
+      "signal": "Price is range-bound between 2030 and 2250 after the October selloff; a close above 2250 would turn it bullish."
+    },
+    "technical_date": "2026-12-09"
   },
   "IN:APCOTEXIND": {
     "market": "IN",
@@ -144,9 +264,24 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 60.9,
+    "rsi": 61.5,
     "macd_bullish": true,
-    "last_price": 544.75,
-    "updated_at": "2026-12-09"
+    "last_price": 546.45,
+    "updated_at": "2026-12-09",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        476.75,
+        522.25
+      ],
+      "resistance": [
+        568.8,
+        611.35
+      ],
+      "pattern": "Volume-backed bullish breakout from a base around 475-500, followed by a pullback candle on 12/09",
+      "breakout": "Positive",
+      "signal": "Huge-volume surge from the 475-500 base to 568.80; holding above 522 keeps bullish continuation toward 610 alive."
+    },
+    "technical_date": "2026-12-09"
   }
 }
