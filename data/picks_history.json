@@ -9,9 +9,9 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
-    "rsi": 50.7,
+    "rsi": 52.2,
     "macd_bullish": false,
-    "last_price": 4256.7,
+    "last_price": 4295.0,
     "updated_at": "2026-12-09"
   },
   "IN:THYROCARE": {
@@ -24,9 +24,9 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 47.9,
+    "rsi": 48.1,
     "macd_bullish": true,
-    "last_price": 508.4,
+    "last_price": 509.05,
     "updated_at": "2026-12-09"
   },
   "US:ABNB": {
@@ -114,9 +114,9 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 52.2,
+    "rsi": 53.2,
     "macd_bullish": true,
-    "last_price": 31070.0,
+    "last_price": 31250.0,
     "updated_at": "2026-12-09"
   },
   "IN:SJS": {
@@ -129,9 +129,9 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 52.3,
+    "rsi": 52.2,
     "macd_bullish": false,
-    "last_price": 2122.1,
+    "last_price": 2121.2,
     "updated_at": "2026-12-09"
   },
   "IN:APCOTEXIND": {
@@ -144,9 +144,9 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 60.8,
+    "rsi": 60.9,
     "macd_bullish": true,
-    "last_price": 544.45,
+    "last_price": 544.8,
     "updated_at": "2026-12-09"
   }
 }

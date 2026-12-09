@@ -985,5 +985,58 @@
       "one_line": "Conservatively financed, cash-generative niche yarn maker with mediocre, cyclical returns (ROE 8.6%, ROCE 12%, OPM 11%); valuation and pledge data unavailable."
     },
     "report_file": "reports/LAMBODHARA.md"
+  },
+  "TIIL": {
+    "date": "2026-12-09T07:13:54.451876",
+    "summary": {
+      "symbol": "TIIL",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 6336,
+      "roce_latest": 16.3,
+      "roe_latest": 14.5,
+      "debt_to_equity_latest": 0.4,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data unavailable - verify",
+        "CFO below net profit in 6 of last 10 years",
+        "Cash conversion cycle 270-400 days, not improving",
+        "Net profit flat FY22-FY26 despite revenue growth",
+        "Other income about 24-28% of PBT in FY25-FY26",
+        "Borrowings rising (Rs 506 Cr FY22 to Rs 899 Cr Sep 2026)",
+        "Negligible FII holding (0.72%)"
+      ],
+      "one_line": "Diversified, low-debt, promoter-led manufacturer with mid-teens ROCE and moderate valuation, held back by weak cash conversion, long working-capital cycle, stagnant FY22-FY26 profits and unverified pledge data."
+    },
+    "report_file": "reports/TIIL.md"
+  },
+  "AUSOMENT": {
+    "date": "2026-12-09T07:15:09.000476",
+    "summary": {
+      "symbol": "AUSOMENT",
+      "score": 4,
+      "suitable_for": "Avoid",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 187,
+      "roce_latest": 16.2,
+      "roe_latest": 12.6,
+      "debt_to_equity_latest": 0.14,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating margin below 1% on trading-type revenue",
+        "Other income is about 50% of FY26 pre-tax profit",
+        "FY26 CFO negative (-3 Cr) vs net profit 19 Cr; FCF -24 Cr",
+        "Extremely volatile revenue (27 Cr in FY22 to 5,127 Cr TTM)",
+        "FY19-20 leverage and working-capital stress (borrowings 341 Cr, CFO -187 Cr)",
+        "Borrowings rising again (0 in FY25 to 26 Cr at Sep 2026) with growing CWIP",
+        "Promoter pledge data not disclosed",
+        "Negligible FII holding (1.08%) and micro-cap liquidity"
+      ],
+      "one_line": "Low-margin, volatile trading business with low debt and 16% ROCE but poor earnings quality and cash conversion; cheap at ~7x P/E and ~1x book, yet best avoided for quality-focused investing."
+    },
+    "report_file": "reports/AUSOMENT.md"
   }
 }
