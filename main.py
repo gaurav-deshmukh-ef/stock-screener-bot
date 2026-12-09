@@ -35,7 +35,9 @@ US_REPORT_DIR = ROOT / "reports" / "us"  # US:    reports/us/<SYMBOL>.md
 OUTPUT_DIR    = ROOT / "output"          # today's shortlist + summary (not committed)
 DOCS_DIR      = ROOT / "docs"           # static site published via GitHub Pages
 PICKS_FILE    = ROOT / "data" / "picks_history.json"
-MODEL_NAME = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+MODEL_NAME     = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+TECH_MODEL     = "claude-haiku-5-5"
+TECH_CACHE_DAYS = 5    # days between Claude technical-analysis refreshes per stock
 
 
 def load_cache(path: Path | None = None) -> dict:
@@ -94,12 +96,55 @@ def _macd_bullish(close):
 
 def compute_technicals(yf_symbol: str) -> dict:
     import yfinance as yf
-    df = yf.download(yf_symbol, period="6mo", auto_adjust=True, progress=False)
+    df = yf.download(yf_symbol, period="9mo", auto_adjust=True, progress=False)
     if df.empty or len(df) < 30:
         return {}
-    close = df["Close"].squeeze().dropna()
-    return {"rsi": _rsi(close), "macd_bullish": _macd_bullish(close),
-            "last_price": round(float(close.iloc[-1]), 2)}
+    # Flatten MultiIndex columns (newer yfinance wraps single-ticker downloads)
+    if getattr(df.columns, "nlevels", 1) > 1:
+        df.columns = df.columns.get_level_values(0)
+    close = df["Close"].dropna()
+    # Format last 180 trading days as CSV for Claude
+    ohlcv = df[["Open", "High", "Low", "Close", "Volume"]].tail(180).dropna()
+    rows = [
+        f"{str(idx)[:10]},{row['Open']:.2f},{row['High']:.2f},"
+        f"{row['Low']:.2f},{row['Close']:.2f},{int(row['Volume'])}"
+        for idx, row in ohlcv.iterrows()
+    ]
+    return {
+        "rsi": _rsi(close),
+        "macd_bullish": _macd_bullish(close),
+        "last_price": round(float(close.iloc[-1]), 2),
+        "ohlcv_text": "Date,Open,High,Low,Close,Volume\n" + "\n".join(rows),
+    }
+
+
+_TECH_PROMPT: str | None = None
+
+
+def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
+    import anthropic
+    global _TECH_PROMPT
+    if _TECH_PROMPT is None:
+        _TECH_PROMPT = (ROOT / "prompts" / "technical_prompt.md").read_text()
+    prompt = _TECH_PROMPT.replace("{symbol}", symbol).replace("{name}", name) \
+                         .replace("{ohlcv_data}", ohlcv_text)
+    client = anthropic.Anthropic()
+    msg = client.messages.create(
+        model=TECH_MODEL, max_tokens=400,
+        messages=[{"role": "user", "content": prompt}])
+    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    m = re.search(r"```json\s*(\{.*?\})\s*```", raw, re.DOTALL)
+    if m:
+        text = m.group(1)
+    else:
+        m = re.search(r"\{[^{}]*\}", raw, re.DOTALL)
+        text = m.group(0) if m else None
+    if not text:
+        return {}
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return {}
 
 
 def passes(summary: dict) -> bool:
@@ -184,12 +229,29 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
     market_keys = [k for k, v in picks_history.items() if v.get("market") == market]
     print(f"  Refreshing technicals for {len(market_keys)} {market} picks…")
     for key in market_keys:
-        sym = picks_history[key]["symbol"]
+        entry = picks_history[key]
+        sym = entry["symbol"]
         try:
             tech = compute_technicals(f"{sym}{suffix}")
             if tech:
-                picks_history[key].update(tech)
-                picks_history[key]["updated_at"] = today
+                ohlcv_text = tech.pop("ohlcv_text", "")
+                entry.update(tech)
+                entry["updated_at"] = today
+
+                # Claude technical analysis — refreshed every TECH_CACHE_DAYS days
+                tech_date = entry.get("technical_date")
+                stale = tech_date is None or (
+                    date.today() - date.fromisoformat(tech_date)
+                ).days >= TECH_CACHE_DAYS
+                if stale and ohlcv_text:
+                    print(f"    {sym}: analysing chart pattern…")
+                    try:
+                        ta = analyse_technicals(sym, entry.get("name", sym), ohlcv_text)
+                        if ta:
+                            entry["technical"] = ta
+                            entry["technical_date"] = today
+                    except Exception as te:
+                        print(f"    {sym}: technical analysis failed: {te}")
         except Exception as e:
             print(f"  Technicals refresh failed for {sym}: {e}")
         time.sleep(0.3)
