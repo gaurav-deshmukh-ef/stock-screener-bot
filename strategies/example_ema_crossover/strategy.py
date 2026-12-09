@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from backtest.data_fetch import fetch_candles
+from backtest.data_fetch import fetch_ohlcv
 from backtest.costs import nse_futures_costs
 
 
@@ -16,8 +16,8 @@ def run_backtest(config: dict) -> dict:
         equity : pd.Series (index=date, values=portfolio value)
         trades : pd.DataFrame
     """
-    df = fetch_candles(
-        config["instrument_key"],
+    df = fetch_ohlcv(
+        config["underlying"],
         interval="day",
         from_date=config["from_date"],
         to_date=config["to_date"],
