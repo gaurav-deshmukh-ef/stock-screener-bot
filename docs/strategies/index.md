@@ -12,4 +12,4 @@ Generated: 2026-12-09
 
 | Strategy | Date Run | Instrument | Total Return | CAGR | Max DD | Trades | Win Rate | OOS Return | Verdict |
 |----------|----------|------------|-------------|------|--------|--------|----------|------------|---------|
-| [EMA Crossover (Template)](example_ema_crossover.md) | 2026-12-09 | Nifty Futures | -0.2% | -0.9% | -1.6% | 3 | 33.3% | -0.2% | **Needs Review (only 3 trades — insufficient sample)** |
+_No strategies run yet._
