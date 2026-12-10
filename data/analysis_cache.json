@@ -1223,5 +1223,59 @@
       "one_line": "Debt-free, cash-rich but low-return cyclical sugar company whose FY26 profit rebound is driven by other income, so caution is warranted until valuation, pledge and earnings quality are verified."
     },
     "report_file": "reports/PONNIERODE.md"
+  },
+  "CGCL": {
+    "date": "2026-12-10T07:11:50.212156",
+    "summary": {
+      "symbol": "CGCL",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 22914,
+      "roce_latest": 11.7,
+      "roe_latest": 16.5,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in 9 of last 10 years (FY26: -8,728 Cr)",
+        "Borrowings/Net worth rising to ~3.8x (Sep 2026)",
+        "Interest coverage ~1.8x, below 2x since FY19",
+        "ROCE 11.7% well below ROE 16.5%",
+        "Promoter holding diluted from 74.7% to 59.9%",
+        "Asset quality (GNPA/NNPA, NIM) and promoter pledge data not available"
+      ],
+      "one_line": "High-growth, improving-ROE NBFC at a reasonable valuation, but leverage, thin interest cover, cash burn and missing asset-quality and pledge data warrant monitoring."
+    },
+    "report_file": "reports/CGCL.md"
+  },
+  "DCMNVL": {
+    "date": "2026-12-10T07:13:09.483920",
+    "summary": {
+      "symbol": "DCMNVL",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 309,
+      "roce_latest": 4.27,
+      "roe_latest": 1.15,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "ROE/ROCE collapsed from FY22 peak to ~1% / ~4%",
+        "Highly cyclical margins (OPM 3.6%-19%)",
+        "Interest coverage below 2x in FY24-FY26",
+        "Abnormally high tax rate in FY25-FY26 (56%, 78%)",
+        "FY26 EPS Rs 1.93 vs TTM EPS Rs 26.37 - recovery unproven",
+        "Cash conversion cycle ~150 days and worsening since FY23",
+        "Negligible FII (0.55%) and falling DII holding (0.98%)",
+        "No dividends in any year",
+        "Promoter pledge data not available",
+        "FY17-FY18 financials are zero; limited true 10-year history"
+      ],
+      "one_line": "Cheap (0.83x book, 6.2x TTM P/E), deleveraging cyclical cotton-yarn spinner with weak returns on capital and unproven earnings recovery."
+    },
+    "report_file": "reports/DCMNVL.md"
   }
 }
