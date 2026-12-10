@@ -1277,5 +1277,30 @@
       "one_line": "Cheap (0.83x book, 6.2x TTM P/E), deleveraging cyclical cotton-yarn spinner with weak returns on capital and unproven earnings recovery."
     },
     "report_file": "reports/DCMNVL.md"
+  },
+  "LODHA": {
+    "date": "2026-12-10T10:10:32.997327",
+    "summary": {
+      "symbol": "LODHA",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 11,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 116946,
+      "roce_latest": 16.4,
+      "roe_latest": 15.6,
+      "debt_to_equity_latest": 0.41,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO/EBITDA fell to 39% in FY26; CFO only 28% of net profit",
+        "Borrowings rose from Rs 7,094 Cr (FY25) to Rs 10,429 Cr (Sep-26)",
+        "FY23 other income of -Rs 1,037 Cr unexplained in data",
+        "Promoter pledge data not available",
+        "Cash conversion cycle worsened to 32 days in FY26",
+        "Premium valuation: P/E 26.9x, P/BV ~4.6x"
+      ],
+      "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score."
+    },
+    "report_file": "reports/LODHA.md"
   }
 }

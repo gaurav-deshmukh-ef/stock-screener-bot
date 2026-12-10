@@ -9,9 +9,9 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
-    "rsi": 53.4,
+    "rsi": 53.5,
     "macd_bullish": false,
-    "last_price": 4327.7,
+    "last_price": 4330.9,
     "updated_at": "2026-12-10",
     "technical": {
       "trend": "Sideways",
@@ -39,9 +39,9 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 48.1,
+    "rsi": 46.1,
     "macd_bullish": false,
-    "last_price": 510.25,
+    "last_price": 505.85,
     "updated_at": "2026-12-10",
     "technical": {
       "trend": "Sideways",
@@ -219,9 +219,9 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 54.5,
+    "rsi": 54.1,
     "macd_bullish": false,
-    "last_price": 31640.0,
+    "last_price": 31550.0,
     "updated_at": "2026-12-10",
     "technical": {
       "trend": "Sideways",
@@ -249,9 +249,9 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 50.9,
+    "rsi": 50.5,
     "macd_bullish": false,
-    "last_price": 2107.6,
+    "last_price": 2104.6,
     "updated_at": "2026-12-10",
     "technical": {
       "trend": "Sideways",
@@ -279,9 +279,9 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 53.5,
+    "rsi": 51.0,
     "macd_bullish": true,
-    "last_price": 520.5,
+    "last_price": 512.0,
     "updated_at": "2026-12-10",
     "technical": {
       "trend": "Sideways",
@@ -298,5 +298,35 @@
       "signal": "Huge-volume surge from the 475-500 base to 568.80; holding above 522 keeps bullish continuation toward 610 alive."
     },
     "technical_date": "2026-12-09"
+  },
+  "IN:LODHA": {
+    "market": "IN",
+    "symbol": "LODHA",
+    "first_picked": "2026-12-10",
+    "pick_count": 1,
+    "name": "Lodha Developers Ltd",
+    "last_picked": "2026-12-10",
+    "score": 7.5,
+    "suitable_for": "Long-term",
+    "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score.",
+    "rsi": 46.2,
+    "macd_bullish": false,
+    "last_price": 1173.9,
+    "updated_at": "2026-12-10",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        1165,
+        1005
+      ],
+      "resistance": [
+        1260,
+        1328
+      ],
+      "pattern": "Lower high below 1328 after Nov rally; consolidation within broad range",
+      "breakout": "Neutral",
+      "signal": "Price is range-bound between roughly 1000 and 1330, with a rejection near 1328 and a pullback toward 1165 support."
+    },
+    "technical_date": "2026-12-10"
   }
 }
