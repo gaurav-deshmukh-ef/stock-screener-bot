@@ -1302,5 +1302,114 @@
       "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score."
     },
     "report_file": "reports/LODHA.md"
+  },
+  "CARBORUNIV": {
+    "date": "2026-12-11T11:24:32.309017",
+    "summary": {
+      "symbol": "CARBORUNIV",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 20744,
+      "roce_latest": 11,
+      "roe_latest": 4.3,
+      "debt_to_equity_latest": 0.11,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net profit down 37% in FY25 and 44% in FY26; TTM profit about 74% below FY24 peak",
+        "OPM fell to 11% from a 14-18% historical band",
+        "ROCE fell to 11% from about 20%; derived ROE 4.3%",
+        "Other income negative for three periods (FY25, FY26, TTM)",
+        "Tax rate rose to 36-40%",
+        "Headline P/E (93x) and ROE (6.92%) do not reconcile with TTM EPS and derived ROE",
+        "Thin FCF in FY25-26 (\u20b928 Cr, \u20b960 Cr) and rising borrowings",
+        "Cash conversion cycle long at 187 days; inventory about 200 days",
+        "Promoter holding drifting down to 38.85%; pledge data not available"
+      ],
+      "one_line": "Low-debt, group-backed industrial with sharply deteriorated earnings and returns since FY24, trading at a premium valuation that needs a margin and ROCE recovery to be justified."
+    },
+    "report_file": "reports/CARBORUNIV.md"
+  },
+  "SUNDRMFAST": {
+    "date": "2026-12-11T11:25:37.510235",
+    "summary": {
+      "symbol": "SUNDRMFAST",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 22606,
+      "roce_latest": 17.6,
+      "roe_latest": 13.9,
+      "debt_to_equity_latest": 0.15,
+      "pledge_pct": null,
+      "red_flags": [
+        "Cash conversion cycle worsened from 101 to 173 days (inventory 175 days)",
+        "Derived ROE fell from 27.3% (FY17) to 13.9% (FY26)",
+        "OPM compressed from ~18% to ~15-16%",
+        "Promoter holding down from 49.69% (FY22) to 46.94%",
+        "FII holding trimmed from 12.97% to 11.02%",
+        "Borrowings rose to Rs 857 Cr by Sep-26 from Rs 625 Cr at Mar-26",
+        "Premium valuation (P/E 35.2, P/BV ~5x) vs single-digit recent profit growth",
+        "Promoter pledge data not available - unverified"
+      ],
+      "one_line": "Financially sound, low-debt precision components maker with strong cash flows, but declining ROE, a lengthening cash cycle and a rich valuation limit upside; verify pledge status."
+    },
+    "report_file": "reports/SUNDRMFAST.md"
+  },
+  "COSMOFIRST": {
+    "date": "2026-12-11T11:26:46.553780",
+    "summary": {
+      "symbol": "COSMOFIRST",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2148,
+      "roce_latest": 11.2,
+      "roe_latest": 10.4,
+      "debt_to_equity_latest": 0.91,
+      "pledge_pct": null,
+      "red_flags": [
+        "Interest coverage below 3x (2.4x FY26, 1.8x FY24)",
+        "Negative free cash flow FY24-FY26 during expansion",
+        "ROCE/ROE (about 11%/10%) well below FY22 peak (31%/33%)",
+        "Borrowings up about 2.2x since FY21; interest cost up 3.5x since FY22",
+        "Payable days of 140 flatter the cash conversion cycle",
+        "Other income about 47% of FY26 PBT",
+        "Promoter holding down about 4 pts in FY25",
+        "Promoter pledge data not available (NA)"
+      ],
+      "one_line": "Cheap, cash-generative but cyclical specialty-films maker with thin interest cover, rising debt and sub-par returns on its new capacity; medium-term hold pending margin and ROCE recovery."
+    },
+    "report_file": "reports/COSMOFIRST.md"
+  },
+  "ASIANHOTNR": {
+    "date": "2026-12-11T11:27:55.130716",
+    "summary": {
+      "symbol": "ASIANHOTNR",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 2,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 1377,
+      "roce_latest": 3.4,
+      "roe_latest": 0.37,
+      "debt_to_equity_latest": 0.38,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 50.69% to 0% between Mar 2023 and Mar 2025, unexplained",
+        "Promoter pledge data unavailable",
+        "Interest coverage below 1x (FY26 -0.97x, TTM 0.02x)",
+        "FY26 operating cash flow negative (-156 Cr), funded by financing",
+        "Earnings dominated by volatile Other Income (FY25 +304 Cr, FY26 -97 Cr)",
+        "Stock P/E of 57.2 inconsistent with TTM net loss",
+        "Mar 2023 and Mar 2024 financials missing from the data",
+        "Large share dilution in FY26 (equity capital 19 Cr to 43 Cr)"
+      ],
+      "one_line": "Deleveraged and recovering in sales, but ~3% ROCE, sub-1x interest coverage, negative FY26 CFO, other-income-driven profits and no promoter holding make it a low-quality, high-risk holding."
+    },
+    "report_file": "reports/ASIANHOTNR.md"
   }
 }

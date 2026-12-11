@@ -815,5 +815,183 @@
       "one_line": "High-margin, cash-generative broker with strong FCF compounding, but the debt- and equity-funded 2025 acquisition has diluted returns and raised leverage and integration risk."
     },
     "report_file": "reports/us/BRO.md"
+  },
+  "BALL": {
+    "date": "2026-12-11T11:29:28.620442",
+    "summary": {
+      "symbol": "BALL",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 16650.9,
+      "roce_latest": 4.67,
+      "roe_latest": 16.82,
+      "debt_to_equity_latest": 1.29,
+      "pledge_pct": null,
+      "red_flags": [
+        "Yahoo trailing ratios inconsistent with FY25 annual statements",
+        "FY24 net income distorted by discontinued ops and divestiture gain",
+        "FY25 shareholder returns exceeded FCF and were debt-funded",
+        "Volatile operating cash flow; FY25 CFO helped by payables",
+        "Thin liquidity (current ratio about 1.1, quick ratio 0.60)",
+        "Interest coverage 4.4x; D/E 1.29",
+        "Tangible book value only $60M"
+      ],
+      "one_line": "Scale packaging player with improving margins and deleveraging, but low ROA, 1.3x D/E, volatile cash flow and debt-funded buybacks make it a medium-term recovery story rather than a high-quality compounder."
+    },
+    "report_file": "reports/us/BALL.md"
+  },
+  "CHD": {
+    "date": "2026-12-11T11:30:31.384869",
+    "summary": {
+      "symbol": "CHD",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 26355.3,
+      "roce_latest": 8.27,
+      "roe_latest": 18.41,
+      "debt_to_equity_latest": 0.55,
+      "pledge_pct": null,
+      "red_flags": [
+        "Recurring large impairments (FY22 $411M, FY24 $357M)",
+        "Revenue growth decelerated to 1.6% in FY25",
+        "Goodwill and intangibles are 69% of assets; tangible book value negative",
+        "Thin liquidity (current ratio ~1.07, Yahoo 0.96; quick ratio 0.58)",
+        "Premium valuation (P/E 34.25, EV/EBITDA 20.33)",
+        "Yahoo trailing FCF ($777.2M) inconsistent with FY25 annual FCF ($1,093.0M)"
+      ],
+      "one_line": "High-quality defensive cash compounder with strong ROE and FCF, held back by slowing growth, intangible-heavy balance sheet, thin liquidity and a rich valuation."
+    },
+    "report_file": "reports/us/CHD.md"
+  },
+  "CINF": {
+    "date": "2026-12-11T11:31:50.617688",
+    "summary": {
+      "symbol": "CINF",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 10,
+      "market_cap_cr": 27733.2,
+      "roce_latest": 5.84,
+      "roe_latest": 15.04,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "About 47% of 2025 pretax income from investment gains (earnings quality)",
+        "Equity investments about 80% of shareholders' equity (market sensitivity)",
+        "Gross claims +25.4% in 2025 and expenses growing faster than revenue",
+        "Forward P/E 19.58 vs trailing 10.60 implies expected earnings decline",
+        "Yahoo trailing growth, EPS and FCF figures conflict with annual statements",
+        "Only 4 years of history; combined ratio and insider transactions NA"
+      ],
+      "one_line": "Strong, low-leverage P&C insurer with solid cash flow and ROE of about 15-17%, but earnings quality depends on volatile investment gains and the forward P/E is near 20x."
+    },
+    "report_file": "reports/us/CINF.md"
+  },
+  "CTAS": {
+    "date": "2026-12-11T11:32:59.648162",
+    "summary": {
+      "symbol": "CTAS",
+      "score": 8.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 11,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 87475.7,
+      "roce_latest": 18.99,
+      "roe_latest": 38.91,
+      "debt_to_equity_latest": 0.53,
+      "pledge_pct": null,
+      "red_flags": [
+        "Premium valuation: trailing P/E 43.45, P/B 16.91, EV/EBITDA 28.93",
+        "Net income growth decelerating: 16.6% to 15.3% to 10.4%",
+        "Current ratio fell to 1.43 with ~$999M of debt now current",
+        "ROE flattered by buybacks (treasury stock $10.87B)",
+        "Goodwill and intangibles ~36% of assets; tangible book only $1.31B",
+        "Yahoo 'Operating Revenue' line does not reconcile with Gross Profit + Cost of Revenue"
+      ],
+      "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety."
+    },
+    "report_file": "reports/us/CTAS.md"
+  },
+  "KO": {
+    "date": "2026-12-11T11:34:05.120862",
+    "summary": {
+      "symbol": "KO",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 409455.1,
+      "roce_latest": 12.5,
+      "roe_latest": 40.74,
+      "debt_to_equity_latest": 1.41,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY25 FCF ($5.3B) does not cover dividends paid ($8.8B)",
+        "CFO below net income in FY24 and FY25 (FY25 CFO/NI 0.57x)",
+        "Revenue growth decelerating: 6.4% -> 2.9% -> 1.9%",
+        "Debt/Equity above 1x (1.41x derived; 1.07x Yahoo trailing)",
+        "Premium valuation: P/E 27.9, EV/EBITDA 25.1, P/B 11.0",
+        "FY25 net income boosted by non-operating gains and equity income",
+        "Only 4 years of usable history; Yahoo ratio fields show unit/basis inconsistencies"
+      ],
+      "one_line": "High-margin, high-ROA defensive franchise, but slowing growth, weak cash conversion (FCF below dividends), D/E above 1x and a premium valuation temper the score."
+    },
+    "report_file": "reports/us/KO.md"
+  },
+  "CL": {
+    "date": "2026-12-11T11:35:07.284129",
+    "summary": {
+      "symbol": "CL",
+      "score": 6.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 78045.3,
+      "roce_latest": 13.06,
+      "roe_latest": 3948.1,
+      "debt_to_equity_latest": 158.4,
+      "pledge_pct": null,
+      "red_flags": [
+        "Stockholders' equity only $54M: ROE, D/E and P/B not meaningful",
+        "FY25 impairment of $919M cut net income 26.2%",
+        "Current ratio 0.83 (below 1.0 for two straight years); current debt up to $1,117M",
+        "Revenue growth decelerating to 1.4%",
+        "Rich valuation: trailing P/E 38.2x, EV/EBITDA 16.8x",
+        "Yahoo trailing ratios appear unit-mismatched; ownership data unreliable"
+      ],
+      "one_line": "High-margin, cash-rich defensive staple with strong coverage and rising FCF, but slowing growth, near-zero equity, thin liquidity and a rich valuation make it a long-term income holding rather than a growth play."
+    },
+    "report_file": "reports/us/CL.md"
+  },
+  "ED": {
+    "date": "2026-12-11T11:36:07.515619",
+    "summary": {
+      "symbol": "ED",
+      "score": 6,
+      "suitable_for": "Long-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 44085.5,
+      "roce_latest": 2.71,
+      "roe_latest": 8.36,
+      "debt_to_equity_latest": 1.17,
+      "pledge_pct": null,
+      "red_flags": [
+        "Interest coverage only about 2.4x",
+        "Negative FCF in 3 of last 4 years (FY2025 only +$36M)",
+        "$1.3B equity issuance in 2025 (about 4.2% share count increase)",
+        "Debt/Equity above 1x (1.17x derived)",
+        "Current ratio about 1.0",
+        "2023 net income inflated by one-off gain on sale",
+        "Yahoo ratio fields inconsistent with derived values (D/E, FCF, institutional holding)"
+      ],
+      "one_line": "Stable regulated utility with strong operating margins and a 3% yield, but low returns (ROE about 8%), high leverage, thin interest coverage and debt/equity-funded negative FCF make it a defensive income holding, not a compounder."
+    },
+    "report_file": "reports/us/ED.md"
   }
 }

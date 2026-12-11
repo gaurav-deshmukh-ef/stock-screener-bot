@@ -9,10 +9,10 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
-    "rsi": 53.5,
+    "rsi": 46.3,
     "macd_bullish": false,
-    "last_price": 4330.9,
-    "updated_at": "2026-12-10",
+    "last_price": 4156.0,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -39,10 +39,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 46.1,
+    "rsi": 42.9,
     "macd_bullish": false,
-    "last_price": 505.85,
-    "updated_at": "2026-12-10",
+    "last_price": 498.25,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -63,16 +63,16 @@
     "market": "US",
     "symbol": "ABNB",
     "first_picked": "2026-12-08",
-    "pick_count": 4,
+    "pick_count": 5,
     "name": "Airbnb, Inc. (ABNB)",
-    "last_picked": "2026-12-10",
+    "last_picked": "2026-12-11",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-rich marketplace with strong returns and buybacks, but decelerating growth, falling net income and a rich valuation favour patient long-term accumulation.",
-    "rsi": 62.2,
+    "rsi": 55.0,
     "macd_bullish": true,
-    "last_price": 189.58,
-    "updated_at": "2026-12-10",
+    "last_price": 184.07,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -93,16 +93,16 @@
     "market": "US",
     "symbol": "ALLE",
     "first_picked": "2026-12-08",
-    "pick_count": 4,
+    "pick_count": 5,
     "name": "Allegion plc (ALLE)",
-    "last_picked": "2026-12-10",
+    "last_picked": "2026-12-11",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-margin, cash-generative franchise with 12% earnings CAGR and manageable leverage, but moderate revenue growth, acquisition-driven goodwill and a premium valuation temper the score.",
-    "rsi": 54.1,
+    "rsi": 43.8,
     "macd_bullish": false,
-    "last_price": 188.63,
-    "updated_at": "2026-12-10",
+    "last_price": 182.92,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -129,10 +129,10 @@
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "Best-in-class cash compounder with 33% operating margin, 33% ROA and $136B FCF, but a 38.9x P/E and ~1.0x current ratio leave little margin for error.",
-    "rsi": 53.4,
+    "rsi": 42.9,
     "macd_bullish": false,
-    "last_price": 352.27,
-    "updated_at": "2026-12-10",
+    "last_price": 341.43,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -159,10 +159,10 @@
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-rich networking compounder with ~27% revenue CAGR and 43% operating margins, but richly valued with working-capital build-up to monitor.",
-    "rsi": 54.2,
+    "rsi": 50.2,
     "macd_bullish": true,
-    "last_price": 195.0,
-    "updated_at": "2026-12-10",
+    "last_price": 188.07,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -183,16 +183,16 @@
     "market": "US",
     "symbol": "CBOE",
     "first_picked": "2026-12-08",
-    "pick_count": 4,
+    "pick_count": 5,
     "name": "Cboe Global Markets, Inc. (CBOE)",
-    "last_picked": "2026-12-10",
+    "last_picked": "2026-12-11",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative exchange operator with expanding margins, 21% ROE and low leverage, tempered by goodwill-heavy assets, data inconsistencies and a rich valuation.",
-    "rsi": 67.3,
+    "rsi": 59.0,
     "macd_bullish": true,
-    "last_price": 383.82,
-    "updated_at": "2026-12-10",
+    "last_price": 373.58,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -219,10 +219,10 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 54.1,
+    "rsi": 48.1,
     "macd_bullish": false,
-    "last_price": 31550.0,
-    "updated_at": "2026-12-10",
+    "last_price": 30450.0,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -243,16 +243,16 @@
     "market": "IN",
     "symbol": "SJS",
     "first_picked": "2026-12-09",
-    "pick_count": 1,
+    "pick_count": 2,
     "name": "S J S Enterprises Ltd",
-    "last_picked": "2026-12-09",
+    "last_picked": "2026-12-11",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 50.5,
-    "macd_bullish": false,
-    "last_price": 2104.6,
-    "updated_at": "2026-12-10",
+    "rsi": 53.8,
+    "macd_bullish": true,
+    "last_price": 2134.6,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -279,10 +279,10 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 51.0,
+    "rsi": 52.5,
     "macd_bullish": true,
-    "last_price": 512.0,
-    "updated_at": "2026-12-10",
+    "last_price": 517.95,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -309,10 +309,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score.",
-    "rsi": 46.2,
+    "rsi": 52.3,
     "macd_bullish": false,
-    "last_price": 1173.9,
-    "updated_at": "2026-12-10",
+    "last_price": 1205.7,
+    "updated_at": "2026-12-11",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -328,5 +328,35 @@
       "signal": "Price is range-bound between roughly 1000 and 1330, with a rejection near 1328 and a pullback toward 1165 support."
     },
     "technical_date": "2026-12-10"
+  },
+  "US:CTAS": {
+    "market": "US",
+    "symbol": "CTAS",
+    "first_picked": "2026-12-11",
+    "pick_count": 1,
+    "name": "Cintas Corporation (CTAS)",
+    "last_picked": "2026-12-11",
+    "score": 8.5,
+    "suitable_for": "Long-term",
+    "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety.",
+    "rsi": 48.0,
+    "macd_bullish": false,
+    "last_price": 220.3,
+    "updated_at": "2026-12-11",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        218.0,
+        212.0
+      ],
+      "resistance": [
+        228.5,
+        232.9
+      ],
+      "pattern": "Rectangle consolidation (range-bound) below the November high",
+      "breakout": "Neutral",
+      "signal": "Uptrend intact, but price is consolidating between 218 and 229; a close above 229 would signal continuation."
+    },
+    "technical_date": "2026-12-11"
   }
 }
