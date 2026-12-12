@@ -1411,5 +1411,31 @@
       "one_line": "Deleveraged and recovering in sales, but ~3% ROCE, sub-1x interest coverage, negative FY26 CFO, other-income-driven profits and no promoter holding make it a low-quality, high-risk holding."
     },
     "report_file": "reports/ASIANHOTNR.md"
+  },
+  "CHEMBONDCH": {
+    "date": "2026-12-12T11:42:45.055937",
+    "summary": {
+      "symbol": "CHEMBONDCH",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 11,
+      "market_cap_cr": 623,
+      "roce_latest": 23.6,
+      "roe_latest": 18.0,
+      "debt_to_equity_latest": 0.01,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO below net profit in every year FY21-FY26",
+        "FY24 CFO of -56 Cr and cumulative FY22-FY26 FCF of -93 Cr",
+        "Cash conversion cycle worsened from 72 to 109 days; debtor days 99 to 128",
+        "Unexplained FY24 structural break in sales, reserves and assets",
+        "FY21 is standalone and not comparable with later years",
+        "Negligible FII holding (0.65%) and shrinking shareholder base",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Debt-free, high-ROCE small-cap with recovered margins, but poor cash conversion and an unexplained FY24 structural break limit conviction."
+    },
+    "report_file": "reports/CHEMBONDCH.md"
   }
 }

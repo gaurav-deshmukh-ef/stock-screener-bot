@@ -12,7 +12,7 @@
     "rsi": 46.3,
     "macd_bullish": false,
     "last_price": 4156.0,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -42,7 +42,7 @@
     "rsi": 42.9,
     "macd_bullish": false,
     "last_price": 498.25,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -63,16 +63,16 @@
     "market": "US",
     "symbol": "ABNB",
     "first_picked": "2026-12-08",
-    "pick_count": 5,
+    "pick_count": 6,
     "name": "Airbnb, Inc. (ABNB)",
-    "last_picked": "2026-12-11",
+    "last_picked": "2026-12-12",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-rich marketplace with strong returns and buybacks, but decelerating growth, falling net income and a rich valuation favour patient long-term accumulation.",
-    "rsi": 55.0,
+    "rsi": 60.0,
     "macd_bullish": true,
-    "last_price": 184.07,
-    "updated_at": "2026-12-11",
+    "last_price": 189.61,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -93,16 +93,16 @@
     "market": "US",
     "symbol": "ALLE",
     "first_picked": "2026-12-08",
-    "pick_count": 5,
+    "pick_count": 6,
     "name": "Allegion plc (ALLE)",
-    "last_picked": "2026-12-11",
+    "last_picked": "2026-12-12",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-margin, cash-generative franchise with 12% earnings CAGR and manageable leverage, but moderate revenue growth, acquisition-driven goodwill and a premium valuation temper the score.",
-    "rsi": 43.8,
+    "rsi": 49.7,
     "macd_bullish": false,
-    "last_price": 182.92,
-    "updated_at": "2026-12-11",
+    "last_price": 186.15,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -129,10 +129,10 @@
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "Best-in-class cash compounder with 33% operating margin, 33% ROA and $136B FCF, but a 38.9x P/E and ~1.0x current ratio leave little margin for error.",
-    "rsi": 42.9,
+    "rsi": 40.6,
     "macd_bullish": false,
-    "last_price": 341.43,
-    "updated_at": "2026-12-11",
+    "last_price": 338.65,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -153,16 +153,16 @@
     "market": "US",
     "symbol": "ANET",
     "first_picked": "2026-12-08",
-    "pick_count": 4,
+    "pick_count": 5,
     "name": "Arista Networks, Inc. (ANET)",
-    "last_picked": "2026-12-10",
+    "last_picked": "2026-12-12",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-rich networking compounder with ~27% revenue CAGR and 43% operating margins, but richly valued with working-capital build-up to monitor.",
-    "rsi": 50.2,
+    "rsi": 51.1,
     "macd_bullish": true,
-    "last_price": 188.07,
-    "updated_at": "2026-12-11",
+    "last_price": 189.56,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -183,16 +183,16 @@
     "market": "US",
     "symbol": "CBOE",
     "first_picked": "2026-12-08",
-    "pick_count": 5,
+    "pick_count": 6,
     "name": "Cboe Global Markets, Inc. (CBOE)",
-    "last_picked": "2026-12-11",
+    "last_picked": "2026-12-12",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative exchange operator with expanding margins, 21% ROE and low leverage, tempered by goodwill-heavy assets, data inconsistencies and a rich valuation.",
-    "rsi": 59.0,
-    "macd_bullish": true,
-    "last_price": 373.58,
-    "updated_at": "2026-12-11",
+    "rsi": 59.4,
+    "macd_bullish": false,
+    "last_price": 374.47,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -222,7 +222,7 @@
     "rsi": 48.1,
     "macd_bullish": false,
     "last_price": 30450.0,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -243,16 +243,16 @@
     "market": "IN",
     "symbol": "SJS",
     "first_picked": "2026-12-09",
-    "pick_count": 2,
+    "pick_count": 3,
     "name": "S J S Enterprises Ltd",
-    "last_picked": "2026-12-11",
+    "last_picked": "2026-12-12",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
     "rsi": 53.8,
     "macd_bullish": true,
     "last_price": 2134.6,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -282,7 +282,7 @@
     "rsi": 52.5,
     "macd_bullish": true,
     "last_price": 517.95,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -312,7 +312,7 @@
     "rsi": 52.3,
     "macd_bullish": false,
     "last_price": 1205.7,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -333,16 +333,16 @@
     "market": "US",
     "symbol": "CTAS",
     "first_picked": "2026-12-11",
-    "pick_count": 1,
+    "pick_count": 2,
     "name": "Cintas Corporation (CTAS)",
-    "last_picked": "2026-12-11",
+    "last_picked": "2026-12-12",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety.",
-    "rsi": 48.0,
+    "rsi": 52.2,
     "macd_bullish": false,
-    "last_price": 220.3,
-    "updated_at": "2026-12-11",
+    "last_price": 223.09,
+    "updated_at": "2026-12-12",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -358,5 +358,65 @@
       "signal": "Uptrend intact, but price is consolidating between 218 and 229; a close above 229 would signal continuation."
     },
     "technical_date": "2026-12-11"
+  },
+  "US:ACN": {
+    "market": "US",
+    "symbol": "ACN",
+    "first_picked": "2026-12-12",
+    "pick_count": 1,
+    "name": "Accenture plc (ACN)",
+    "last_picked": "2026-12-12",
+    "score": 7.5,
+    "suitable_for": "Long-term",
+    "one_line": "High-ROE, cash-rich IT services leader at a reasonable valuation, held back by slow growth, falling asset turnover and rising acquisition-funded debt.",
+    "rsi": 49.2,
+    "macd_bullish": false,
+    "last_price": 238.93,
+    "updated_at": "2026-12-12",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        227.5,
+        217.0
+      ],
+      "resistance": [
+        259.4,
+        267.5
+      ],
+      "pattern": "Consolidation below highs after a pullback, forming lower highs within a range (possible bull flag)",
+      "breakout": "Neutral",
+      "signal": "Uptrend intact after the October gap rally, but price is range-bound between 227 and 265 pending a decisive break."
+    },
+    "technical_date": "2026-12-12"
+  },
+  "US:BR": {
+    "market": "US",
+    "symbol": "BR",
+    "first_picked": "2026-12-12",
+    "pick_count": 1,
+    "name": "Broadridge Financial Solutions, Inc. (BR)",
+    "last_picked": "2026-12-12",
+    "score": 7.5,
+    "suitable_for": "Long-term",
+    "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings.",
+    "rsi": 66.0,
+    "macd_bullish": true,
+    "last_price": 196.97,
+    "updated_at": "2026-12-12",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        185.0,
+        177.9
+      ],
+      "resistance": [
+        199.9,
+        205.0
+      ],
+      "pattern": "Bullish breakout from consolidation with strong green candle (Dec 8) and higher lows",
+      "breakout": "Positive",
+      "signal": "BR broke above its 185\u2013195 range on heavy volume, closing near 197; uptrend intact while above 185."
+    },
+    "technical_date": "2026-12-12"
   }
 }

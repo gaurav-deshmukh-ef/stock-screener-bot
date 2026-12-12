@@ -993,5 +993,81 @@
       "one_line": "Stable regulated utility with strong operating margins and a 3% yield, but low returns (ROE about 8%), high leverage, thin interest coverage and debt/equity-funded negative FCF make it a defensive income holding, not a compounder."
     },
     "report_file": "reports/us/ED.md"
+  },
+  "ACN": {
+    "date": "2026-12-12T11:44:13.486646",
+    "summary": {
+      "symbol": "ACN",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 141144.9,
+      "roce_latest": 11.37,
+      "roe_latest": 26.51,
+      "debt_to_equity_latest": 0.42,
+      "pledge_pct": null,
+      "red_flags": [
+        "Total debt rose from $3.1B to $13.4B over FY23-FY26",
+        "Asset turnover declined from 1.25 to 1.01",
+        "Revenue CAGR of about 5% (FY23-FY26)",
+        "Goodwill about 85% of equity; tangible book value fell to $1.8B",
+        "Limited history (4 years) and mislabelled decimal ratios in source data"
+      ],
+      "one_line": "High-ROE, cash-rich IT services leader at a reasonable valuation, held back by slow growth, falling asset turnover and rising acquisition-funded debt."
+    },
+    "report_file": "reports/us/ACN.md"
+  },
+  "ARES": {
+    "date": "2026-12-12T11:45:29.843516",
+    "summary": {
+      "symbol": "ARES",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 43068.0,
+      "roce_latest": 1.84,
+      "roe_latest": 12.33,
+      "debt_to_equity_latest": 3.33,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net income to common stockholders negative in all years (FY25: -$602M)",
+        "Interest coverage about 1.16x (FY25)",
+        "Negative tangible book value (-$2,754M)",
+        "Dividends paid ($1,757M) are 333% of net income",
+        "Retained earnings deteriorating (-$1,452M)",
+        "Trailing P/E 106x and P/B 12.5x",
+        "Share count up 25% since FY22; SBC doubled in FY25",
+        "Yahoo ratio fields appear mis-scaled and do not tie to statements"
+      ],
+      "one_line": "Strong revenue growth (22.4% 3-yr CAGR) and improved cash flow, but thin interest coverage, slipping ROE, negative GAAP earnings to common and a stretched trailing valuation limit conviction to medium-term."
+    },
+    "report_file": "reports/us/ARES.md"
+  },
+  "BR": {
+    "date": "2026-12-12T11:46:26.443320",
+    "summary": {
+      "symbol": "BR",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 22278.5,
+      "roce_latest": 12.6,
+      "roe_latest": 39.6,
+      "debt_to_equity_latest": 1.24,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 net income includes $245.2M non-operating gain (mostly unrealized investment gain)",
+        "Revenue 3-yr CAGR about 7.2%, below 10%",
+        "D/E 1.24x and current ratio 1.24",
+        "Goodwill and intangibles about 56% of assets; negative tangible book value",
+        "High P/B of 8.51; ROE inflated by buyback-reduced equity",
+        "Yahoo trailing growth ratios conflict with annual statements"
+      ],
+      "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings."
+    },
+    "report_file": "reports/us/BR.md"
   }
 }
