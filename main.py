@@ -239,7 +239,8 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
             macd_val  = entry.get("macd_bullish", False)
             price_val = entry.get("last_price")
             name_val  = entry.get("name", sym)
-            fund_report = entry.get("report_md", "")
+            report_file = (REPORT_DIR / "us" / f"{sym}.md") if market == "US" else (REPORT_DIR / f"{sym}.md")
+            fund_report = report_file.read_text(encoding="utf-8") if report_file.exists() else ""
 
             # SWING — daily
             swing_date = entry.get("swing_date")
