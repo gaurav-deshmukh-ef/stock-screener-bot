@@ -59,7 +59,43 @@
         "R:R of at least 1:1.5 with the stop placed below 4025 or by ATR"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 66,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        3700,
+        4025
+      ],
+      "target_price": 4800,
+      "thesis": "GVT&D has moved from a cyclical, loss-prone business to a nearly debt-free, high-ROCE (77%) cash generator with strong revenue and margin momentum. At about 71-73x trailing earnings and about 33x book, the price already discounts much of that improvement, and the 27-28% OPM has been proven for only about three years. The chart is range-bound (3700-4455) with RSI at 44.6 and no MACD buy signal. New money is better staged near the 3700-4025 support, while existing holders can stay invested. The target of about 4,800 is an estimate that assumes roughly 25-30% annual earnings growth with the multiple compressing to about 50x, not a figure from the report.",
+      "bullish_factors": [
+        "ROCE of 77% and ROE of about 46% (FY26), with debt/equity of 0.01 and interest coverage of 48x (FY26), 92.7x (TTM)",
+        "Revenue growth accelerated to +35% (FY25), +45% (FY26) and +41% (TTM), and net profit reached \u20b91,233 Cr in FY26",
+        "Operating cash flow of \u20b91,710 Cr and free cash flow of \u20b91,521 Cr in FY26, with positive FCF for three straight years",
+        "Institutional ownership has risen (FII about 19-20%, DII about 21%), and the company belongs to a global grid-solutions franchise with a century-long heritage",
+        "Grid expansion and power evacuation provide a sector tailwind, and the price is in a higher-low consolidation above 3700 support"
+      ],
+      "bearish_factors": [
+        "Premium valuation of 73x P/E, about 33x P/BV and about 57x EV/EBITDA leaves little margin of safety if growth or margins slow",
+        "OPM of 27-28% is far above the 10-year median of about 4-5%, so a reversion would hit earnings hard",
+        "History before FY24 was weak: losses in FY17, FY20, FY22 and FY23, and three consecutive years of falling sales",
+        "Working capital is heavy, with Debtor Days of 128, Inventory Days of 132 and a cash conversion cycle of 90 days against -58 in FY17; the CCC worsened in FY26",
+        "Technicals are neutral to weak: price is range-bound below 4455 resistance, RSI is 44.6 and there is no MACD bullish cross",
+        "Promoter pledge, current ratio, order book and the reason for the 24-point promoter stake cut in FY25 are not available, which lowers confidence",
+        "FII holding rose sharply and slipped in Sep-26 (20.39% to 19.16%), so outflows are possible"
+      ],
+      "invalidation_conditions": [
+        "Operating profit margin falls below 20% for two consecutive quarters or on a full-year basis",
+        "TTM or YoY revenue growth falls below 10%, or order inflow weakens materially",
+        "Operating cash flow falls below net profit for a full year, or the cash conversion cycle exceeds 120 days",
+        "Weekly close below 3700 (the October double-bottom support) on rising volume",
+        "Promoter pledging is found to be above 0%, or promoter holding falls below 51% without a clear explanation",
+        "FII holding falls below 10%"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "IN:THYROCARE": {
     "market": "IN",
@@ -120,7 +156,41 @@
         "Alternatively, a close above 542 on at least 1.5x the 20-day average volume"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 66,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        450,
+        490
+      ],
+      "target_price": 580,
+      "thesis": "Thyrocare is a high-return (ROCE ~35%), debt-free, cash-generative diagnostics business with revenue growth back above 20% and margins recovering to 32%. At about 48-58x earnings and 15x book against a 5-year profit CAGR of only 7.6%, it is fully valued. The sharp promoter sell-down (71% to 51%), unverified pledge status and a sideways chart add risk, so new money is better added nearer support (~450-490) than at the current ~503. Confidence is moderate because pledge, current ratio and historical P/E data are not available. The target of \u20b9580 assumes roughly 15-20% annual earnings growth and a multiple that eases to about 40-45x.",
+      "bullish_factors": [
+        "ROCE of 35% and ROE of 28% are back at pre-FY23 levels, with near-zero debt (D/E 0.10).",
+        "Operating cash flow exceeded net profit in all 10 years, and FY26 free cash flow was \u20b9198 Cr.",
+        "Revenue growth re-accelerated to about 20% or more (FY25 +20%, FY26 +21%, TTM +22%), and operating margin recovered from 23% to 32%.",
+        "Asset turnover is improving (1.11x in FY26 from 0.83x in FY23), and the dividend yield is 1.76%.",
+        "FII holding is rebuilding (2.4% in Mar 25 to 9.4% in Sep 26), and the price is holding above the 490 support."
+      ],
+      "bearish_factors": [
+        "Valuation is rich: about 48-58x earnings and 15x book against a 5-year profit CAGR of 7.6% and revenue CAGR of 10.9%.",
+        "Promoter holding fell from 71.06% to 51.02% in 18 months with no reason given, and pledge data is not available.",
+        "Earnings are volatile (FY23 net profit -64%), so pricing power and margins are not fully reliable.",
+        "TTM net profit (\u20b9143 Cr) is below FY26 (\u20b9163 Cr) because of negative other income (-\u20b932 Cr), which is unexplained.",
+        "Payouts above 100% in 6 of 10 years limit reinvestment, and the cash conversion cycle is flattered by stretched payables.",
+        "The technical trend is sideways, with RSI at 45.5 and no MACD bullish crossover, so there is no momentum catalyst yet."
+      ],
+      "invalidation_conditions": [
+        "A weekly close below \u20b9456 (the lower support), which would break the range structure.",
+        "Promoter holding falling below about 40%, or pledged shares disclosed above 10% of promoter holding.",
+        "Operating margin falling back below 25% for two consecutive quarters, or revenue growth falling below 10% YoY.",
+        "ROCE falling below 20%, or operating cash flow dropping below net profit in a full year.",
+        "Net profit not rising above the FY26 level of about \u20b9163 Cr on a TTM basis within the next 4 quarters, which would make the ~50x multiple unsupportable."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:ABNB": {
     "market": "US",
@@ -150,7 +220,42 @@
       "breakout": "Neutral",
       "signal": "Uptrend intact above 170 after earnings gap; a close above 190 would confirm continuation, below 170 risks pullback."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 68,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        165.0,
+        178.0
+      ],
+      "target_price": 215.0,
+      "thesis": "Airbnb is a high-quality, asset-light marketplace with 20.8% operating margins, $4.6B of operating cash flow, about $8.9B of net cash and large buybacks, and the technical trend is constructive. At roughly 29x forward and about 44x derived trailing earnings, it is priced for sustained double-digit growth even as revenue growth slows (18.1% to 12.0% to 10.3%), opex outgrows revenue and net income has fallen two years running. The risk/reward is balanced at about $190, so the better entry is a pullback toward the $170 support area. The target of about $215 assumes roughly 10% earnings growth plus buyback accretion, with some multiple compression.",
+      "bullish_factors": [
+        "Asset-light two-sided marketplace with stable 82-83% gross margin and a 20.8% operating margin in FY25",
+        "Operating cash flow grew from $3.4B to $4.6B over FY22-FY25, with about $8.9B of net cash and a debt/equity ratio of 0.25",
+        "Buybacks of $3.8B in FY25 (about 82% of CFO) cut shares outstanding from 638M to 602M and more than offset SBC dilution",
+        "Revenue CAGR of 13.4% over FY22-25, with deferred revenue rising from $1.18B to $1.74B",
+        "Technical uptrend is intact (higher lows after the earnings gap-up, RSI 60, MACD bullish cross), with price about 4% below the 52-week high of $197.87"
+      ],
+      "bearish_factors": [
+        "Revenue growth has decelerated for two straight years, to 10.3%, while the valuation still prices in double-digit growth",
+        "Opex grew 14.1% against revenue growth of 10.3%, and the operating margin fell from 23.0% to 20.8%",
+        "Net income fell 44.7% in FY24 and 5.2% in FY25, and interest income ($705M, 22.5% of pretax income) is declining",
+        "Valuation is rich: P/E 34.6 per Yahoo and about 43.8 derived, EV/EBITDA 31.2 per Yahoo and about 39.7 derived, P/B 11.65 per Yahoo and about 13.4 derived",
+        "SBC is heavy at 13% of revenue, the current ratio fell to 1.38, and $1,999M of debt is now current",
+        "Cyclical travel demand and a beta of 1.23, plus a price that sits near resistance at $190-198",
+        "Data gaps lower confidence: capex is NA for FY23-25, interest coverage and insider transactions are NA, several Yahoo ratios conflict with the statements, and the report shows two different prices ($184.18 and $189.61)"
+      ],
+      "invalidation_conditions": [
+        "Annual revenue growth falls below 8% with no offsetting margin expansion",
+        "Operating margin falls below 18% on a full-year basis as opex keeps outgrowing revenue",
+        "Operating cash flow falls below $4.0B, or FCF conversion drops well below net income once capex is disclosed",
+        "Weekly close below $160 (the second support level), which would break the post-earnings higher-low structure",
+        "Buybacks are cut sharply, or net cash falls below about $5B, because the $1,999M of current debt is refinanced on poor terms or funded by cash burn"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:ALLE": {
     "market": "US",
@@ -212,7 +317,40 @@
         "Confirmation that no earnings or major event falls within the 2-15 day holding window"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 74,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        175.0,
+        184.0
+      ],
+      "target_price": 220.0,
+      "thesis": "Allegion is a high-quality, cash-generative franchise with expanding margins (operating margin 17.9% to 21.1%), a 12% earnings CAGR and FCF of about 107% of net income. At roughly 23.7x trailing P/E, 18.8x forward P/E and 16.3x EV/EBITDA, with revenue growth of only about 7.5% and goodwill at 52% of assets, much of the quality is already priced in. The technical trend is bullish but consolidating just below resistance (195.4) with a neutral RSI, so a pullback toward support offers a better risk/reward than buying near current levels. Confidence is slightly reduced because the report's price ($190.48) differs from the live price ($186.15), and institutional and insider data are unreliable or unavailable.",
+      "bullish_factors": [
+        "Operating margin expanded every year, from 17.9% to 21.1%, and gross margin from 40.4% to 45.2%, which points to pricing power and favourable mix.",
+        "Strong cash conversion: CFO of $783.8M and FCF of $685.7M in 2025, with CFO above net income in all four years and low capex at 2.4% of revenue.",
+        "Earnings CAGR of 12.0% outpaces revenue growth, and the forward P/E of 18.8x implies continued earnings growth.",
+        "Interest coverage improved to 8.5x and net debt is about 1.6x EBITDA, which is manageable and supports dividends (yield 1.16%) and buybacks.",
+        "Technical uptrend is intact after the October gap-up, with a bull-flag consolidation and support at 183.6 and 175.0."
+      ],
+      "bearish_factors": [
+        "Valuation is rich (P/E 23.7x, EV/EBITDA 16.3x, P/B about 7.4x), which leaves limited margin of safety.",
+        "Revenue growth is moderate (3-year CAGR 7.5%, a 3.3% dip in 2024) and partly acquisition-driven. Profit growth is decelerating (18% to 10.6% to 7.7%).",
+        "Goodwill and intangibles are $2.74B (52% of assets) and tangible book value is negative (-$670.8M), so there is integration and impairment risk.",
+        "Asset turnover fell to 0.78 in 2025, ROE is declining (48.6% to 31.1%), the effective tax rate has risen to 16.2%, and inventory is up about 23%.",
+        "The stock sits near its 52-week high with no confirmed breakout (the MACD has no bullish cross and RSI is about 50), and data quality is limited (4 years of history, mis-scaled Yahoo ratios, price mismatch)."
+      ],
+      "invalidation_conditions": [
+        "A weekly close below 175 (the second support level), which would break the post-earnings uptrend structure.",
+        "Operating margin falling below 19% on a trailing basis, which would reverse the pricing-power and mix thesis.",
+        "Organic revenue declining year over year for two consecutive quarters, or total revenue growth below 3%.",
+        "Free cash flow dropping below 90% of net income, or net debt/EBITDA rising above 2.5x because of further debt-funded acquisitions.",
+        "A material goodwill impairment, or interest coverage falling below 5x."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:AAPL": {
     "market": "US",
@@ -242,7 +380,44 @@
       "breakout": "Neutral",
       "signal": "Uptrend intact, but price is consolidating between 342 and 360; a close above 361 would confirm a bullish breakout."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 68,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        310,
+        335
+      ],
+      "target_price": 380,
+      "thesis": "Apple is a high-quality compounder with a 33% operating margin, $136B of FCF, falling leverage and revenue growth that re-accelerated to 15.1%. At 38.9x trailing and 33x forward earnings, with a 7.7% 3-year revenue CAGR, the stock is fully valued and has little margin for error. The technical picture is also mixed: the summary calls the trend bullish but range-bound, while the supplied price of 338.65 (versus 349.46 in the fundamental report) sits below the 342.5 support, RSI is 40.6 and the MACD is not bullish. Better risk/reward comes from staggered accumulation on pullbacks toward the 310-335 zone. Confidence is reduced by the price discrepancy and data-quality caveats (ambiguous FY2026 column, mixed ratio scales, no peer or historical valuation data).",
+      "bullish_factors": [
+        "Exceptional profitability: operating margin up from 29.8% to 33.0% in three years, ROA of 32.7%, and a gross margin of 48.8% that points to pricing power.",
+        "Strong cash generation: CFO of $145B and FCF of $136B (28.4% margin) with capex at only 1.9% of revenue.",
+        "Revenue growth accelerated from 2.0% to 6.4% to 15.1%, and profit growth of 18-19% exceeds revenue growth, which shows operating leverage.",
+        "Shareholder-friendly capital allocation: buybacks and dividends of about 75% of FCF, shares outstanding down 6.5%, total debt down from $111B to $80B.",
+        "R&D of $45.8B (up 32.5%) signals continued reinvestment in the product cycle.",
+        "The technical trend is described as intact and bullish, with a possible breakout above 360.83-361."
+      ],
+      "bearish_factors": [
+        "Premium valuation (P/E 38.9x, forward 33x, EV/EBITDA 29.8x) against a 7.7% revenue CAGR; no peer or historical comparison is available to justify it.",
+        "Price of 338.65 is below the 342.5 support, RSI is 40.6 and there is no MACD bullish cross, so near-term momentum is weak and conflicts with the 'Bullish' trend label.",
+        "Thin liquidity: the current ratio was below 1.0 until the latest year (now 1.02) and the quick ratio is 0.83.",
+        "Inventory rose 154% in one year ($5.7B to $14.5B) and drained $8.9B of cash flow.",
+        "ROE (118%) and P/B (45x) are distorted by buybacks and are not useful valuation signals.",
+        "Data-quality issues: price mismatch between sections, an ambiguous FY2026 column, mixed ratio scales, and FY2022 largely blank.",
+        "Segment mix, services data, regulatory and supply-chain risk, and insider transactions are not supplied (NA)."
+      ],
+      "invalidation_conditions": [
+        "Weekly close below the 331.65 support, followed by a sustained break below about 300, which would end the uptrend and range structure.",
+        "Revenue growth falling below 5% YoY for two consecutive reporting periods, which would undermine the multiple.",
+        "Operating margin falling below 30%, reversing the roughly 320 bps expansion of the past three years.",
+        "Free cash flow falling below $100B on a trailing basis, or CFO below net income for two consecutive years.",
+        "Inventory continuing to build faster than revenue (for example, another increase of more than 50% YoY) alongside weakening cash conversion.",
+        "Current ratio falling back below 0.9 together with rising debt, reversing the deleveraging trend."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:ANET": {
     "market": "US",
@@ -304,7 +479,43 @@
         "Confirm no earnings or major event risk within the holding window"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 74,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        165.0,
+        185.0
+      ],
+      "target_price": 230.0,
+      "thesis": "Arista is a high-quality compounder with a 27% revenue CAGR, 43% operating margin, about 28% ROE, a net-cash balance sheet and $4.25B of FCF. At roughly 51x trailing and 32x forward P/E (about 69x on FY2025 statements), the stock is priced for sustained high growth, and the price is range-bound between 164 and 217 with no confirmed breakout. Rising receivables and inventory, falling asset turnover and a 1.60 beta make accumulating nearer support a better risk/reward than buying at about 190. The $230 target is a rough estimate, about 31x implied forward EPS of roughly $6 grown about 20%; EPS estimates are not supplied, so treat it with moderate confidence.",
+      "bullish_factors": [
+        "Revenue grew from $4.4B to $9.0B over FY2022-25 (27.1% CAGR), re-accelerating to +28.6% in FY2025 on AI, data center and campus demand.",
+        "Operating margin expanded from 34.9% to 42.8%, gross margin held at 64.1%, and ROE stayed stable at about 28% while equity nearly tripled.",
+        "Net-cash balance sheet with about $10.7B of cash and investments, no reported debt, a 3.05 current ratio and FY2025 FCF of $4.25B (47% margin).",
+        "Deferred revenue rose sharply (current $4.0B vs $0.6B in FY2022; non-current $1.4B vs $0.4B), suggesting growing multi-period customer commitments.",
+        "Shareholder-friendly capital allocation: $1.6B of FY2025 buybacks more than offset SBC dilution (4.9% of revenue).",
+        "Technicals are constructive: the uptrend since March persists, the MACD has a bullish signal-line cross, RSI is neutral at 51, and support sits at 164-184."
+      ],
+      "bearish_factors": [
+        "Demanding valuation: 51x trailing and 32x forward P/E, with FY2025-based multiples of about 69x P/E and 19.5x P/B; there is little margin for an earnings miss.",
+        "Working-capital warning signs: receivables rose 65% vs revenue +29% (DSO about 59 to 76 days), inventory is about 253 days of cost of revenue, and prepaids rose 139%.",
+        "Asset turnover fell every year (0.65 to 0.46), and FY2025 CFO was boosted by a large working-capital and deferred revenue inflow.",
+        "Profit growth is decelerating (54% to 37% to 23%) and operating margin gains are flattening near 43%.",
+        "Price is range-bound under 217 resistance after a lower high, and the 1.60 beta implies large drawdowns in a market sell-off.",
+        "Data gaps lower confidence: customer concentration, competitive share, insider transactions and interest expense are not available, and Yahoo ratios conflict with the annual statements."
+      ],
+      "invalidation_conditions": [
+        "Weekly close below the 164 support level, which would break the uptrend since March.",
+        "Year-over-year revenue growth falling below 15% for two consecutive quarters.",
+        "Operating margin falling below 38% or gross margin below 60% on a sustained basis.",
+        "DSO rising above about 85 days, or inventory days continuing to rise while CFO falls below net income.",
+        "Evidence of major customer concentration loss or purchase-commitment write-downs, such as inventory or prepaid write-offs.",
+        "Forward EPS estimates cut by more than 15% with no offsetting multiple support."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:CBOE": {
     "market": "US",
@@ -334,7 +545,42 @@
       "breakout": "Positive",
       "signal": "Price closed at 388.74, a new 180-day high above prior 378.83 resistance, confirming a bullish breakout."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 74,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        350.0,
+        372.0
+      ],
+      "target_price": 425.0,
+      "thesis": "Cboe is a high-quality exchange operator with expanding margins (24.5% to 32.1% operating), 21.4% ROE, falling leverage (0.31x D/E) and strong cash conversion. The stock trades near its 52-week high, and the screener multiples (27x P/E, 19x EV/EBITDA) conflict with figures derived from FY25 data (about 36x P/E, 23x EV/EBITDA). That leaves limited margin of safety, so I would accumulate on pullbacks toward support rather than chase the breakout. The inputs also disagree on price (CMP $379.68, current price $374.47, technical close $388.74 above the stated 52-week high of $383.80), so confidence is reduced.",
+      "bullish_factors": [
+        "Operating margin expanded from 24.5% (FY22) to 32.1% (FY25), and FY25 operating income grew 28.2% on 15.1% revenue growth, showing strong operating leverage.",
+        "Net revenue (gross profit) grew at an 11.8% CAGR over FY22-FY25, and FY25 net income reached $1,100M.",
+        "Financial health is strong: D/E fell from 0.54x to 0.31x, interest coverage is 29x, CFO exceeded net income in every year, and FCF was $1,681.6M in FY25.",
+        "Shareholder returns are rising: dividends grew at a 10.7% CAGR, with a 25.8% payout ratio that leaves room for further growth.",
+        "The technical trend is bullish, with higher highs, a consolidation base at 350-370 and a reported breakout to new 180-day highs. RSI is 59.4, not overbought.",
+        "Beta is low at 0.34, which suggests defensive characteristics, and the exchange and derivatives franchise has network effects and regulatory barriers (qualitative view)."
+      ],
+      "bearish_factors": [
+        "Valuation is demanding: derived P/E is about 36x, P/B about 7.7x and EV/EBITDA about 23x, and the screener's lower multiples do not reconcile with FY25 statements.",
+        "The price is near the 52-week high (about 1% below), with resistance at 377-378 and 400. The MACD has no bullish signal-line cross, so momentum confirmation is incomplete.",
+        "Goodwill and intangibles are about 48% of assets, and impairments recurred in FY22 ($460.9M), FY24 ($81.0M) and FY25 ($46.7M write-off), which points to acquisition risk.",
+        "FY25 CFO was flattered by a $528.6M working-capital inflow (about $1,224M excluding it), so the FY25 cash flow level may not be sustainable.",
+        "Revenue is cyclical and volume-dependent (down 4.7% in FY23), and the 3-year revenue CAGR is only 6.0%. Asset turnover declined from 0.57 to 0.51.",
+        "Data quality is poor: ratios are in inconsistent units, institutional and insider holding data are unreliable, and prices conflict across inputs. Industry tailwind and peer comparison data are not available."
+      ],
+      "invalidation_conditions": [
+        "A weekly close below the 350.26 support level, which would break the 350-370 consolidation base and negate the bullish breakout.",
+        "Operating margin falls back below 28% (versus 32.1% in FY25), indicating loss of operating leverage or fee pricing pressure.",
+        "Annual net revenue declines more than 5% year over year, or net revenue growth falls below 5% for two consecutive years.",
+        "Further goodwill or intangible impairments exceeding $100M in a single fiscal year, or a large debt-funded acquisition that pushes D/E above 0.5x.",
+        "Operating cash flow excluding working-capital effects falls below net income, or FCF falls below $1,000M."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "IN:POWERINDIA": {
     "market": "IN",
@@ -395,7 +641,40 @@
         "Entry with R:R of at least 1:1.5 and a stop of roughly 2-3% below entry"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 66,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        26300,
+        28500
+      ],
+      "target_price": 35500,
+      "thesis": "Fundamentals are excellent: revenue growth has accelerated to +27.6%, OPM has expanded to 15.6%, ROCE is 29%, the company is virtually debt-free, and the cash conversion cycle is negative. At \u20b930,790 against latest EPS of \u20b9221.63, trailing P/E is about 139x, which already prices in years of strong growth, and peer and historical multiples are not provided. With a sideways technical setup (RSI 50, no MACD cross), risk/reward is balanced. Accumulating near the 26,300\u201328,500 support zone is more attractive than buying at the current price.",
+      "bullish_factors": [
+        "Revenue growth accelerated for three straight years (+17.2%, +21.9%, +27.6%), and net profit rose from \u20b9164 Cr to \u20b9988 Cr between Mar-24 and Mar-26",
+        "OPM rose from 5.6% (Mar-23) to 15.6% (Mar-26), ROCE reached 29% and ROE 19.1%",
+        "Balance sheet is nearly debt-free (D/E 0.02) with interest coverage of 48x and CFO of \u20b91,245 Cr, above net profit",
+        "Negative cash conversion cycle (\u221242 days) means suppliers and other liabilities fund operations",
+        "FII holding rose to 11.68% in Mar-26 (11.96% in Sep-26), showing growing institutional interest"
+      ],
+      "bearish_factors": [
+        "Trailing P/E of about 139x (price / latest EPS) leaves little margin of safety, and peer and historical valuation data are NA",
+        "OPM of 15.6% is a sharp step up from 6\u201310% in prior years, so sustainability is unproven and any reversion would hit earnings hard",
+        "Asset turnover has fallen from 0.94x to 0.68x, and \u20b98,287 Cr of Other Liabilities creates dependence on customer and supplier funding",
+        "Technicals are range-bound (30,000\u201333,000) with a neutral breakout signal and no momentum confirmation",
+        "Promoter pledge data and the current ratio are NA; other income is about 14% of PBT; earlier earnings were volatile (profit fell to \u20b994 Cr in Mar-23)"
+      ],
+      "invalidation_conditions": [
+        "Weekly close below 26,300 support, which would break the post-October rebound structure",
+        "Operating margin falling back below 11% in any reported annual period, which would show the margin expansion was not sustainable",
+        "Annual revenue growth falling below 10%, or CFO dropping below net profit for a full year",
+        "Promoter pledge, once disclosed, rising above 0%, or a sustained fall in FII holding below 8%",
+        "Asset turnover falling further below 0.60x without a matching rise in operating profit"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "IN:SJS": {
     "market": "IN",
@@ -457,7 +736,41 @@
         "R:R of at least 1:1.5 at the planned entry"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 72,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        1980,
+        2060
+      ],
+      "target_price": 2600,
+      "thesis": "SJS is a high-quality, near-debt-free compounder with about 30% sales and profit CAGR, ROCE near 29% and CFO above net profit for eight straight years. At roughly 30-33x P/E and 6.9x P/BV, with TTM profit flattered by about \u20b950 Cr of other income, the stock is fully valued. The chart is range-bound at 2030-2250 with no breakout, and promoter pledge status is unknown after the promoter stake fell to about 20%. Existing holders can stay invested, and new buyers should wait for a pullback toward support or a close above 2250. The \u20b92,600 target (about 22% upside) assumes continued mid-to-high teens earnings growth and a stable multiple; it is my estimate, not a figure from the data.",
+      "bullish_factors": [
+        "Sales CAGR of about 30.5% and profit CAGR of about 29% over FY21-FY26, with TTM revenue of \u20b91,047 Cr still growing about 26%",
+        "ROCE of 28.6% and OPM of 28-29%, recovering from the FY24 trough of 24%",
+        "Debt/Equity of 0.02-0.03x and interest coverage of about 58x, with positive free cash flow for 8 straight years",
+        "CFO above net profit for 8 consecutive years (FY26: \u20b9224 Cr vs \u20b9172 Cr)",
+        "Institutional ownership is strong (FII about 16%, DII about 34%), and the MACD is bullish with RSI neutral at 53"
+      ],
+      "bearish_factors": [
+        "Rich valuation: about 30-33x P/E and 6.9x P/BV, with about 39.8x on FY26 earnings, leaves little room for execution slips",
+        "Promoter holding fell from 50.37% to 19.99%, the reason is not in the data, and pledge data is not available (unverified risk)",
+        "TTM other income of about \u20b950 Cr (about 17% of PBT) flatters earnings quality",
+        "Technicals are sideways, with no breakout above 2250 and resistance at 2250 and 2420",
+        "Cyclical auto and appliance end-markets, working capital intensity (CCC about 81 days) and heavy capex (fixed assets up from \u20b9404 Cr to \u20b9481 Cr in six months)",
+        "Current ratio, governance and related-party data are not available, which lowers confidence"
+      ],
+      "invalidation_conditions": [
+        "Exchange filings show material promoter pledging, or the promoter stake falls below 15% without a clear rationale",
+        "Quarterly OPM falls below 24% for two consecutive quarters, or TTM revenue growth drops below 10%",
+        "CFO falls below net profit for a full fiscal year, or the cash conversion cycle rises back above 110 days",
+        "Price closes below 1,980 and then below 1,873 (the recent base) on volume, which would break the higher-low structure",
+        "Core operating profit excluding other income stagnates while the P/E stays above 30x, or ROCE falls below 20%"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "IN:APCOTEXIND": {
     "market": "IN",
@@ -521,7 +834,42 @@
         "Clarity on the catalyst behind the 12/07-12/08 volume spike"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 70,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        480,
+        522
+      ],
+      "target_price": 640,
+      "thesis": "Apcotex is a low-debt (D/E 0.15-0.20x), cash-generative specialty rubber and latex business. Revenue CAGR is about 22% over 5 years, ROCE has recovered to about 20%, and the stock trades at about 15-16x TTM earnings. Margins and returns are highly cyclical (OPM 7-16%, ROE 6.8-25%), institutional ownership is very thin, and pledge data and current ratio are unavailable, so confidence is reduced. The price of \u20b9515.9 is already near the top of a sensible entry zone with sideways technicals, so adding on dips toward \u20b9480-520 offers a better risk/reward than chasing. The \u20b9640 target assumes EPS of about \u20b940 at about 16x, against TTM EPS of roughly \u20b933 (derived from TTM profit and market cap).",
+      "bullish_factors": [
+        "Revenue compounded about 21.7% a year over FY21-FY26, and TTM OPM of 16% is the highest in the series",
+        "Record FY26 operating cash flow of \u20b9203 Cr and free cash flow of \u20b9165 Cr, with cash conversion cycle improved from 105 to 40 days",
+        "Conservative balance sheet (D/E 0.15x in FY26, interest coverage 13x or more) and stable promoter holding of about 58%",
+        "ROCE has recovered to about 20% as the FY23 capacity is absorbed, with asset turnover rising from 1.22x to 1.51x",
+        "Valuation is moderate at about 15-16x P/E and about 10.8x EV/EBITDA (indicative), and FII holding is rising from a low base",
+        "Technicals show a volume-backed breakout from a \u20b9475-500 base and a bullish MACD cross, with RSI neutral at 52"
+      ],
+      "bearish_factors": [
+        "Earnings are highly volatile, with net profit swinging between \u20b917 Cr and \u20b9171 Cr and OPM never above 16%, so the moat is only moderate",
+        "Sep-26 borrowings rose from \u20b996 Cr to \u20b9141 Cr, other assets rose by \u20b9132 Cr and CWIP jumped from \u20b911 Cr to \u20b966 Cr, pointing to working-capital build and a new capex cycle",
+        "Promoter pledge data and current ratio are not available, so those risks cannot be assessed",
+        "Institutional ownership is very low (FII 1.56%, DII 0.51%, with DII down from 2.23%), which limits liquidity and coverage",
+        "The trend is sideways and price is below the \u20b9568.80 resistance, with the next resistance at \u20b9611",
+        "Depreciation rose from \u20b915 Cr to \u20b950 Cr, so profits are sensitive to capacity utilisation, and cash flow lagged profit in 4 of 10 years"
+      ],
+      "invalidation_conditions": [
+        "A weekly close below \u20b9476 (base support), which would negate the breakout structure",
+        "TTM OPM falling back below 10% or quarterly net profit falling more than 30% YoY for two consecutive quarters",
+        "ROCE falling below 13% again, or debt/equity rising above 0.4x without matching growth in EBITDA",
+        "Promoter pledge, once verified, exceeding 10% of promoter holding, or any promoter stake reduction below 55%",
+        "FY27 operating cash flow below net profit while borrowings keep rising, signalling that the working-capital build is not reversing"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "IN:LODHA": {
     "market": "IN",
@@ -581,7 +929,41 @@
         "Breakout entry: a daily close above 1260 (ideally above 1328) on volume of at least 1.5x the 20-day average, with a bullish MACD crossover and RSI below 75"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 66,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        1005,
+        1165
+      ],
+      "target_price": 1450,
+      "thesis": "Lodha has improved sharply on leverage (D/E 0.4x), margins (OPM 30-33%) and ROCE (~16%), and profit has compounded for three years. At \u20b91,259, about 8% above the report's \u20b91,170 CMP, the stock trades near 29x P/E and 5x book. That is full given weak cash conversion (CFO 28% of PAT in FY26), rising borrowings and a sideways chart rejected near 1,328. A new position is better built on pullbacks toward 1,005-1,165, and the 12-24 month target of about \u20b91,450 assumes roughly 20% EPS growth at 22-24x P/E. Pledge data, EV/EBITDA and the current ratio are not available, which lowers confidence.",
+      "bullish_factors": [
+        "Deleveraging from D/E 6.7x (FY19) to ~0.4x, with interest coverage of 7.6-8.8x",
+        "Structural margin and return expansion: OPM 15% (FY20) to 33% (TTM), ROCE 6% to 16.4%",
+        "Strong growth momentum: revenue +34% in FY25 and +21% in FY26, net profit +78% and +24%, with TTM profit up ~27% vs FY26",
+        "Institutional support: FII holding of 25.3% (Sep-26) and promoter holding of ~70-72%",
+        "Dividends have been paid since FY23, and operating cash flow was positive in 9 of the last 10 years"
+      ],
+      "bearish_factors": [
+        "Cash conversion is deteriorating: CFO/EBITDA fell from 143% (FY23) to 39% (FY26), and FCF fell from \u20b92,674 Cr to \u20b9709 Cr",
+        "Borrowings rose about 40% in FY26 and again to \u20b910,429 Cr (Sep-26), with ~420 working capital days",
+        "Rich valuation of 26.9x P/E (about 29x at the current price) and 4.6x P/BV (about 5x at the current price), with a dividend yield of only 0.36%",
+        "Technicals are range-bound: price was rejected near 1,328 and the MACD has no bullish crossover. RSI of 60 leaves limited upside before resistance at 1,260-1,328",
+        "Cyclical, MMR/Pune-concentrated business: revenue fell 56% in FY21 and earnings were volatile in FY20-FY23",
+        "Promoter pledge data is not available, and promoter holding slipped to 70.29% in Sep-26 from 72.27%"
+      ],
+      "invalidation_conditions": [
+        "CFO stays below 40% of net profit for another full fiscal year (FY27) while borrowings keep rising",
+        "Debt/Equity rises above 0.8x or interest coverage falls below 4x",
+        "TTM operating margin falls below 25% or annual revenue declines year-on-year",
+        "Exchange filings show material promoter pledging, or promoter holding falls below 65% without a clear reason",
+        "Weekly close below 1,005 support, which would break the 1,000-1,330 range and invalidate the base-building view"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:CTAS": {
     "market": "US",
@@ -643,7 +1025,37 @@
         "A defined stop below support with R:R of at least 1:1.5"
       ]
     },
-    "swing_date": "2026-12-14"
+    "swing_date": "2026-12-14",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 72,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        205.0,
+        218.0
+      ],
+      "target_price": 240.0,
+      "thesis": "Cintas is a high-quality compounder with 23% operating margins, 19% ROA, 1.14x cash conversion and low leverage. At 43x trailing and 36x forward earnings, with a PEG near 3x and profit growth slowing to about 10%, the valuation already prices in sustained double-digit growth. Upside to a roughly $240 target (about 8% plus a 0.9% yield) is modest, so holding or accumulating on pullbacks toward 205-218 is better than chasing price inside the 218-229 range. Confidence is reduced because historical valuation multiples, peer comparisons and insider transaction data were not supplied.",
+      "bullish_factors": [
+        "Operating margin widened from 20.4% to 23.3% over three years, ROA rose to 19.0%, and ROE is 38.9% (partly flattered by buybacks)",
+        "Revenue grew every year at roughly 8-9%, net income compounded at about 14% over three years, and CFO exceeded net income each year (FCF $1.88B, about 16.7% margin)",
+        "Conservative balance sheet: debt/equity 0.53x, interest coverage 24.7x, net debt/EBITDA about 0.68x; dividends and buybacks are funded from internal cash flow",
+        "Technical trend is bullish and intact, with price holding above support at 212-218 and RSI neutral at 52 (room to run); a close above about 229 would signal continuation toward the 52-week high near 233"
+      ],
+      "bearish_factors": [
+        "Rich valuation: trailing P/E 43.5, forward P/E 35.8, EV/EBITDA 28.9, P/B 16.9, PEG about 3.1x; multiple compression risk is high if growth slows",
+        "Growth is decelerating: net income growth slowed from 16.6% to 15.3% to 10.4%, revenue CAGR is about 8.5% (below the 10% checklist threshold), and margin gains are slowing",
+        "Liquidity weakened: current ratio fell to 1.43 from 2.09, quick ratio is 0.72, about $999M of debt is now current, and the working capital outflow widened to -$422.7M",
+        "Goodwill and intangibles are about 36% of assets, tangible book is only about $1.3B, and inventory is heavy (about 113 days); the technical picture is range-bound with no MACD bullish cross"
+      ],
+      "invalidation_conditions": [
+        "Weekly close below 205 (below the 212-218 support zone) with deteriorating momentum, signalling a break of the uptrend",
+        "Annual revenue growth falls below 6% or net income growth falls below 7%, which would make a 35x+ forward multiple hard to defend",
+        "Operating margin contracts below 22% from 23.3%, or CFO/net income drops below 1.0x",
+        "Current ratio stays below 1.3x or net debt/EBITDA rises above 1.5x without a clear refinancing plan for the current debt, or debt-funded M&A or buybacks raise leverage materially"
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:ACN": {
     "market": "US",
@@ -673,7 +1085,40 @@
       "breakout": "Neutral",
       "signal": "Uptrend intact after the October gap rally, but price is range-bound between 227 and 265 pending a decisive break."
     },
-    "technical_date": "2026-12-12"
+    "technical_date": "2026-12-12",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 76,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        222.0,
+        236.0
+      ],
+      "target_price": 275.0,
+      "thesis": "Accenture is a high-quality, cash-generative franchise (ROE ~26.5%, FCF ~$11.6B, operating margin 15.4%) trading at a reasonable 15.1x forward P/E. Revenue growth is only mid-single-digit (~5% 3-yr CAGR), leverage and goodwill are rising, and price is range-bound between ~227 and ~265 with no confirmed breakout. That argues for holding and adding on pullbacks toward support rather than chasing. The target assumes roughly 17x forward EPS of about $15.9 (derived from price and forward P/E), plus modest earnings growth. No peer or historical valuation data was supplied, which lowers confidence in the valuation call.",
+      "bullish_factors": [
+        "Strong returns and earnings quality: ROE 24.6-26.7% in every year, and CFO above net income in all four years (FY26 about 1.48x).",
+        "FCF of $11.6B is about an 8.2% yield on market cap (about 6.7% after deducting stock-based compensation), and funds a 2.86% dividend and buybacks.",
+        "Operating leverage: operating margin rose from 13.7% to 15.4% and net income growth (~6.8% CAGR) outpaced revenue growth.",
+        "Forward P/E (15.1) is below trailing P/E (18.2), implying expected EPS growth. Scale and the AI, cloud and cybersecurity service lines support demand for large integrators.",
+        "Balance sheet remains conservative: debt/equity 0.42 and interest coverage 37.6x. Uptrend is intact, with support at 227.5 and 217."
+      ],
+      "bearish_factors": [
+        "Revenue growth of about 5% CAGR fails the >10% growth test, and growth is not accelerating enough to justify a re-rating.",
+        "Total debt rose from $3.1B to $13.4B and interest expense is up about 6.4x. FY26 shareholder returns were about 99% of FCF and partly debt-funded.",
+        "Asset turnover fell from 1.25 to 1.01 as acquisitions inflated assets. Goodwill is about 85% of equity and tangible book value fell to $1.8B.",
+        "AI-driven productivity gains could pressure billable-hour pricing, and the labour-intensive model is exposed to wage inflation and discretionary-spend cycles. This risk cannot be quantified from the data.",
+        "Technicals are neutral: RSI 49.2, no MACD bullish cross, and lower highs below resistance at 259-267. Receivables grew faster than revenue (8.8% vs 6.5%), and the current ratio (1.43) is below 1.5."
+      ],
+      "invalidation_conditions": [
+        "Weekly close below 217 (the lower support), which would break the uptrend structure.",
+        "Revenue growth falls below 3% YoY for two consecutive reporting periods.",
+        "Operating margin falls back below 14% on a full-year basis, reversing the FY26 improvement.",
+        "Debt/equity rises above 0.6, or interest coverage falls below 20x, because of further debt-funded buybacks or acquisitions.",
+        "Free cash flow falls below $9B, or CFO falls below net income, signalling a deterioration in earnings quality."
+      ]
+    },
+    "long_date": "2026-12-14"
   },
   "US:BR": {
     "market": "US",
@@ -703,6 +1148,43 @@
       "breakout": "Positive",
       "signal": "BR broke above its 185\u2013195 range on heavy volume, closing near 197; uptrend intact while above 185."
     },
-    "technical_date": "2026-12-12"
+    "technical_date": "2026-12-12",
+    "long": {
+      "recommendation": "HOLD",
+      "score": 72,
+      "investment_horizon": "1-3 years",
+      "entry_zone": [
+        185.0,
+        193.0
+      ],
+      "target_price": 235.0,
+      "thesis": "Broadridge is a high-quality, cash-generative compounder with mission-critical workflows, expanding operating margins (15.4% to 17.4%), and falling leverage (net debt/EBITDA about 1.5x). The stock has just broken out and sits near resistance at 199.9-205 with RSI 66, so risk/reward is better on a pullback toward the 185-193 support area. The FY26 earnings jump is flattered by a one-off $245M gain, revenue growth is a steady 6-8.5%, and valuation is not cheap (P/E 21.8, P/B 8.5), which caps the score in HOLD territory.",
+      "bullish_factors": [
+        "Operating margin rose from 15.4% to 17.4% over FY23-FY26, showing operating leverage",
+        "FCF grew every year to $1,233M, and CFO exceeded net income in all four years",
+        "Deleveraging: D/E fell from 1.63x to 1.24x, interest coverage rose to 11.6x, and net debt/EBITDA is about 1.5x",
+        "Shareholder returns of about $1.05B in FY26 (about 85% of FCF), with a 2.21% dividend yield covered 2.8x by FCF",
+        "Forward P/E of 16.8 implies earnings growth, and ex-one-off ROE (about 33%) is still very high",
+        "Technical breakout above the 185-195 range on heavy volume, a bullish MACD cross, and higher lows"
+      ],
+      "bearish_factors": [
+        "Revenue 3-yr CAGR of about 7.2% is below the 10% growth threshold",
+        "FY26 net income includes about $231M of unrealized investment gain, so the 33.9% profit growth overstates the underlying trend",
+        "Goodwill and intangibles are 55.8% of assets and tangible book value is negative (-$2.1B)",
+        "D/E is 1.24x and the current ratio is 1.24, leaving a thin liquidity cushion",
+        "Valuation is not cheap (trailing P/E 21.8, P/B 8.5, EV/EBITDA 14.1)",
+        "Price is near resistance (199.9-205) with RSI 66, so near-term upside may be limited",
+        "Ongoing M&A adds integration risk, and Yahoo trailing growth figures conflict with the annual statements",
+        "Insider transaction data is not available, which lowers confidence"
+      ],
+      "invalidation_conditions": [
+        "Weekly close below 177.9 (the second support level), which would negate the breakout and uptrend",
+        "Revenue growth falls below 4% for two consecutive fiscal years or operating margin falls back below 15%",
+        "FCF falls below net income, or FCF declines more than 10% year over year, for a full year",
+        "Debt/equity rises back above 1.5x or net debt/EBITDA above 2.5x, for example from a large debt-funded acquisition",
+        "Material goodwill impairment or loss of a major proxy or ICS client contract"
+      ]
+    },
+    "long_date": "2026-12-14"
   }
 }
