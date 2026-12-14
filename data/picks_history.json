@@ -255,7 +255,40 @@
         "Buybacks are cut sharply, or net cash falls below about $5B, because the $1,999M of current debt is refinanced on poor terms or funded by cash burn"
       ]
     },
-    "long_date": "2026-12-14"
+    "long_date": "2026-12-14",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 55,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "ABNB closed at 189.61, just under the 190.3 resistance and near the top of its 170-190 range. That is neither a pullback to support (Setup A) nor a confirmed breakout (Setup B). Volume on the latest bar was about 4.95M against a roughly 4.7M 20-day average, well short of the 1.5x (~7M) needed. Buying here puts the stop just below the range top (~184) and the target at or below the 197.9 prior high, which gives a poor R:R of roughly 1:1.2.",
+      "bullish_signals": [
+        "Higher-low recovery after the post-earnings gap-up, with price holding above 170 support",
+        "MACD bullish signal-line cross",
+        "RSI 60, so momentum is positive and not overextended",
+        "Price is pressing against 190.3 resistance"
+      ],
+      "bearish_signals": [
+        "Price is at range resistance (190.3) with no confirmed close above it",
+        "Breakout volume is not at the 1.5x threshold",
+        "Rejected from the 197.9 high on 11/09; the 170-190 range is still intact",
+        "Limited room to the 197.9 resistance, so R:R is below 1:1.5",
+        "Not a pullback setup: RSI is not in the 35-45 recovery zone and price is far from 170 support"
+      ],
+      "confirmation_required": [
+        "Daily close above 190.3 (ideally above 192) on volume of at least 1.5x the 20-day average (~7M shares)",
+        "MACD staying positive and RSI below 75 on the breakout",
+        "Alternatively, a pullback toward 180 or 170 support with a bullish reversal candle and rising volume",
+        "R:R of at least 1:1.5 after the entry and stop are recalculated"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:ALLE": {
     "market": "US",
@@ -417,7 +450,40 @@
         "Current ratio falling back below 0.9 together with rising debt, reversing the deleveraging trend."
       ]
     },
-    "long_date": "2026-12-14"
+    "long_date": "2026-12-14",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 42,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "AAPL is in a medium-term uptrend but has dropped from 352.27 to 338.65 in two sessions. It closed at the low of the day, below the 342.5 support, with no bullish reversal bar. Setup A is not confirmed: RSI is 40.6 but has not yet recovered, and MACD shows no bullish cross. Setup B is not valid because price is well below the 360.83 resistance. Wait for a stabilization near 331.65 or a reclaim of 342.5 before considering a long.",
+      "bullish_signals": [
+        "Longer-term uptrend intact (higher highs and lows since April)",
+        "RSI 40.6 is within the 35-45 pullback-buy zone",
+        "Next support at 331.65 is about 2% below the current price"
+      ],
+      "bearish_signals": [
+        "Closed below the 342.5 support at 338.65, at the low of the day (low 338.15)",
+        "Two consecutive lower closes, down about 3.9% from 352.27, with no reversal candle",
+        "MACD has no bullish signal-line cross",
+        "Price is well below the 360.83 resistance, with no breakout in play",
+        "Downside to the next support (331.65) is only about 2%, so any entry here has little room before the stop"
+      ],
+      "confirmation_required": [
+        "A bullish reversal candle (hammer or engulfing) holding near 331.65-338 on above-average volume",
+        "A daily close back above 342.5 to reclaim broken support",
+        "RSI turning up from the 35-45 range",
+        "MACD bullish signal-line cross",
+        "For Setup B: a close above 361 on volume of at least 1.5x the 20-day average"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:ANET": {
     "market": "US",
@@ -580,7 +646,40 @@
         "Operating cash flow excluding working-capital effects falls below net income, or FCF falls below $1,000M."
       ]
     },
-    "long_date": "2026-12-14"
+    "long_date": "2026-12-14",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 55,
+      "setup_type": "None",
+      "entry_zone": [
+        370.0,
+        375.0
+      ],
+      "target_price": 391.0,
+      "stop_loss": 364.0,
+      "risk_reward_ratio": 1.6,
+      "thesis": "The summary's 'breakout to 388.74' is stale: the latest close is 374.47, below the 377.42 resistance and about 4% off the 391.37 high. Neither setup is confirmed. Breakout B fails because volume (662.8K) is below the roughly 1M average and the MACD has no bullish cross. Pullback A fails because RSI is 59.4, not recovering from 35\u201345, and there is no reversal confirmation. Wait for a confirmed reclaim or a bounce on volume.",
+      "bullish_signals": [
+        "Medium-term uptrend with higher highs since the June low of about 225",
+        "Price sits roughly 2% above the approximate 20-day SMA (about 367), so it is not overextended",
+        "Support at 371.25 is close below the current price, and RSI at 59.4 is well under 75"
+      ],
+      "bearish_signals": [
+        "Two consecutive lower closes after the 391.37 rejection, including a drop from 383.82 to 373.58",
+        "No MACD bullish signal-line cross",
+        "Latest volume of 662.8K is well below the 20-day average, so there is no volume confirmation",
+        "Price is below the 377.42 resistance, so there is no valid breakout",
+        "Price is hovering just above 371.25 support, and a break would open a move toward 350.26",
+        "Large volatility spike and gap-down history in June suggests event risk, and no earnings date is provided"
+      ],
+      "confirmation_required": [
+        "Daily close above 377.42 on volume of at least 1.5x the 20-day average (about 1.5M)",
+        "MACD bullish signal-line cross",
+        "Or a hold of 371.25 / the SMA 20 with a bullish reversal candle on rising volume",
+        "Confirmation that no earnings or major event falls within the holding window"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "IN:POWERINDIA": {
     "market": "IN",
@@ -1118,7 +1217,39 @@
         "Free cash flow falls below $9B, or CFO falls below net income, signalling a deterioration in earnings quality."
       ]
     },
-    "long_date": "2026-12-14"
+    "long_date": "2026-12-14",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 48,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "ACN is range-bound between about 227 and 265 after the October gap rally, and the 238.93 close is mid-range, not at confirmed support or above resistance. It is not a valid pullback, since price is about 5% above the 227.5 support and RSI (49.2) shows no 35-45 recovery. It is not a breakout either, since resistance at 259.4 is about 8% away and MACD has no bullish cross. A long from here would risk about 3-4% to support at 227.5 for roughly 4-5% upside to the 250s, which is below the 1:1.5 minimum R:R.",
+      "bullish_signals": [
+        "Medium-term uptrend intact after the October gap rally from about 180 to above 260",
+        "Possible bull-flag consolidation holding above 227.5 support",
+        "RSI 49.2 is neutral, with no overextension",
+        "Selling volume has faded to about 3-6M shares from the October spike"
+      ],
+      "bearish_signals": [
+        "Lower highs since the 12-04 high of 265.05, with a 12-11 close of 238.93 near the recent lows",
+        "MACD shows no bullish signal-line cross, so momentum is not confirmed",
+        "Price is mid-range, with no pullback to support and no breakout",
+        "Risk/reward from the current price falls below 1:1.5",
+        "Wide daily ranges of 3-5% make tight stops prone to being hit"
+      ],
+      "confirmation_required": [
+        "Pullback to the 227.5 support zone (the 226-228 lows) with a bullish reversal candle on above-average volume and RSI recovering from the 35-45 range",
+        "Or a close above 259.4 resistance on volume at least 1.5x the 20-day average, with a MACD bullish cross and RSI below 75",
+        "R:R of at least 1:1.5 recalculated from the actual entry price"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:BR": {
     "market": "US",
@@ -1185,6 +1316,37 @@
         "Material goodwill impairment or loss of a major proxy or ICS client contract"
       ]
     },
-    "long_date": "2026-12-14"
+    "long_date": "2026-12-14",
+    "swing": {
+      "recommendation": "HOLD",
+      "score": 64,
+      "setup_type": "Breakout",
+      "entry_zone": [
+        194.0,
+        196.5
+      ],
+      "target_price": 205.0,
+      "stop_loss": 190.5,
+      "risk_reward_ratio": 2.0,
+      "thesis": "BR has broken out of the 185-195 range with a bullish trend, positive MACD and RSI of 66, which is not overbought. Breakout volume is only about 1.3x the 20-day average (about 1.68M vs about 1.26M), below the 1.5x requirement. Price is also only about 1.5% under the 199.9 resistance and about 6% above the 20-day average, so chasing at 196.97 gives poor R:R of roughly 1:1.1. Waiting for a retest of the 194-196.5 zone, or a close above 199.9 on volume, gives a better setup.",
+      "bullish_signals": [
+        "Close above the prior 185-195 consolidation range with higher lows",
+        "MACD bullish signal-line cross",
+        "RSI 66, positive momentum with room before 75",
+        "Uptrend intact above 185 support"
+      ],
+      "bearish_signals": [
+        "Breakout-day volume about 1.3x average, below the 1.5x threshold",
+        "Immediate resistance at 199.9, only about 1.5% above the current price",
+        "Price about 6% above the 20-day average, so it is somewhat extended",
+        "R:R is below 1:1.5 if entered at the current 196.97 with a tight stop"
+      ],
+      "confirmation_required": [
+        "Daily close above 199.9 with volume of at least 1.5x the 20-day average (about 1.9M)",
+        "Or a pullback and hold of 194-196.5 (prior resistance as support) with a bullish reversal candle",
+        "MACD stays above its signal line and RSI stays below 75"
+      ]
+    },
+    "swing_date": "2026-12-14"
   }
 }
