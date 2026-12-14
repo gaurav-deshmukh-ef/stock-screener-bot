@@ -59,18 +59,27 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
 
 
 def _extract_json(raw: str) -> dict:
-    """Three-pass JSON extraction: bare JSON → ```json block → first {...} blob."""
-    for text in [
-        raw,
-        (re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(1),
-        (re.search(r"\{.+\}", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(0),
-    ]:
-        if not text:
-            continue
+    """Extract JSON from Claude response: bare JSON → strip fences → first{...last} blob."""
+    # Pass 1: response is already bare JSON
+    try:
+        return json.loads(raw.strip())
+    except (json.JSONDecodeError, TypeError):
+        pass
+    # Pass 2: strip opening/closing code fences then parse
+    stripped = re.sub(r"^```(?:json)?\s*", "", raw.strip())
+    stripped = re.sub(r"\s*```\s*$", "", stripped).strip()
+    try:
+        return json.loads(stripped)
+    except (json.JSONDecodeError, TypeError):
+        pass
+    # Pass 3: find outermost {...} using first { and last }
+    start = raw.find("{")
+    end = raw.rfind("}")
+    if start != -1 and end > start:
         try:
-            return json.loads(text)
+            return json.loads(raw[start:end + 1])
         except (json.JSONDecodeError, TypeError):
-            continue
+            pass
     return {}
 
 
