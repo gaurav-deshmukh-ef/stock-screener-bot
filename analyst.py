@@ -125,7 +125,7 @@ def analyse_swing(symbol: str, name: str, market: str, ohlcv_text: str,
               .replace("{rsi}", str(rsi or "N/A"))
               .replace("{macd_bullish}", "Yes" if macd_bullish else "No"))
     msg = _client.messages.create(
-        model=MODEL, max_tokens=800,
+        model=MODEL, max_tokens=2000,
         system=DECISION_SYSTEM,
         messages=[{"role": "user", "content": prompt}],
     )
