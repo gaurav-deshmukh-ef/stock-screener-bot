@@ -12,7 +12,7 @@
     "rsi": 46.3,
     "macd_bullish": false,
     "last_price": 4156.0,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -27,7 +27,39 @@
       "breakout": "Neutral",
       "signal": "Price is range-bound between 3700 and 4455 after a rebound from October lows; wait for a decisive close beyond either level."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 42,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "The stock closed at 4156 after a sharp 4.0% drop on 12/11 (4330.9 to 4156), on higher volume (1.18M) than recent days, and it sits in the middle of a 3700-4455 range. There is no pullback setup, since the medium-term trend is sideways and no bullish reversal is confirmed. There is no breakout setup either, since price is below the 4455 resistance and MACD has no bullish cross. The nearest confirmed support at 4025 is only about 3% below, while resistance at 4455 is about 7% above. A tight stop would leave an unattractive or unclear R:R until a reversal is confirmed.",
+      "bullish_signals": [
+        "Higher low structure after the October double-bottom near 3700",
+        "RSI at 46.3 is not oversold, leaving room to recover",
+        "Price is holding above the 4025 support zone",
+        "Range support at 4025 is close, which allows a tight stop if a reversal appears"
+      ],
+      "bearish_signals": [
+        "Sharp 4% single-day decline on 12/11 on above-average volume, which is a bearish reversal from the 4472 intraday high",
+        "Repeated rejection near 4430-4470 resistance (11/30, 12/01, 12/10)",
+        "MACD has no bullish signal-line cross",
+        "Trend is sideways with no confirmed setup",
+        "Lower highs from the 4420-4470 area and weakening short-term momentum"
+      ],
+      "confirmation_required": [
+        "A bullish reversal candle (close above prior day's high of 4200) with above-average volume near the 4025-4100 support zone for a pullback entry",
+        "Alternatively, a daily close above 4455 with volume at least 1.5x the 20-day average and a MACD bullish cross for a breakout entry",
+        "R:R of at least 1:1.5 with the stop placed below 4025 or by ATR"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "IN:THYROCARE": {
     "market": "IN",
@@ -42,7 +74,7 @@
     "rsi": 42.9,
     "macd_bullish": false,
     "last_price": 498.25,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -57,22 +89,53 @@
       "breakout": "Neutral",
       "signal": "Price is consolidating in a 500-540 range after the October low rebound; a close above 542 or below 490 decides direction."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 38,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "Price is 498.25, near the low end of the 500-540 range and below the 505-512 area it held through early December. It has made lower closes over the last five sessions, and the last two sessions had above-average volume (644,799 and 604,268 shares) on declines. There is no confirmed Pullback setup because the medium-term trend is sideways to down, RSI is 42.9 with no recovery yet, MACD is not bullish, and there is no bullish reversal candle. There is no Breakout setup either, since resistance at 542 is about 9% away. With the 490 support only about 1.7% below, a stop there is very tight, and a 3-5% target would need to clear resistance first, so the risk/reward is not attractive.",
+      "bullish_signals": [
+        "RSI at 42.9 is in the 35-45 zone where pullback recoveries can start, but it has not turned up",
+        "Price is close to support at 490, which gives a defined risk level if it holds",
+        "A strong volume-spike rebound from the October low (456) shows earlier buying interest"
+      ],
+      "bearish_signals": [
+        "Price has fallen from 525 to 498 over five sessions, with declines on above-average volume",
+        "MACD has no bullish signal-line cross",
+        "Price is below the 500-540 range midpoint, and the trend is sideways with a lower-high structure since the August peak near 660",
+        "The next support at 490 is close; a break would open a move toward 456",
+        "Resistance at 542 is too far away for a clean 1:1.5 R:R from the current price"
+      ],
+      "confirmation_required": [
+        "A bullish reversal candle at or near 490-500 support with above-average volume",
+        "RSI turning up from the 35-45 zone and a MACD bullish crossover",
+        "Alternatively, a close above 542 on at least 1.5x the 20-day average volume"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:ABNB": {
     "market": "US",
     "symbol": "ABNB",
     "first_picked": "2026-12-08",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Airbnb, Inc. (ABNB)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-rich marketplace with strong returns and buybacks, but decelerating growth, falling net income and a rich valuation favour patient long-term accumulation.",
     "rsi": 60.0,
     "macd_bullish": true,
     "last_price": 189.61,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -93,16 +156,16 @@
     "market": "US",
     "symbol": "ALLE",
     "first_picked": "2026-12-08",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Allegion plc (ALLE)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-margin, cash-generative franchise with 12% earnings CAGR and manageable leverage, but moderate revenue growth, acquisition-driven goodwill and a premium valuation temper the score.",
     "rsi": 49.7,
     "macd_bullish": false,
     "last_price": 186.15,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -117,7 +180,39 @@
       "breakout": "Neutral",
       "signal": "Uptrend intact after October gap; consolidating between 184-195, with a close above 195.4 confirming continuation."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 52,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "ALLE is in a medium-term uptrend after the October 22 earnings gap-up, but it is consolidating between roughly 183 and 195 with no confirmed setup. It is not a Setup A pullback because RSI is 49.7 (not recovering from 35-45) and price sits well above the 50-day area and not at confirmed support. It is not a Setup B breakout because price is below 195.4 resistance, volume is below average, and there is no MACD bullish cross. Risk/reward from 186.15 is also unattractive: the 3-5% target (about 192-195) sits right under resistance, while support at 183.6 is only about 1.4% away, so a tighter stop is likely to be hit by normal noise.",
+      "bullish_signals": [
+        "Uptrend intact after the October gap-up from about 159 to 176+",
+        "Price holding above the 183.6 support (December 10 low was 181.99, with a close back above it)",
+        "Tight consolidation / bull flag pattern below highs",
+        "RSI at 49.7 is neutral with room to run, not overextended"
+      ],
+      "bearish_signals": [
+        "No MACD bullish signal-line cross",
+        "Lower highs since the 195.51 peak on December 4, with the December 10 drop to 182.92",
+        "Volume on recent bars is modest, with no breakout volume",
+        "Price is stuck below 195.4 resistance; potential upside to resistance is only about 5%",
+        "Stop at the 183.6 support is very close to entry, and a stop below 181.99 would be wider than the typical 2-3%, hurting R:R"
+      ],
+      "confirmation_required": [
+        "Daily close above 195.4 on volume of at least 1.5x the 20-day average, with MACD bullish cross (Setup B)",
+        "Or a pullback to 183.6 support (or SMA 20/50) with a bullish reversal candle on rising volume and RSI turning up from the 35-45 range (Setup A)",
+        "Confirmation that no earnings or major event falls within the 2-15 day holding window"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:AAPL": {
     "market": "US",
@@ -132,7 +227,7 @@
     "rsi": 40.6,
     "macd_bullish": false,
     "last_price": 338.65,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -153,16 +248,16 @@
     "market": "US",
     "symbol": "ANET",
     "first_picked": "2026-12-08",
-    "pick_count": 5,
+    "pick_count": 6,
     "name": "Arista Networks, Inc. (ANET)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-rich networking compounder with ~27% revenue CAGR and 43% operating margins, but richly valued with working-capital build-up to monitor.",
     "rsi": 51.1,
     "macd_bullish": true,
     "last_price": 189.56,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -177,22 +272,54 @@
       "breakout": "Neutral",
       "signal": "Uptrend since March persists, but price is range-bound between 164 and 217; a close above 217 is needed."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 45,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "ANET closed at 189.56, mid-range between support at 184 and resistance at 207, so neither a pullback to confirmed support nor a breakout setup is in place. RSI of 51.1 is neutral rather than in the 35-45 recovery zone, and the Dec 10 reversal (high 201.75, close 188.07) failed near resistance. Reward to the 207 resistance is about 9% against a nearby 184 stop, but the daily range is wide (roughly 4-5%), so a tight 2-3% stop would be exposed to noise and there is no reversal confirmation on volume. Wait for either a dip to 184 or 164 with a bullish reversal on volume, or a close above 207/217 on at least 1.5x average volume.",
+      "bullish_signals": [
+        "MACD bullish signal-line cross",
+        "Longer-term uptrend since March remains intact",
+        "Support at 184 is close, only about 3% below price",
+        "RSI of 51.1 is neutral with room to rise"
+      ],
+      "bearish_signals": [
+        "Price is mid-range with no confirmed pullback or breakout setup",
+        "Rejected from the 200-205 area on Dec 3 and Dec 10 (lower high versus the Nov 12 spike)",
+        "High volatility, with daily ranges of 4-5%, makes tight stops unreliable",
+        "Resistance at 207 and 217 caps upside; a close above 217 is still needed for a breakout",
+        "RSI is not in the 35-45 pullback-recovery zone"
+      ],
+      "confirmation_required": [
+        "Pullback: a dip to 184 (or 164) followed by a bullish reversal candle on above-average volume with RSI recovering from 35-45",
+        "Breakout: a daily close above 207 (preferably 217) on volume at least 1.5x the 20-day average, with MACD still positive and RSI below 75",
+        "Confirm no earnings or major event risk within the holding window"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:CBOE": {
     "market": "US",
     "symbol": "CBOE",
     "first_picked": "2026-12-08",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Cboe Global Markets, Inc. (CBOE)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative exchange operator with expanding margins, 21% ROE and low leverage, tempered by goodwill-heavy assets, data inconsistencies and a rich valuation.",
     "rsi": 59.4,
     "macd_bullish": false,
     "last_price": 374.47,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -222,7 +349,7 @@
     "rsi": 48.1,
     "macd_bullish": false,
     "last_price": 30450.0,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -237,22 +364,53 @@
       "breakout": "Neutral",
       "signal": "Price is consolidating between 30,000 and 33,000 after a rebound from 26,300; a close beyond either edge confirms direction."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 38,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "Price of 30,450 sits at the lower part of a 30,000-33,000 range after a sharp rejection from the 38,000 high and a lower-high sequence. The medium-term trend is no longer clearly up, so Setup A does not qualify. Setup B is not triggered either, since price is far below resistance at 32,700 and MACD has no bullish cross. The latest bar fell about 3.5% on above-average volume (164,845) and closed near its low, with support at 30,000 only about 1.5% below. That leaves no confirmed setup and an unattractive R:R.",
+      "bullish_signals": [
+        "Price holds above the 30,000 range support and the 26,300 October low",
+        "RSI at 48.1 is neutral, with no overbought or overextended condition",
+        "Rebound of roughly 16% from the 26,300 October low shows buyers returned earlier"
+      ],
+      "bearish_signals": [
+        "Latest session closed down about 3.5% near the day's low on elevated volume",
+        "Lower highs since the 38,600 peak in late May; trend is sideways to weak",
+        "No bullish MACD signal-line crossover",
+        "Support at 30,000 is very close, so a break would trigger further downside with limited cushion",
+        "A 3-5% gain would run into resistance near 32,700, giving poor R:R once a stop is placed under 30,000"
+      ],
+      "confirmation_required": [
+        "Bullish reversal candle with above-average volume at or near 30,000 support, followed by RSI recovering from the 35-45 zone",
+        "Or a daily close above 32,700 with volume at least 1.5x the 20-day average and a bullish MACD crossover",
+        "Entry with R:R of at least 1:1.5 and a stop of roughly 2-3% below entry"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "IN:SJS": {
     "market": "IN",
     "symbol": "SJS",
     "first_picked": "2026-12-09",
-    "pick_count": 3,
+    "pick_count": 4,
     "name": "S J S Enterprises Ltd",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
     "rsi": 53.8,
     "macd_bullish": true,
     "last_price": 2134.6,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -267,7 +425,39 @@
       "breakout": "Neutral",
       "signal": "Price is range-bound between 2030 and 2250 after the October selloff; a close above 2250 would turn it bullish."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 48,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "SJS is range-bound between roughly 2030 and 2250 and sits mid-range at 2134.6. That is neither a pullback to confirmed support nor a breakout above resistance. Entering here leaves about 5% to the 2250 resistance and a stop near 2030-2050, so the R:R is too thin to justify a trade. Wait for a close above 2250 on volume, or a pullback to the 2030-2050 support with a reversal.",
+      "bullish_signals": [
+        "MACD bullish signal-line cross",
+        "RSI 53.8 is neutral with room to rise",
+        "Higher lows from the 1873 October base",
+        "Price is holding above the 2030 support zone"
+      ],
+      "bearish_signals": [
+        "Price is mid-range, with no setup at support or resistance",
+        "Resistance at 2250 caps upside at about 5%",
+        "Sideways trend with no breakout",
+        "Recent rallies (Nov 19) have been rejected below 2250",
+        "Volume is below average on the latest bars, with no volume-backed breakout"
+      ],
+      "confirmation_required": [
+        "Daily close above 2250 with volume at least 1.5x the 20-day average (Setup B)",
+        "Or a pullback to 2030-2050 support with a bullish reversal candle on volume and RSI recovering from the 35-45 range (Setup A)",
+        "R:R of at least 1:1.5 at the planned entry"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "IN:APCOTEXIND": {
     "market": "IN",
@@ -282,7 +472,7 @@
     "rsi": 52.5,
     "macd_bullish": true,
     "last_price": 517.95,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -312,7 +502,7 @@
     "rsi": 52.3,
     "macd_bullish": false,
     "last_price": 1205.7,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -327,22 +517,52 @@
       "breakout": "Neutral",
       "signal": "Price is range-bound between roughly 1000 and 1330, with a rejection near 1328 and a pullback toward 1165 support."
     },
-    "technical_date": "2026-12-10"
+    "technical_date": "2026-12-10",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 42,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "LODHA is range-bound (~1000-1330) after a rejection at 1328 and a pullback; the last close of 1205.7 sits between support at 1165 and resistance at 1260. Neither a Setup A pullback (RSI 52.3 is not in the 35-45 recovery zone, no confirmed reversal on volume) nor a Setup B breakout (price below 1260 resistance, MACD not bullish) is valid. The nearest resistance at 1260 is only about 4.5% away, while support at 1165 is about 3.4% below, so R:R is under the 1:1.5 minimum.",
+      "bullish_signals": [
+        "Last bar closed up from 1173.90 to 1205.70 after a bounce off the 1147.50 intraday low",
+        "RSI 52.3 is neutral, with no overbought or overextended condition",
+        "Broader range support at 1005 and the Nov rally off ~1000 keep the medium-term structure intact"
+      ],
+      "bearish_signals": [
+        "Lower high below 1328 and a sequence of lower closes from 1291.80 to 1205.70 point to fading momentum",
+        "MACD has no bullish signal-line cross",
+        "Sideways trend with no confirmed breakout or pullback setup",
+        "R:R to the nearest resistance (1260) versus support (1165) is below 1:1.5",
+        "Volume on the latest bounce is light (~0.9M), which gives weak reversal confirmation"
+      ],
+      "confirmation_required": [
+        "Pullback entry: a hold of the 1165 support with RSI recovering from the 35-45 zone and a bullish reversal candle on above-average volume",
+        "Breakout entry: a daily close above 1260 (ideally above 1328) on volume of at least 1.5x the 20-day average, with a bullish MACD crossover and RSI below 75"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:CTAS": {
     "market": "US",
     "symbol": "CTAS",
     "first_picked": "2026-12-11",
-    "pick_count": 2,
+    "pick_count": 3,
     "name": "Cintas Corporation (CTAS)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety.",
     "rsi": 52.2,
     "macd_bullish": false,
     "last_price": 223.09,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -357,22 +577,54 @@
       "breakout": "Neutral",
       "signal": "Uptrend intact, but price is consolidating between 218 and 229; a close above 229 would signal continuation."
     },
-    "technical_date": "2026-12-11"
+    "technical_date": "2026-12-11",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 48,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "CTAS is in a medium-term uptrend but is consolidating in a 218-229 range, and the current price of 223.09 sits mid-range. This is neither a pullback to support with RSI in the 35-45 range (RSI is 52.2) nor a volume-confirmed breakout above 228.5-229. The MACD has no bullish cross, and a 3-5% target from here runs into resistance at 228.5 and 232.9, so the R:R is not attractive until a setup confirms.",
+      "bullish_signals": [
+        "Medium-term uptrend intact; price is well above the March-July base",
+        "Support at 218 has held on recent dips (Dec 3 close 218.39)",
+        "RSI of 52.2 is neutral, with no overextension",
+        "Higher lows and a higher range since the October breakout"
+      ],
+      "bearish_signals": [
+        "Price is mid-range in the 218-229 rectangle with no edge",
+        "Resistance at 228.5 is only about 2.4% above, so the upside to a 3-5% target is limited",
+        "No MACD bullish cross",
+        "Repeated rejections near 228-232 (Nov 4-5 high 232.93 reversed)",
+        "Heavy-volume selling days (Oct 27, Dec 3) show supply on declines"
+      ],
+      "confirmation_required": [
+        "Daily close above 229 on volume of at least 1.5x the 20-day average, with a MACD bullish cross (Setup B)",
+        "Or a pullback toward 218 support with RSI recovering from the 35-45 range and a bullish reversal candle on rising volume (Setup A)",
+        "A defined stop below support with R:R of at least 1:1.5"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "US:ACN": {
     "market": "US",
     "symbol": "ACN",
     "first_picked": "2026-12-12",
-    "pick_count": 1,
+    "pick_count": 2,
     "name": "Accenture plc (ACN)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROE, cash-rich IT services leader at a reasonable valuation, held back by slow growth, falling asset turnover and rising acquisition-funded debt.",
     "rsi": 49.2,
     "macd_bullish": false,
     "last_price": 238.93,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -393,16 +645,16 @@
     "market": "US",
     "symbol": "BR",
     "first_picked": "2026-12-12",
-    "pick_count": 1,
+    "pick_count": 2,
     "name": "Broadridge Financial Solutions, Inc. (BR)",
-    "last_picked": "2026-12-12",
+    "last_picked": "2026-12-14",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings.",
     "rsi": 66.0,
     "macd_bullish": true,
     "last_price": 196.97,
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-14",
     "technical": {
       "trend": "Bullish",
       "support": [
