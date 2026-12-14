@@ -36,8 +36,8 @@ OUTPUT_DIR    = ROOT / "output"          # today's shortlist + summary (not comm
 DOCS_DIR      = ROOT / "docs"           # static site published via GitHub Pages
 PICKS_FILE    = ROOT / "data" / "picks_history.json"
 MODEL_NAME     = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
-TECH_CACHE_DAYS  = 5   # days between Claude technical-analysis refreshes per stock
-LONG_CACHE_DAYS  = 7   # LONG fundamentals refreshed weekly
+TECH_CACHE_DAYS  = 31  # days between Claude technical-analysis refreshes per stock
+LONG_CACHE_DAYS  = 31  # days between Claude long-analysis refreshes per stock
 SWING_CACHE_DAYS = 1   # SWING signals refreshed daily
 
 
