@@ -55,10 +55,16 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
         messages=[{"role": "user", "content": prompt}],
     )
     raw = "".join(b.text for b in msg.content if b.type == "text").strip()
-    # Try bare JSON, then ```json block, then first {...} blob
-    for text in [raw,
-                 (re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(1),
-                 (re.search(r"\{.+\}", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(0)]:
+    return _extract_json(raw)
+
+
+def _extract_json(raw: str) -> dict:
+    """Three-pass JSON extraction: bare JSON → ```json block → first {...} blob."""
+    for text in [
+        raw,
+        (re.search(r"```(?:json)?\s*(\{.*?\})\s*```", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(1),
+        (re.search(r"\{.+\}", raw, re.S) or type('', (), {'group': lambda *a: None})()).group(0),
+    ]:
         if not text:
             continue
         try:
@@ -66,6 +72,53 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
         except (json.JSONDecodeError, TypeError):
             continue
     return {}
+
+
+LONG_PROMPT_TEMPLATE = Path(__file__).with_name("prompts").joinpath("long_prompt.md").read_text()
+SWING_PROMPT_TEMPLATE = Path(__file__).with_name("prompts").joinpath("swing_prompt.md").read_text()
+DECISION_SYSTEM = "You are a professional equity analyst. Return only the JSON block requested. Never invent data."
+
+
+def analyse_long(symbol: str, name: str, market: str, fundamental_report: str,
+                 technical_summary: str, current_price: float, rsi: float, macd_bullish: bool) -> dict:
+    """Generate LONG investment recommendation. Cached externally for ~7 days."""
+    prompt = (LONG_PROMPT_TEMPLATE
+              .replace("{symbol}", symbol)
+              .replace("{name}", name)
+              .replace("{market}", market)
+              .replace("{fundamental_report}", fundamental_report or "Not available")
+              .replace("{technical_summary}", technical_summary or "Not available")
+              .replace("{current_price}", str(current_price or "N/A"))
+              .replace("{rsi}", str(rsi or "N/A"))
+              .replace("{macd_bullish}", "Yes" if macd_bullish else "No"))
+    msg = _client.messages.create(
+        model=MODEL, max_tokens=800,
+        system=DECISION_SYSTEM,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    return _extract_json(raw)
+
+
+def analyse_swing(symbol: str, name: str, market: str, ohlcv_text: str,
+                  technical_summary: str, current_price: float, rsi: float, macd_bullish: bool) -> dict:
+    """Generate SWING trading recommendation. Called daily."""
+    prompt = (SWING_PROMPT_TEMPLATE
+              .replace("{symbol}", symbol)
+              .replace("{name}", name)
+              .replace("{market}", market)
+              .replace("{ohlcv_data}", ohlcv_text or "Not available")
+              .replace("{technical_summary}", technical_summary or "Not available")
+              .replace("{current_price}", str(current_price or "N/A"))
+              .replace("{rsi}", str(rsi or "N/A"))
+              .replace("{macd_bullish}", "Yes" if macd_bullish else "No"))
+    msg = _client.messages.create(
+        model=MODEL, max_tokens=800,
+        system=DECISION_SYSTEM,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    return _extract_json(raw)
 
 
 def strip_json(report: str) -> str:
