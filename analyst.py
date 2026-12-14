@@ -60,29 +60,30 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
 
 def _extract_json(raw: str) -> dict:
     """Extract JSON from Claude response: bare JSON → strip fences → first{...last} blob."""
+    print(f"      _extract_json: len={len(raw)} type={type(raw).__name__} start={repr(raw[:30])}")
     # Pass 1: response is already bare JSON
     try:
         return json.loads(raw.strip())
     except (json.JSONDecodeError, TypeError) as e:
-        print(f"      _extract_json pass1 fail: {e}")
+        print(f"      pass1 fail: {e}")
     # Pass 2: strip opening/closing code fences then parse
     stripped = re.sub(r"^```(?:json)?\s*", "", raw.strip())
     stripped = re.sub(r"\s*```\s*$", "", stripped).strip()
-    print(f"      _extract_json pass2 stripped: {repr(stripped[:120])}")
+    print(f"      pass2 stripped len={len(stripped)} start={repr(stripped[:60])}")
     try:
         return json.loads(stripped)
     except (json.JSONDecodeError, TypeError) as e:
-        print(f"      _extract_json pass2 fail: {e}")
+        print(f"      pass2 fail: {e}")
     # Pass 3: find outermost {...} using first { and last }
-    start = raw.find("{")
-    end = raw.rfind("}")
-    blob = raw[start:end + 1] if start != -1 and end > start else ""
-    print(f"      _extract_json pass3 blob: {repr(blob[:120])}")
+    fi = raw.find("{")
+    ri = raw.rfind("}")
+    print(f"      pass3: find_brace={fi} rfind_brace={ri}")
+    blob = raw[fi:ri + 1] if fi != -1 and ri > fi else ""
     if blob:
         try:
             return json.loads(blob)
         except (json.JSONDecodeError, TypeError) as e:
-            print(f"      _extract_json pass3 fail: {e}")
+            print(f"      pass3 fail: {e} blob_start={repr(blob[:60])}")
     return {}
 
 
