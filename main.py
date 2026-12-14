@@ -264,6 +264,7 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
                 date.today() - date.fromisoformat(long_date)
             ).days >= LONG_CACHE_DAYS
             if long_stale:
+                print(f"    {sym}: running LONG analysis…")
                 try:
                     lg = analyse_long(sym, name_val, market, fund_report, tech_summary,
                                       price_val, rsi_val, macd_val)
@@ -271,6 +272,8 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
                         entry["long"] = lg
                         entry["long_date"] = today
                         print(f"    {sym}: LONG={lg.get('recommendation')} ({lg.get('score')})")
+                    else:
+                        print(f"    {sym}: LONG returned empty — check analyst.py _extract_json")
                 except Exception as e:
                     print(f"    {sym}: long analysis failed: {e}")
 

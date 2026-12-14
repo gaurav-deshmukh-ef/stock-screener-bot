@@ -97,6 +97,7 @@ def analyse_long(symbol: str, name: str, market: str, fundamental_report: str,
         messages=[{"role": "user", "content": prompt}],
     )
     raw = "".join(b.text for b in msg.content if b.type == "text").strip()
+    print(f"    LONG raw ({len(raw)} chars): {raw[:300]}")
     return _extract_json(raw)
 
 
