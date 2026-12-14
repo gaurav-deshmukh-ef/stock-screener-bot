@@ -1437,5 +1437,110 @@
       "one_line": "Debt-free, high-ROCE small-cap with recovered margins, but poor cash conversion and an unexplained FY24 structural break limit conviction."
     },
     "report_file": "reports/CHEMBONDCH.md"
+  },
+  "GALAXYSURF": {
+    "date": "2026-12-14T10:55:15.606393",
+    "summary": {
+      "symbol": "GALAXYSURF",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 8007,
+      "roce_latest": 13.5,
+      "roe_latest": 10.9,
+      "debt_to_equity_latest": 0.1,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 OPM of 9% is the 10-year low",
+        "5-yr profit CAGR (FY21-FY26) of -2.4% despite 13.5% revenue CAGR",
+        "ROCE fell from 24-28% to 14%; ROE fell to 9.7% (FY26)",
+        "Sharp rise in other assets and liabilities between Mar-26 and Sep-26 (working-capital build)",
+        "FY22 CFO of only Rs 5 Cr with negative FCF",
+        "Promoter pledge data not provided",
+        "TTM sales growth of +30% does not reconcile with TTM vs FY26 (+18.9%)"
+      ],
+      "one_line": "Financially safe, cash-generative surfactant leader whose revenue growth has not translated into profit or return compounding; medium-term story depends on margin recovery."
+    },
+    "report_file": "reports/GALAXYSURF.md"
+  },
+  "RANEHOLDIN": {
+    "date": "2026-12-14T10:56:24.463524",
+    "summary": {
+      "symbol": "RANEHOLDIN",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 2174,
+      "roce_latest": 9.52,
+      "roe_latest": 7.0,
+      "debt_to_equity_latest": 1.13,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "OPM eroded from ~10% to ~6%",
+        "TTM profit heavily dependent on other income (Rs 416 Cr)",
+        "Borrowings up Rs 485 Cr in six months to Sep 2026; D/E 1.13",
+        "Stated P/E 27.7 inconsistent with TTM EPS (~8.3x)",
+        "Net profit includes minority interest; EPS far below net profit",
+        "Negligible FII (0.88%) and DII (3.23%) holding"
+      ],
+      "one_line": "Stable-promoter holding company with strong revenue growth and a healthy D/E, but ROCE of ~10%, falling margins, rising leverage, other-income-driven profits and unverified pledge status limit its quality."
+    },
+    "report_file": "reports/RANEHOLDIN.md"
+  },
+  "PRECOT": {
+    "date": "2026-12-14T10:57:44.837958",
+    "summary": {
+      "symbol": "PRECOT",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 815,
+      "roce_latest": 11.1,
+      "roe_latest": 7.71,
+      "debt_to_equity_latest": 0.66,
+      "pledge_pct": null,
+      "red_flags": [
+        "Loss-making in 5 of last 10 years (FY17-20, FY23)",
+        "Interest coverage below 3x in 9 of 10 years (2.2x in FY26)",
+        "Highly cyclical margins (OPM 19% to 3.2% in one year)",
+        "Long cash conversion cycle (141 days FY26) and high inventory days",
+        "Borrowings flat at about Rs 350 Cr for a decade despite positive FCF",
+        "Volatile other income (-Rs 15 Cr in FY25)",
+        "Zero FII/DII holding and thin liquidity",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Cyclical, leveraged, working-capital-heavy textile company with a promising TTM recovery but weak 10-year returns, thin interest cover and no institutional backing; suited only for tactical medium-term exposure."
+    },
+    "report_file": "reports/PRECOT.md"
+  },
+  "GEOJITFSL": {
+    "date": "2026-12-14T10:59:18.269149",
+    "summary": {
+      "symbol": "GEOJITFSL",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2203,
+      "roce_latest": 9.02,
+      "roe_latest": 7.32,
+      "debt_to_equity_latest": 0.1,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 net profit down ~51% YoY; TTM profit down further to Rs 68 Cr",
+        "OPM compressed from 38% (FY25) to 24% (FY26) and 20% (TTM)",
+        "Promoter holding fell from 55.05% to 38.47% in FY26",
+        "Promoter pledge data not available",
+        "CFO below net profit in 7 of last 10 years",
+        "ROE (~7%) and ROCE (~9%) well below 15%",
+        "P/E of ~30.6x on depressed earnings"
+      ],
+      "one_line": "Low-debt, cyclical broker with strong FY21-25 returns, but FY26/TTM earnings and returns have fallen sharply at a ~31x P/E, so it needs a profit recovery and clarity on the promoter stake change."
+    },
+    "report_file": "reports/GEOJITFSL.md"
   }
 }

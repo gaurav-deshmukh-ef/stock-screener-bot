@@ -9,9 +9,9 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
-    "rsi": 46.3,
+    "rsi": 44.6,
     "macd_bullish": false,
-    "last_price": 4156.0,
+    "last_price": 4108.0,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
@@ -71,9 +71,9 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 42.9,
+    "rsi": 45.5,
     "macd_bullish": false,
-    "last_price": 498.25,
+    "last_price": 503.1,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
@@ -340,15 +340,15 @@
     "market": "IN",
     "symbol": "POWERINDIA",
     "first_picked": "2026-12-09",
-    "pick_count": 2,
+    "pick_count": 3,
     "name": "Hitachi Energy India Ltd",
-    "last_picked": "2026-12-10",
+    "last_picked": "2026-12-14",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 48.1,
+    "rsi": 50.0,
     "macd_bullish": false,
-    "last_price": 30450.0,
+    "last_price": 30790.0,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
@@ -407,9 +407,9 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 53.8,
+    "rsi": 53.0,
     "macd_bullish": true,
-    "last_price": 2134.6,
+    "last_price": 2128.6,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
@@ -469,9 +469,9 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 52.5,
+    "rsi": 51.9,
     "macd_bullish": true,
-    "last_price": 517.95,
+    "last_price": 515.9,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
@@ -487,7 +487,41 @@
       "breakout": "Positive",
       "signal": "Huge-volume surge from the 475-500 base to 568.80; holding above 522 keeps bullish continuation toward 610 alive."
     },
-    "technical_date": "2026-12-09"
+    "technical_date": "2026-12-09",
+    "swing": {
+      "recommendation": "AVOID",
+      "score": 45,
+      "setup_type": "None",
+      "entry_zone": [
+        null,
+        null
+      ],
+      "target_price": null,
+      "stop_loss": null,
+      "risk_reward_ratio": null,
+      "thesis": "The 12/07-12/08 volume spike (6.2M and 12.2M shares) lifted price from about 486 to a 568.80 high, but the stock has since given back most of it and closed at 515.90 on fading volume. This is neither a valid pullback (no confirmed uptrend, no RSI 35-45 recovery, no reversal candle) nor a breakout (price is below 568.80 resistance). The abnormal volume suggests a news or event-driven move, and the trend is sideways, so risk/reward is unclear and entry is premature.",
+      "bullish_signals": [
+        "Huge-volume surge on 12/07-12/08 broke out of the 475-500 base",
+        "MACD bullish signal-line cross",
+        "Price is holding above the 12/07 close of 522.25 area and well above the 476.75 base low",
+        "RSI 51.9 is neutral with room to rise"
+      ],
+      "bearish_signals": [
+        "Price closed at 515.90, below the 522.25 support, after three lower closes from the 568.80 high",
+        "Post-spike pullback with volume fading (202K, 264K, 91K) and no buying follow-through",
+        "Trend classified as sideways, with no confirmed medium-term uptrend",
+        "Price is below the 568.80 resistance, so there is no Setup B breakout",
+        "Event-driven volume spike adds unpredictability and gap risk",
+        "Longer-term structure is weak: price fell from about 680 in July to the 475-500 range"
+      ],
+      "confirmation_required": [
+        "Reclaim and close above 522.25 on rising volume",
+        "Close above 568.80 with volume at least 1.5x the 20-day average for a breakout entry",
+        "Alternatively, a defined pullback to a confirmed support with a bullish reversal candle and volume",
+        "Clarity on the catalyst behind the 12/07-12/08 volume spike"
+      ]
+    },
+    "swing_date": "2026-12-14"
   },
   "IN:LODHA": {
     "market": "IN",
@@ -499,9 +533,9 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score.",
-    "rsi": 52.3,
+    "rsi": 60.4,
     "macd_bullish": false,
-    "last_price": 1205.7,
+    "last_price": 1259.2,
     "updated_at": "2026-12-14",
     "technical": {
       "trend": "Sideways",
