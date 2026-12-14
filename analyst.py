@@ -60,30 +60,26 @@ def analyse_technicals(symbol: str, name: str, ohlcv_text: str) -> dict:
 
 def _extract_json(raw: str) -> dict:
     """Extract JSON from Claude response: bare JSON → strip fences → first{...last} blob."""
-    print(f"      _extract_json: len={len(raw)} type={type(raw).__name__} start={repr(raw[:30])}")
     # Pass 1: response is already bare JSON
     try:
         return json.loads(raw.strip())
-    except (json.JSONDecodeError, TypeError) as e:
-        print(f"      pass1 fail: {e}")
+    except (json.JSONDecodeError, TypeError):
+        pass
     # Pass 2: strip opening/closing code fences then parse
     stripped = re.sub(r"^```(?:json)?\s*", "", raw.strip())
     stripped = re.sub(r"\s*```\s*$", "", stripped).strip()
-    print(f"      pass2 stripped len={len(stripped)} start={repr(stripped[:60])}")
     try:
         return json.loads(stripped)
-    except (json.JSONDecodeError, TypeError) as e:
-        print(f"      pass2 fail: {e}")
+    except (json.JSONDecodeError, TypeError):
+        pass
     # Pass 3: find outermost {...} using first { and last }
     fi = raw.find("{")
     ri = raw.rfind("}")
-    print(f"      pass3: find_brace={fi} rfind_brace={ri}")
-    blob = raw[fi:ri + 1] if fi != -1 and ri > fi else ""
-    if blob:
+    if fi != -1 and ri > fi:
         try:
-            return json.loads(blob)
-        except (json.JSONDecodeError, TypeError) as e:
-            print(f"      pass3 fail: {e} blob_start={repr(blob[:60])}")
+            return json.loads(raw[fi:ri + 1])
+        except (json.JSONDecodeError, TypeError):
+            pass
     return {}
 
 
@@ -105,14 +101,14 @@ def analyse_long(symbol: str, name: str, market: str, fundamental_report: str,
               .replace("{rsi}", str(rsi or "N/A"))
               .replace("{macd_bullish}", "Yes" if macd_bullish else "No"))
     msg = _client.messages.create(
-        model=MODEL, max_tokens=800,
+        model=MODEL, max_tokens=2000,
         system=DECISION_SYSTEM,
         messages=[{"role": "user", "content": prompt}],
     )
     raw = "".join(b.text for b in msg.content if b.type == "text").strip()
-    print(f"    LONG raw ({len(raw)} chars):\n{raw}")
+    print(f"    LONG raw ({len(raw)} chars) stop={msg.stop_reason}")
     result = _extract_json(raw)
-    print(f"    LONG _extract_json result: {result}")
+    print(f"    LONG result: {result.get('recommendation')} ({result.get('score')})")
     return result
 
 
