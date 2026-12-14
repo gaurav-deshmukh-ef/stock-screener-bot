@@ -63,23 +63,26 @@ def _extract_json(raw: str) -> dict:
     # Pass 1: response is already bare JSON
     try:
         return json.loads(raw.strip())
-    except (json.JSONDecodeError, TypeError):
-        pass
+    except (json.JSONDecodeError, TypeError) as e:
+        print(f"      _extract_json pass1 fail: {e}")
     # Pass 2: strip opening/closing code fences then parse
     stripped = re.sub(r"^```(?:json)?\s*", "", raw.strip())
     stripped = re.sub(r"\s*```\s*$", "", stripped).strip()
+    print(f"      _extract_json pass2 stripped: {repr(stripped[:120])}")
     try:
         return json.loads(stripped)
-    except (json.JSONDecodeError, TypeError):
-        pass
+    except (json.JSONDecodeError, TypeError) as e:
+        print(f"      _extract_json pass2 fail: {e}")
     # Pass 3: find outermost {...} using first { and last }
     start = raw.find("{")
     end = raw.rfind("}")
-    if start != -1 and end > start:
+    blob = raw[start:end + 1] if start != -1 and end > start else ""
+    print(f"      _extract_json pass3 blob: {repr(blob[:120])}")
+    if blob:
         try:
-            return json.loads(raw[start:end + 1])
-        except (json.JSONDecodeError, TypeError):
-            pass
+            return json.loads(blob)
+        except (json.JSONDecodeError, TypeError) as e:
+            print(f"      _extract_json pass3 fail: {e}")
     return {}
 
 
@@ -106,8 +109,10 @@ def analyse_long(symbol: str, name: str, market: str, fundamental_report: str,
         messages=[{"role": "user", "content": prompt}],
     )
     raw = "".join(b.text for b in msg.content if b.type == "text").strip()
-    print(f"    LONG raw ({len(raw)} chars): {raw[:300]}")
-    return _extract_json(raw)
+    print(f"    LONG raw ({len(raw)} chars):\n{raw}")
+    result = _extract_json(raw)
+    print(f"    LONG _extract_json result: {result}")
+    return result
 
 
 def analyse_swing(symbol: str, name: str, market: str, ohlcv_text: str,
