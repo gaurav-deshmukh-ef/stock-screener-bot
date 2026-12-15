@@ -1542,5 +1542,143 @@
       "one_line": "Low-debt, cyclical broker with strong FY21-25 returns, but FY26/TTM earnings and returns have fallen sharply at a ~31x P/E, so it needs a profit recovery and clarity on the promoter stake change."
     },
     "report_file": "reports/GEOJITFSL.md"
+  },
+  "FOSECOIND": {
+    "date": "2026-12-15T15:56:47.011188",
+    "summary": {
+      "symbol": "FOSECOIND",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 4544,
+      "roce_latest": 17.4,
+      "roe_latest": 12.6,
+      "debt_to_equity_latest": 0.0,
+      "pledge_pct": null,
+      "red_flags": [
+        "Unexplained Dec-25 balance sheet step-up (assets 484 to 1368 Cr, fixed assets 45 to 774 Cr) with only 75 Cr investing outflow",
+        "Promoter holding fell from 74.98% to 63.54%",
+        "Promoter pledge data not available",
+        "Dec-24 investing outflow of 143 Cr not explained by fixed assets",
+        "ROE and asset turnover diluted after Dec-25",
+        "Rich valuation: P/E 37.4, P/BV ~4.4",
+        "Other income lumpy (33 Cr in Dec-23, -5 Cr in Dec-25)",
+        "Negligible FII holding (1.01%)"
+      ],
+      "one_line": "High-quality, debt-free, cash-generative specialty consumables business with expanding margins, but a 37x P/E, an unexplained Dec-25 balance-sheet step-up and promoter dilution warrant caution."
+    },
+    "report_file": "reports/FOSECOIND.md"
+  },
+  "DEEPAKFERT": {
+    "date": "2026-12-15T15:58:02.511035",
+    "summary": {
+      "symbol": "DEEPAKFERT",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 17773,
+      "roce_latest": 11.4,
+      "roe_latest": 11.1,
+      "debt_to_equity_latest": 0.83,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 CFO \u20b9206 Cr vs net profit \u20b9739 Cr (CFO/EBITDA 28%)",
+        "FY26 free cash flow -\u20b91,363 Cr",
+        "Borrowings up to \u20b95,670 Cr in FY26; interest \u20b9353-413 Cr a year",
+        "ROCE fell from 25% (FY23) to 11%",
+        "Cash conversion cycle worsened from 22 to 55 days in FY26",
+        "Other assets and liabilities ballooning (\u20b97,919 Cr and \u20b94,801 Cr at Sep-26)",
+        "Highly cyclical earnings (net profit -62% in FY24, -22% in FY26)",
+        "Promoter pledge data not available - verify"
+      ],
+      "one_line": "Cyclical, capex-heavy chemicals/fertiliser company with strong TTM recovery at a reasonable 15.3x P/E, but weak ROCE (11%), negative FY26 FCF and rising debt limit conviction; pledge status unverified."
+    },
+    "report_file": "reports/DEEPAKFERT.md"
+  },
+  "BGRENERGY": {
+    "date": "2026-12-15T15:59:16.140314",
+    "summary": {
+      "symbol": "BGRENERGY",
+      "score": 1,
+      "suitable_for": "Avoid",
+      "checklist_passed": 2,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2174,
+      "roce_latest": -25.1,
+      "roe_latest": null,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative net worth (reserves -3,753 Cr vs equity capital 72 Cr; book value -510/share)",
+        "Interest cost (825 Cr FY26) is 2.75x sales (300 Cr)",
+        "Interest coverage below 1x since FY20 (-0.57x in FY26)",
+        "Borrowings jumped from 1,833 Cr (FY24) to 4,535 Cr (FY26); FY25 CFO -1,857 Cr funded by debt",
+        "Revenue down about 91% from FY15 peak; OPM -186% in FY26",
+        "Payable days of 940 indicate creditor stretch",
+        "Promoter stake cut from 75% to 51.01% in FY24; pledge data not available",
+        "FII and DII holding is 0.00%",
+        "TTM column anomalies (other income 517 Cr vs sales 160 Cr)"
+      ],
+      "one_line": "Financially distressed EPC company with negative net worth, collapsing revenue and interest costs far exceeding sales; avoid."
+    },
+    "report_file": "reports/BGRENERGY.md"
+  },
+  "TRIVENI": {
+    "date": "2026-12-15T16:00:26.196296",
+    "summary": {
+      "symbol": "TRIVENI",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 5728,
+      "roce_latest": 9.02,
+      "roe_latest": 8.68,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY23 profit inflated by one-off other income of Rs 1,496 Cr",
+        "OPM compressed from 15% (FY22) to 9%",
+        "ROCE fell from 21% (FY22) to 9%",
+        "CFO below net profit in 8 of 10 years",
+        "Negative free cash flow in 5 of last 10 years",
+        "Borrowings rebuilt from Rs 929 Cr (FY23) to Rs 2,161 Cr (FY26)",
+        "Promoter holding fell from 68.43% to 60.58%",
+        "Promoter pledge data not available",
+        "Cash conversion cycle of ~235 days"
+      ],
+      "one_line": "Scaled sugar-ethanol leader at ~17x P/E, but 9% ROCE, thin margins and weak cash conversion limit quality; suited to medium-term recovery investors."
+    },
+    "report_file": "reports/TRIVENI.md"
+  },
+  "NEUEON": {
+    "date": "2026-12-15T16:02:00.720654",
+    "summary": {
+      "symbol": "NEUEON",
+      "score": 1,
+      "suitable_for": "Avoid",
+      "checklist_passed": 2,
+      "checklist_total_applicable": 10,
+      "market_cap_cr": 662,
+      "roce_latest": -40.4,
+      "roe_latest": -43.7,
+      "debt_to_equity_latest": 0.38,
+      "pledge_pct": null,
+      "red_flags": [
+        "Revenue collapsed from Rs 2,268 Cr (FY15) to Rs 16 Cr (FY26)",
+        "Losses in nearly every year; TTM net loss Rs 382 Cr",
+        "Negative net worth FY18-FY24",
+        "No interest reported FY20-FY24 despite Rs 2,196 Cr borrowings",
+        "Unexplained FY25-FY26 balance sheet restructuring (borrowings, reserves, fixed assets)",
+        "Promoter holding jumped from 36% to 94%; free float about 10%",
+        "Promoter pledge data not available",
+        "P/BV 12.6x with no earnings support",
+        "Meaningless working capital ratios on near-zero sales"
+      ],
+      "one_line": "Near-zero-revenue, loss-making company with a restructured balance sheet, thin free float and a 12.6x P/BV valuation unsupported by fundamentals; avoid."
+    },
+    "report_file": "reports/NEUEON.md"
   }
 }

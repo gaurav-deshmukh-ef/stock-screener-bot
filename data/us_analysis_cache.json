@@ -1069,5 +1069,356 @@
       "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings."
     },
     "report_file": "reports/us/BR.md"
+  },
+  "DRI": {
+    "date": "2026-12-15T16:03:29.396704",
+    "summary": {
+      "symbol": "DRI",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 26116.3,
+      "roce_latest": 9.4,
+      "roe_latest": 54.7,
+      "debt_to_equity_latest": 2.87,
+      "pledge_pct": null,
+      "red_flags": [
+        "Current ratio 0.31 and negative working capital (-$2.06B)",
+        "Total debt incl. leases 2.87x equity; rising each year",
+        "Interest expense up 120% in three years",
+        "FY26 dividends plus buybacks exceeded FCF",
+        "Negative tangible book value and retained earnings",
+        "Inconsistent trailing key ratios and unreliable ownership data in source"
+      ],
+      "one_line": "Scaled, cash-generative multi-brand restaurant operator with steady margins and rising FCF, but lease-heavy leverage, weak liquidity and a ~22x P/E limit the margin of safety."
+    },
+    "report_file": "reports/us/DRI.md"
+  },
+  "DLTR": {
+    "date": "2026-12-15T16:04:42.010792",
+    "summary": {
+      "symbol": "DLTR",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 26896.0,
+      "roce_latest": 9.52,
+      "roe_latest": 34.15,
+      "debt_to_equity_latest": 1.88,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net income swung through large losses in FY24-FY25 from discontinued ops and impairment",
+        "Operating margin compressed from 13.6% to 8.5%",
+        "Equity down 57% in three years, inflating ROE and P/B",
+        "Current ratio 1.07 and quick ratio 0.27",
+        "D/E 1.88x including leases",
+        "Yahoo ratio fields appear mis-scaled",
+        "Institutional and insider data unreliable or unavailable"
+      ],
+      "one_line": "Defensive, cash-generative discount retailer with strong FCF and deleveraging, but compressed margins, thin liquidity and a poor capital-allocation record limit quality; medium-term holding at a fair valuation."
+    },
+    "report_file": "reports/us/DLTR.md"
+  },
+  "DD": {
+    "date": "2026-12-15T16:05:43.342207",
+    "summary": {
+      "symbol": "DD",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 19897.7,
+      "roce_latest": -3.61,
+      "roe_latest": -5.6,
+      "debt_to_equity_latest": 0.23,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net loss of -$779M in 2025 driven by discontinued operations",
+        "FCF of $172M covers only ~29% of $597M dividends",
+        "Operating cash flow down 55% since 2022",
+        "Interest coverage only 2.75x",
+        "Goodwill and intangibles about 50% of total assets; tangible book only $3,068M",
+        "Rising restructuring charges ($354M vs $147M)",
+        "Historical financials not like-for-like due to restatement; Yahoo trailing FCF and ratio units inconsistent"
+      ],
+      "one_line": "Low-leverage balance sheet but low growth, thin interest coverage and declining cash generation (FCF does not cover the dividend) make this a mid-quality, medium-term hold pending earnings normalization."
+    },
+    "report_file": "reports/us/DD.md"
+  },
+  "EW": {
+    "date": "2026-12-15T16:06:38.961185",
+    "summary": {
+      "symbol": "EW",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 60553.2,
+      "roce_latest": 7.84,
+      "roe_latest": 10.38,
+      "debt_to_equity_latest": 0.07,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY2025 unusual charges of $514.9M (write-offs, impairment, special charges)",
+        "Net income and ROE distorted by FY2024 divestiture gain",
+        "Gross margin down from 83.8% to 78.0% since FY2022",
+        "CFO below net income in 3 of 4 years",
+        "Rich valuation: trailing P/E 61.2, EV/EBITDA 27.1",
+        "Only 4 years of data; Yahoo key ratios inconsistent with statements"
+      ],
+      "one_line": "High-margin, net-cash medical device leader with ~11% revenue CAGR, but volatile earnings, margin erosion and a premium valuation limit conviction."
+    },
+    "report_file": "reports/us/EW.md"
+  },
+  "EL": {
+    "date": "2026-12-15T16:07:36.052879",
+    "summary": {
+      "symbol": "EL",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 39017.6,
+      "roce_latest": 0.92,
+      "roe_latest": 4.78,
+      "debt_to_equity_latest": 2.43,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net loss of $1,133M in FY25 and only $182M net income in FY26 due to impairments and restructuring",
+        "Debt/Equity 2.43x with equity down about 32% in three years",
+        "Reported-EBIT interest coverage only 2.55x in FY26",
+        "Dividend cut from $947M to $508M; payout about 2.8x FY26 net income",
+        "Valuation rich on depressed earnings (forward P/E 26.5x, P/B above 9x)",
+        "Data inconsistencies: trailing P/E equals CMP, and ratio units are ambiguous"
+      ],
+      "one_line": "High-gross-margin franchise with resilient cash flow and a stabilising top line, but heavily levered, low-return and richly valued on depressed earnings."
+    },
+    "report_file": "reports/us/EL.md"
+  },
+  "EXR": {
+    "date": "2026-12-15T16:08:39.078601",
+    "summary": {
+      "symbol": "EXR",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 33476.6,
+      "roce_latest": 3.33,
+      "roe_latest": 7.25,
+      "debt_to_equity_latest": 1.04,
+      "pledge_pct": null,
+      "red_flags": [
+        "Interest coverage only 2.34x, down from 4.73x in FY2022",
+        "Debt/Equity rising to 1.04x; $1.22B short-term debt vs $139M cash",
+        "Dividends paid at 141% of net income",
+        "Revenue growth slowed to 3.7% after merger-driven expansion",
+        "Premium valuation: P/E 31.2x, EV/EBITDA 20.5x",
+        "Notes receivable up from $492M to $1.5B (FY2022-25)"
+      ],
+      "one_line": "High-margin, cash-generative self-storage REIT with a covered 4.17% yield, but thin interest coverage, rising leverage, slowing growth and a rich 31x P/E cap the score."
+    },
+    "report_file": "reports/us/EXR.md"
+  },
+  "FTNT": {
+    "date": "2026-12-15T16:09:48.583591",
+    "summary": {
+      "symbol": "FTNT",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 11,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 126109.3,
+      "roce_latest": 17.84,
+      "roe_latest": 149.8,
+      "debt_to_equity_latest": 0.81,
+      "pledge_pct": null,
+      "red_flags": [
+        "Rich valuation: 53.8x trailing / 44.0x forward P/E",
+        "Equity base tiny after buybacks (negative in FY22-FY23); ROE and P/B distorted",
+        "FY25 buybacks ($2,289.8M) exceeded FCF ($2,225.8M)",
+        "Current ratio fell to 1.17 with $499.7M debt now current",
+        "Effective tax rate rising (3.2% to 19.2%) slowing net income growth to 6.2%",
+        "Asset turnover below FY22-FY23 levels",
+        "Yahoo ratio fields inconsistent with statements (unit/period mismatch)"
+      ],
+      "one_line": "High-margin, cash-rich cybersecurity compounder with strong FCF and net cash, but premium valuation, tightening liquidity and aggressive buybacks limit the margin of safety."
+    },
+    "report_file": "reports/us/FTNT.md"
+  },
+  "FOXA": {
+    "date": "2026-12-15T16:11:00.903430",
+    "summary": {
+      "symbol": "FOXA",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 39895.4,
+      "roce_latest": 7.49,
+      "roe_latest": 14.49,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 CFO -40.7% and FCF -51.0% YoY on working-capital build",
+        "Receivables +39.8% vs revenue +5.1%",
+        "FY26 net income -25.5% due to $761M securities loss and other non-operating items",
+        "Shareholder returns exceeded FCF in FY26; net debt rose to $2,401M",
+        "Revenue 3-yr CAGR only ~1.1%",
+        "Source data inconsistencies: market cap vs P/E, P/B and share count; ratios printed as decimals"
+      ],
+      "one_line": "High-margin, low-leverage, cash-generative media franchise with aggressive buybacks, held back by minimal revenue growth, volatile FY26 cash flow and earnings, and data inconsistencies that need verification."
+    },
+    "report_file": "reports/us/FOXA.md"
+  },
+  "FOX": {
+    "date": "2026-12-15T16:12:02.570148",
+    "summary": {
+      "symbol": "FOX",
+      "score": 7,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 26503.9,
+      "roce_latest": 7.5,
+      "roe_latest": 14.49,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "Receivables up 39.8% vs revenue up 5.1% in FY26",
+        "CFO down 40.7% and FCF down 51.0% YoY in FY26",
+        "FY26 net income down 25.5% on securities losses and unusual items",
+        "3-yr revenue CAGR only about 1.1%",
+        "FY26 buybacks plus dividends (about $2.29B) exceeded FCF ($1.47B)",
+        "Yahoo headline ratios inconsistent with statements; only 4 years of data"
+      ],
+      "one_line": "High-margin, cash-generative, conservatively levered media company at a modest valuation, but with minimal growth, sub-10% ROA and weakened FY26 cash conversion."
+    },
+    "report_file": "reports/us/FOX.md"
+  },
+  "GEN": {
+    "date": "2026-12-15T16:13:01.924858",
+    "summary": {
+      "symbol": "GEN",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 18178.0,
+      "roce_latest": 6.24,
+      "roe_latest": 37.3,
+      "debt_to_equity_latest": 3.16,
+      "pledge_pct": null,
+      "red_flags": [
+        "Debt/Equity 3.16x and interest coverage 3.79x",
+        "Negative tangible book value (-$10,481M); goodwill+intangibles 84% of assets",
+        "Current ratio 0.40; cash fell to $402M",
+        "3-yr net income CAGR -10.0% (FY23 inflated by tax benefit)",
+        "Yahoo trailing ratios conflict with annual statements; unit ambiguity in ownership data",
+        "Irregular cost classification (G&A negative, S&M +65%)"
+      ],
+      "one_line": "High-margin, cash-generative subscription franchise that is deleveraging, but D/E of 3.16x, interest coverage of 3.79x, negative tangible book value and volatile earnings cap quality."
+    },
+    "report_file": "reports/us/GEN.md"
+  },
+  "HAS": {
+    "date": "2026-12-15T16:13:56.602974",
+    "summary": {
+      "symbol": "HAS",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 11,
+      "market_cap_cr": 16552.0,
+      "roce_latest": -5.81,
+      "roe_latest": -59.87,
+      "debt_to_equity_latest": 6.12,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY2025 net loss of $322.4M after $1,047M unusual items/impairments",
+        "Repeated goodwill impairments (2023 and 2025)",
+        "Equity collapsed to $538.5M; tangible book value negative",
+        "Debt/Equity 6.12x (derived)",
+        "As-reported operating income only $11.1M in 2025",
+        "Yahoo trailing ratios inconsistent with annual statements"
+      ],
+      "one_line": "Rebounding revenue and strong, rising cash flow are offset by repeated impairments, GAAP losses and heavy leverage on a thin equity base."
+    },
+    "report_file": "reports/us/HAS.md"
+  },
+  "IDXX": {
+    "date": "2026-12-15T16:14:51.806406",
+    "summary": {
+      "symbol": "IDXX",
+      "score": 8.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 54717.1,
+      "roce_latest": 31.62,
+      "roe_latest": 65.99,
+      "debt_to_equity_latest": 0.61,
+      "pledge_pct": null,
+      "red_flags": [
+        "Premium valuation (trailing P/E 46.8x, EV/EBITDA 33.1x)",
+        "Buybacks ($1,217M) exceeded FCF ($1,044M) and were partly debt-funded",
+        "Receivables growth (16.6%) outpacing revenue growth (10.4%)",
+        "Current ratio declining to 1.23",
+        "Yahoo ratio fields appear mis-scaled (ROE/ROA/ownership)"
+      ],
+      "one_line": "High-quality, high-margin, cash-rich compounder with improving returns, but a premium valuation and debt-assisted buybacks demand disciplined entry."
+    },
+    "report_file": "reports/us/IDXX.md"
+  },
+  "INCY": {
+    "date": "2026-12-15T16:15:59.662804",
+    "summary": {
+      "symbol": "INCY",
+      "score": 8,
+      "suitable_for": "Long-term",
+      "checklist_passed": 12,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 24229.6,
+      "roce_latest": 18.49,
+      "roe_latest": 24.9,
+      "debt_to_equity_latest": 0.01,
+      "pledge_pct": null,
+      "red_flags": [
+        "Yahoo trailing ratios (ROE 0.08%, P/E 60.65, op margin 0.32%) inconsistent with annual statements",
+        "FY24 net income collapsed 94.5% with R&D at 61.5% of revenue and an 89.7% effective tax rate",
+        "FY25 profit aided by about $193M unusual gains and $248M deferred tax in CFO",
+        "Only 4 usable fiscal years; institutional/insider data unreliable or limited",
+        "No product, segment or pipeline data to assess concentration"
+      ],
+      "one_line": "Net-cash, debt-free, high-margin biotech with accelerating revenue and record FY25 cash flow, tempered by earnings volatility and unusual-item support in FY25."
+    },
+    "report_file": "reports/us/INCY.md"
+  },
+  "KIM": {
+    "date": "2026-12-15T16:17:10.709899",
+    "summary": {
+      "symbol": "KIM",
+      "score": 6.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 16349.7,
+      "roce_latest": 2.97,
+      "roe_latest": 5.63,
+      "debt_to_equity_latest": 0.8,
+      "pledge_pct": null,
+      "red_flags": [
+        "Interest coverage about 2.2x (operating income / interest expense)",
+        "Interest expense up 45.6% since 2022 vs revenue up 23.9%",
+        "Dividends paid 130% of GAAP common net income",
+        "Cash down to $211.6M from $688.6M in 2025",
+        "Yahoo ratio and ownership fields inconsistent with derived figures",
+        "Net income volatile due to securities gains/losses"
+      ],
+      "one_line": "Scaled, high-margin, cash-generative grocery-anchored REIT with stable leverage and a 4.5% yield, held back by low GAAP returns, thin interest coverage and a full valuation."
+    },
+    "report_file": "reports/us/KIM.md"
   }
 }

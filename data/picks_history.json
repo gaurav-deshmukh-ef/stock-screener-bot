@@ -11,8 +11,8 @@
     "one_line": "Debt-free, high-ROCE cash generator after a sharp turnaround, but 73x P/E and unproven margin durability leave limited margin of safety.",
     "rsi": 44.6,
     "macd_bullish": false,
-    "last_price": 4108.0,
-    "updated_at": "2026-12-14",
+    "last_price": 4108.6,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -107,10 +107,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 45.5,
+    "rsi": 45.0,
     "macd_bullish": false,
-    "last_price": 503.1,
-    "updated_at": "2026-12-14",
+    "last_price": 502.1,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -196,16 +196,16 @@
     "market": "US",
     "symbol": "ABNB",
     "first_picked": "2026-12-08",
-    "pick_count": 7,
+    "pick_count": 8,
     "name": "Airbnb, Inc. (ABNB)",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-rich marketplace with strong returns and buybacks, but decelerating growth, falling net income and a rich valuation favour patient long-term accumulation.",
-    "rsi": 60.0,
+    "rsi": 52.5,
     "macd_bullish": true,
-    "last_price": 189.61,
-    "updated_at": "2026-12-14",
+    "last_price": 183.22,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -294,16 +294,16 @@
     "market": "US",
     "symbol": "ALLE",
     "first_picked": "2026-12-08",
-    "pick_count": 7,
+    "pick_count": 8,
     "name": "Allegion plc (ALLE)",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-margin, cash-generative franchise with 12% earnings CAGR and manageable leverage, but moderate revenue growth, acquisition-driven goodwill and a premium valuation temper the score.",
-    "rsi": 49.7,
+    "rsi": 41.1,
     "macd_bullish": false,
-    "last_price": 186.15,
-    "updated_at": "2026-12-14",
+    "last_price": 180.32,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -395,10 +395,10 @@
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "Best-in-class cash compounder with 33% operating margin, 33% ROA and $136B FCF, but a 38.9x P/E and ~1.0x current ratio leave little margin for error.",
-    "rsi": 40.6,
+    "rsi": 34.1,
     "macd_bullish": false,
-    "last_price": 338.65,
-    "updated_at": "2026-12-14",
+    "last_price": 329.37,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -489,16 +489,16 @@
     "market": "US",
     "symbol": "ANET",
     "first_picked": "2026-12-08",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Arista Networks, Inc. (ANET)",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-rich networking compounder with ~27% revenue CAGR and 43% operating margins, but richly valued with working-capital build-up to monitor.",
-    "rsi": 51.1,
+    "rsi": 53.9,
     "macd_bullish": true,
-    "last_price": 189.56,
-    "updated_at": "2026-12-14",
+    "last_price": 194.32,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -587,16 +587,16 @@
     "market": "US",
     "symbol": "CBOE",
     "first_picked": "2026-12-08",
-    "pick_count": 7,
+    "pick_count": 8,
     "name": "Cboe Global Markets, Inc. (CBOE)",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative exchange operator with expanding margins, 21% ROE and low leverage, tempered by goodwill-heavy assets, data inconsistencies and a rich valuation.",
-    "rsi": 59.4,
+    "rsi": 55.0,
     "macd_bullish": false,
-    "last_price": 374.47,
-    "updated_at": "2026-12-14",
+    "last_price": 368.92,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -685,16 +685,16 @@
     "market": "IN",
     "symbol": "POWERINDIA",
     "first_picked": "2026-12-09",
-    "pick_count": 3,
+    "pick_count": 4,
     "name": "Hitachi Energy India Ltd",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 50.0,
+    "rsi": 49.7,
     "macd_bullish": false,
-    "last_price": 30790.0,
-    "updated_at": "2026-12-14",
+    "last_price": 30745.0,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -785,10 +785,10 @@
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 53.0,
+    "rsi": 61.0,
     "macd_bullish": true,
-    "last_price": 2128.6,
-    "updated_at": "2026-12-14",
+    "last_price": 2209.7,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -881,10 +881,10 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 51.9,
+    "rsi": 47.5,
     "macd_bullish": true,
-    "last_price": 515.9,
-    "updated_at": "2026-12-14",
+    "last_price": 500.9,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -980,10 +980,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Lodha has sharply improved its leverage (D/E 0.4x), margins (OPM 30%+) and ROCE (16%), but falling cash conversion (CFO 28% of PAT in FY26), rising borrowings and unverified pledge data keep it short of a top-tier score.",
-    "rsi": 60.4,
+    "rsi": 58.2,
     "macd_bullish": false,
-    "last_price": 1259.2,
-    "updated_at": "2026-12-14",
+    "last_price": 1248.0,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1074,10 +1074,10 @@
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety.",
-    "rsi": 52.2,
+    "rsi": 45.3,
     "macd_bullish": false,
-    "last_price": 223.09,
-    "updated_at": "2026-12-14",
+    "last_price": 218.33,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1166,10 +1166,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROE, cash-rich IT services leader at a reasonable valuation, held back by slow growth, falling asset turnover and rising acquisition-funded debt.",
-    "rsi": 49.2,
+    "rsi": 43.4,
     "macd_bullish": false,
-    "last_price": 238.93,
-    "updated_at": "2026-12-14",
+    "last_price": 228.7,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1255,16 +1255,16 @@
     "market": "US",
     "symbol": "BR",
     "first_picked": "2026-12-12",
-    "pick_count": 2,
+    "pick_count": 3,
     "name": "Broadridge Financial Solutions, Inc. (BR)",
-    "last_picked": "2026-12-14",
+    "last_picked": "2026-12-15",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings.",
-    "rsi": 66.0,
+    "rsi": 57.0,
     "macd_bullish": true,
-    "last_price": 196.97,
-    "updated_at": "2026-12-14",
+    "last_price": 191.62,
+    "updated_at": "2026-12-15",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1348,5 +1348,125 @@
       ]
     },
     "swing_date": "2026-12-14"
+  },
+  "US:FTNT": {
+    "market": "US",
+    "symbol": "FTNT",
+    "first_picked": "2026-12-15",
+    "pick_count": 1,
+    "name": "Fortinet, Inc. (FTNT)",
+    "last_picked": "2026-12-15",
+    "score": 7.5,
+    "suitable_for": "Long-term",
+    "one_line": "High-margin, cash-rich cybersecurity compounder with strong FCF and net cash, but premium valuation, tightening liquidity and aggressive buybacks limit the margin of safety.",
+    "rsi": 60.0,
+    "macd_bullish": true,
+    "last_price": 171.93,
+    "updated_at": "2026-12-15",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        165.5,
+        147.84
+      ],
+      "resistance": [
+        184.56,
+        194.75
+      ],
+      "pattern": "Post-gap-up consolidation (bull flag) after Dec 3 earnings gap; lower highs from the Dec 8 spike",
+      "breakout": "Neutral",
+      "signal": "Price holds above the Dec gap-up base near 165; a close above 184.56 would confirm bullish continuation."
+    },
+    "technical_date": "2026-12-15"
+  },
+  "US:FOXA": {
+    "market": "US",
+    "symbol": "FOXA",
+    "first_picked": "2026-12-15",
+    "pick_count": 1,
+    "name": "Fox Corporation (FOXA)",
+    "last_picked": "2026-12-15",
+    "score": 7,
+    "suitable_for": "Long-term",
+    "one_line": "High-margin, low-leverage, cash-generative media franchise with aggressive buybacks, held back by minimal revenue growth, volatile FY26 cash flow and earnings, and data inconsistencies that need verification.",
+    "rsi": 59.7,
+    "macd_bullish": true,
+    "last_price": 70.22,
+    "updated_at": "2026-12-15",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        67.0,
+        62.4
+      ],
+      "resistance": [
+        72.25,
+        75.0
+      ],
+      "pattern": "Higher-low uptrend with consolidation below 72 resistance (bullish continuation, ascending base)",
+      "breakout": "Positive",
+      "signal": "Uptrend from the November low of 62.9 is intact; a close above 72.25 would confirm a bullish breakout."
+    },
+    "technical_date": "2026-12-15"
+  },
+  "US:IDXX": {
+    "market": "US",
+    "symbol": "IDXX",
+    "first_picked": "2026-12-15",
+    "pick_count": 1,
+    "name": "IDEXX Laboratories, Inc. (IDXX)",
+    "last_picked": "2026-12-15",
+    "score": 8.5,
+    "suitable_for": "Long-term",
+    "one_line": "High-quality, high-margin, cash-rich compounder with improving returns, but a premium valuation and debt-assisted buybacks demand disciplined entry.",
+    "rsi": 52.4,
+    "macd_bullish": false,
+    "last_price": 695.41,
+    "updated_at": "2026-12-15",
+    "technical": {
+      "trend": "Bullish",
+      "support": [
+        685.74,
+        672.72
+      ],
+      "resistance": [
+        722.32,
+        734.13
+      ],
+      "pattern": "Consolidation/sideways range below highs after post-earnings gap-up (bull flag)",
+      "breakout": "Neutral",
+      "signal": "Post-earnings gap rally holds; price consolidating at 690-734, with breakout above 734 bullish and a close below 685 risking a pullback."
+    },
+    "technical_date": "2026-12-15"
+  },
+  "US:INCY": {
+    "market": "US",
+    "symbol": "INCY",
+    "first_picked": "2026-12-15",
+    "pick_count": 1,
+    "name": "Incyte Corporation (INCY)",
+    "last_picked": "2026-12-15",
+    "score": 8,
+    "suitable_for": "Long-term",
+    "one_line": "Net-cash, debt-free, high-margin biotech with accelerating revenue and record FY25 cash flow, tempered by earnings volatility and unusual-item support in FY25.",
+    "rsi": 50.0,
+    "macd_bullish": true,
+    "last_price": 118.89,
+    "updated_at": "2026-12-15",
+    "technical": {
+      "trend": "Sideways",
+      "support": [
+        111.3,
+        107.8
+      ],
+      "resistance": [
+        123.9,
+        129.9
+      ],
+      "pattern": "Range-bound consolidation between ~108 and ~124, with a bearish reversal after the 12/14 spike high",
+      "breakout": "Neutral",
+      "signal": "INCY is range-bound between 108 and 124 after the July surge; wait for a decisive close beyond either edge."
+    },
+    "technical_date": "2026-12-15"
   }
 }
