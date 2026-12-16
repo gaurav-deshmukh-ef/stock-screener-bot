@@ -1680,5 +1680,179 @@
       "one_line": "Near-zero-revenue, loss-making company with a restructured balance sheet, thin free float and a 12.6x P/BV valuation unsupported by fundamentals; avoid."
     },
     "report_file": "reports/NEUEON.md"
+  },
+  "TRENT": {
+    "date": "2026-12-16T09:44:08.226239",
+    "summary": {
+      "symbol": "TRENT",
+      "score": 8.0,
+      "suitable_for": "Unknown",
+      "checklist_passed": null,
+      "red_flags": [
+        "summary JSON missing"
+      ],
+      "one_line": ""
+    },
+    "report_file": "reports/TRENT.md"
+  },
+  "OBEROIRLTY": {
+    "date": "2026-12-16T09:45:14.676066",
+    "summary": {
+      "symbol": "OBEROIRLTY",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 67245,
+      "roce_latest": 17.3,
+      "roe_latest": 14.6,
+      "debt_to_equity_latest": 0.14,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO below net profit in 8 of last 10 years",
+        "Promoter pledge data not available - verify",
+        "FII holding down from 25.4% to 15.25% over the decade",
+        "Cash conversion cycle data unreliable (missing inventory days)",
+        "Rich valuation (P/E 25.4, P/BV ~3.5x) vs ROE ~14%",
+        "Other assets and other liabilities ballooning without disclosed composition"
+      ],
+      "one_line": "High-margin, low-debt Mumbai developer with ~28% 5-yr profit CAGR, held back by moderate ROE, weak cash conversion and premium valuation; verify promoter pledge."
+    },
+    "report_file": "reports/OBEROIRLTY.md"
+  },
+  "ZOTA": {
+    "date": "2026-12-16T09:46:20.209460",
+    "summary": {
+      "symbol": "ZOTA",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 2,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 4623,
+      "roce_latest": -8.47,
+      "roe_latest": -15.0,
+      "debt_to_equity_latest": 0.43,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net losses for four consecutive years (FY23-FY26), TTM loss Rs 114 Cr",
+        "Negative operating cash flow and FCF (FY26 CFO -82 Cr, FCF -208 Cr)",
+        "Negative interest coverage (about -3.6x FY26)",
+        "Inventory days 324 and cash conversion cycle 198 days",
+        "Promoter holding fell from 69.97% to 49.38% in five years",
+        "Promoter pledge data not available - needs verification",
+        "P/BV 7.4x on loss-making earnings",
+        "Dividends paid despite losses"
+      ],
+      "one_line": "High revenue growth but persistent losses, cash burn and negative returns on capital; avoid until operating profitability and cash flow are demonstrated."
+    },
+    "report_file": "reports/ZOTA.md"
+  },
+  "BLUESTONE": {
+    "date": "2026-12-16T09:47:32.780228",
+    "summary": {
+      "symbol": "BLUESTONE",
+      "score": 3.5,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 11140,
+      "roce_latest": 6.78,
+      "roe_latest": 1.11,
+      "debt_to_equity_latest": 1.04,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative operating cash flow for 3 consecutive years (cumulative -1,046 Cr FY24-26)",
+        "Cash conversion cycle worsened from 33 to 659 days; inventory days 700",
+        "Interest coverage only ~1.1x (FY26) / ~1.5x (TTM)",
+        "Net worth negative in FY21-FY23; FY22 loss of 1,268 Cr",
+        "P/E 106 and P/BV ~6.1 vs ROE ~1% and ROCE 6.78%",
+        "Low promoter holding (16.21%), pledge data not available",
+        "Rising other liabilities (711 Cr FY25 to 1,739 Cr Sep-26) with undisclosed composition"
+      ],
+      "one_line": "Strong growth and first marginal profit, but cash-burning, working-capital-heavy, thinly covered interest and a 106x P/E make fundamentals weak for now."
+    },
+    "report_file": "reports/BLUESTONE.md"
+  },
+  "NAHARSPING": {
+    "date": "2026-12-16T09:48:27.878160",
+    "summary": {
+      "symbol": "NAHARSPING",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 3,
+      "roe_latest": 1.5,
+      "debt_to_equity_latest": 0.65,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net losses in 3 of last 10 years (FY18, FY20, FY24)",
+        "Interest coverage below 3x in 8 of 10 years (1.43x in FY26)",
+        "Cash conversion cycle ~194 days; inventory days 143",
+        "ROCE 3% and ROE 1.5% in FY26",
+        "5-yr profit CAGR negative (~-11.7%)",
+        "Highly volatile CFO (negative in FY18, FY21, FY24)",
+        "Negligible FII/DII holding",
+        "Promoter pledge data unavailable"
+      ],
+      "one_line": "Cyclical, low-margin spinner with weak returns, thin interest cover and long working-capital cycle; rising promoter stake and falling debt are not enough to offset weak fundamentals."
+    },
+    "report_file": "reports/NAHARSPING.md"
+  },
+  "JAYNECOIND": {
+    "date": "2026-12-16T09:49:30.291768",
+    "summary": {
+      "symbol": "JAYNECOIND",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 9168,
+      "roce_latest": 2.93,
+      "roe_latest": -0.87,
+      "debt_to_equity_latest": 1.94,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY16 net loss of Rs 94 Cr",
+        "Interest coverage 0.49x in FY16",
+        "OPM fell from 16% to 9% (FY10-FY16)",
+        "Asset turnover fell from 0.91x to 0.37x",
+        "Borrowings up about 3.6x vs revenue up about 1.5x (FY10-FY16)",
+        "Negative other income in FY15-FY16",
+        "Implied share count up about 52% vs FY16 (dilution)",
+        "Promoter holding fell to 49.5% in FY22",
+        "Pledge data not supplied",
+        "FY17-FY25 financials not supplied"
+      ],
+      "one_line": "Leveraged, low-return steel producer with collapsing margins, negative ROE and a rich 2.8x P/BV; post-FY16 financials and pledge status unverifiable."
+    },
+    "report_file": "reports/JAYNECOIND.md"
+  },
+  "DWARKESH": {
+    "date": "2026-12-16T09:50:35.981434",
+    "summary": {
+      "symbol": "DWARKESH",
+      "score": 3.5,
+      "suitable_for": "Avoid",
+      "checklist_passed": 4,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 869,
+      "roce_latest": 5,
+      "roe_latest": 3.7,
+      "debt_to_equity_latest": 0.41,
+      "pledge_pct": null,
+      "red_flags": [
+        "OPM fell from 23% (FY17) to 6% (FY26)",
+        "ROCE 5% and ROE 3.7% in FY26",
+        "TTM net loss of Rs 9 Cr; TTM column appears to be a partial period",
+        "Cash conversion cycle of 240 days; inventory days 231",
+        "Revenue down ~33% from FY23 peak",
+        "FII holding down to ~1%; DII holding near zero",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Low-debt, near-book-value sugar and ethanol company, but profitability and returns have collapsed and the moat is weak."
+    },
+    "report_file": "reports/DWARKESH.md"
   }
 }

@@ -1420,5 +1420,57 @@
       "one_line": "Scaled, high-margin, cash-generative grocery-anchored REIT with stable leverage and a 4.5% yield, held back by low GAAP returns, thin interest coverage and a full valuation."
     },
     "report_file": "reports/us/KIM.md"
+  },
+  "CPAY": {
+    "date": "2026-12-16T09:52:13.667269",
+    "summary": {
+      "symbol": "CPAY",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 27682.5,
+      "roce_latest": 4.05,
+      "roe_latest": 27.55,
+      "debt_to_equity_latest": 2.58,
+      "pledge_pct": null,
+      "red_flags": [
+        "High leverage: D/E 2.58x, net debt/EBITDA ~3.3x",
+        "Interest coverage below 5x (4.83x) as interest expense rose 2.45x since 2022",
+        "Current ratio below 1.0 (0.98x)",
+        "Total assets +47% and deferred revenue +149% in FY2025 depress ROA and asset turnover",
+        "Goodwill and intangibles ~41% of assets; tangible book value negative",
+        "FY2025 CFO and FCF down 22.7% and 26.4% on working-capital swing",
+        "Yahoo snapshot inconsistencies (ROE/margins as fractions, FCF, D/E, P/B, institutional holding)"
+      ],
+      "one_line": "High-margin, cash-generative payments compounder with strong ROE, but leverage (D/E 2.6x), sub-5x interest coverage and weak ROA limit the score to 6.5/10."
+    },
+    "report_file": "reports/us/CPAY.md"
+  },
+  "LH": {
+    "date": "2026-12-16T09:53:07.546974",
+    "summary": {
+      "symbol": "LH",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 30372.0,
+      "roce_latest": 4.77,
+      "roe_latest": 10.17,
+      "debt_to_equity_latest": 0.76,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative tangible book value (-$1,766M)",
+        "Goodwill and intangibles about 56% of total assets",
+        "Recurring impairment and restructuring charges",
+        "Net debt about 2.4x EBITDA",
+        "Operating margin still below 2022 level",
+        "Premium valuation versus mid-single-digit growth",
+        "Inconsistencies in Yahoo data feed"
+      ],
+      "one_line": "Defensive, cash-generative diagnostics leader with improving margins and deleveraging, but modest returns, goodwill-heavy balance sheet and premium valuation limit the score."
+    },
+    "report_file": "reports/us/LH.md"
   }
 }
