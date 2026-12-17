@@ -1854,5 +1854,61 @@
       "one_line": "Low-debt, near-book-value sugar and ethanol company, but profitability and returns have collapsed and the moat is weak."
     },
     "report_file": "reports/DWARKESH.md"
+  },
+  "MAGADSUGAR": {
+    "date": "2026-12-17T02:02:57.425781",
+    "summary": {
+      "symbol": "MAGADSUGAR",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 8,
+      "roe_latest": 7.3,
+      "debt_to_equity_latest": 0.79,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY26 profit down 41% and revenue down 6%",
+        "Cash conversion cycle ~257 days; inventory days ~260",
+        "Days payable collapsed from 244 (FY19) to 9 (FY26)",
+        "ROE 7.3% and ROCE 8% in FY26; ROE above 15% in only 2 of 10 years",
+        "Interest coverage below 3x in 5 of 10 years",
+        "Reserves fell from 866 to 837 Cr by Sep 2026 (cause NA)",
+        "CWIP jumped to 120 Cr at Sep 2026 (project returns NA)",
+        "FII/DII holding near zero",
+        "Promoter pledge data not available",
+        "Market cap, price and valuation data missing"
+      ],
+      "one_line": "Deleveraging, cash-generative but low-return cyclical sugar business (FY26 ROE 7.3%, ROCE 8%) with long working-capital cycles and missing valuation and pledge data."
+    },
+    "report_file": "reports/MAGADSUGAR.md"
+  },
+  "DVL": {
+    "date": "2026-12-17T02:04:05.832100",
+    "summary": {
+      "symbol": "DVL",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 1015,
+      "roce_latest": 6.74,
+      "roe_latest": 4.86,
+      "debt_to_equity_latest": 0.29,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative operating cash flow in 3 of last 4 years",
+        "Cumulative FCF FY22-FY26 about -1,688 Cr",
+        "Borrowings up 2.5x in FY26 to fund capex (CWIP 994 Cr at Sep-2026)",
+        "Earnings driven by other income, operating margin only 6%",
+        "Interest coverage fell to 2.7x in FY26",
+        "ROE below 6% for three consecutive years",
+        "52% dividend payout in FY26 despite negative FCF",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Deep discount to book (0.28x) and low leverage, but weak ROE/ROCE, persistent negative FCF and other-income-driven earnings limit quality."
+    },
+    "report_file": "reports/DVL.md"
   }
 }

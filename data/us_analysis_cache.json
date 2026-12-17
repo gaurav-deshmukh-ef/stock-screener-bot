@@ -1472,5 +1472,84 @@
       "one_line": "Defensive, cash-generative diagnostics leader with improving margins and deleveraging, but modest returns, goodwill-heavy balance sheet and premium valuation limit the score."
     },
     "report_file": "reports/us/LH.md"
+  },
+  "DHR": {
+    "date": "2026-12-17T02:05:33.396519",
+    "summary": {
+      "symbol": "DHR",
+      "score": 6.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 162684.5,
+      "roce_latest": 4.33,
+      "roe_latest": 6.88,
+      "debt_to_equity_latest": 0.37,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net income down three consecutive years (-33.9%, -18.2%, -7.3%)",
+        "Revenue 3-yr CAGR -2.7%; FY25 still below FY22",
+        "ROE fell from 14.4% to 6.9%",
+        "Operating margin compressed from 28.3% to 19.1% on rising SG&A",
+        "Goodwill and intangibles about 73% of assets; negative tangible book value",
+        "Impairments rising ($562M in FY25)",
+        "Premium valuation: trailing P/E 38.5x, EV/EBITDA 22.4x",
+        "Inconsistent or mis-scaled Yahoo ownership and trailing ratio data"
+      ],
+      "one_line": "Cash-rich, low-leverage franchise with strong margins, but shrinking earnings, falling ROE and a premium valuation limit the margin of safety."
+    },
+    "report_file": "reports/us/DHR.md"
+  },
+  "P": {
+    "date": "2026-12-17T02:06:30.912182",
+    "summary": {
+      "symbol": "P",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 40542.0,
+      "roce_latest": 4.03,
+      "roe_latest": 13.02,
+      "debt_to_equity_latest": 0.15,
+      "pledge_pct": null,
+      "red_flags": [
+        "Extreme valuation (trailing P/E 140.9, EV/EBITDA 81.0, P/B 24.0)",
+        "Stock-based compensation 13.1% of revenue, 2.6x net income",
+        "Thin operating margin of about 3.1%",
+        "Receivables up 38.8% vs revenue up 15.6% (DSO about 94 days)",
+        "About 49% of pretax income from non-operating items",
+        "Yahoo summary data inconsistencies (trailing FCF $5.4M vs annual $615.7M; mis-scaled ratios)",
+        "Only 4 years of financial history"
+      ],
+      "one_line": "Cash-generative, net-cash storage and software franchise with accelerating growth, but thin 3% operating margins, heavy stock comp and a 141x P/E leave little margin of safety."
+    },
+    "report_file": "reports/us/P.md"
+  },
+  "HUM": {
+    "date": "2026-12-17T02:07:26.424103",
+    "summary": {
+      "symbol": "HUM",
+      "score": 4.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 51150.8,
+      "roce_latest": 2.43,
+      "roe_latest": 6.73,
+      "debt_to_equity_latest": 0.7,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net income down about 58% from 2022 to 2025",
+        "EBIT margin compressed from 4.27% to 1.69%",
+        "2025 CFO ($921M) below net income; FCF fell to $375M",
+        "Interest coverage fell from 9.9x to 3.5x",
+        "Goodwill and intangibles about 61% of equity; recurring impairments",
+        "Trailing P/E 41.55 on depressed earnings",
+        "Yahoo ratio units inconsistent (fractions shown as %); FCF snapshot conflicts with annual statement"
+      ],
+      "one_line": "Large, growing but margin-compressed insurer with falling returns and cash flow; the valuation depends on an earnings recovery not yet visible in the reported numbers."
+    },
+    "report_file": "reports/us/HUM.md"
   }
 }
