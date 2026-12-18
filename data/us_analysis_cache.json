@@ -1551,5 +1551,57 @@
       "one_line": "Large, growing but margin-compressed insurer with falling returns and cash flow; the valuation depends on an earnings recovery not yet visible in the reported numbers."
     },
     "report_file": "reports/us/HUM.md"
+  },
+  "CRWD": {
+    "date": "2026-12-18T01:20:18.647980",
+    "summary": {
+      "symbol": "CRWD",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 6,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 248476.8,
+      "roce_latest": -1.47,
+      "roe_latest": -3.67,
+      "debt_to_equity_latest": 0.19,
+      "pledge_pct": null,
+      "red_flags": [
+        "GAAP operating margin widened to -6.1% in FY26 (from -0.6% in FY24)",
+        "SBC at 22.8% of revenue; FCF minus SBC only about $145M",
+        "Share count up about 13.7% over three years",
+        "Revenue growth decelerating (36.3% to 29.4% to 21.7%)",
+        "Extreme valuation: about 51.6x sales, forward P/E 145x",
+        "Yahoo key-ratio block inconsistent with annual statements (P/E, ROE, growth, FCF, D/E, P/B)",
+        "Ownership percentages appear mis-scaled and are unverifiable"
+      ],
+      "one_line": "Fast-growing, cash-rich, low-leverage cybersecurity platform with strong FCF largely driven by SBC, widening GAAP losses and a stretched valuation."
+    },
+    "report_file": "reports/us/CRWD.md"
+  },
+  "EXPD": {
+    "date": "2026-12-18T01:21:30.342522",
+    "summary": {
+      "symbol": "EXPD",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 11,
+      "market_cap_cr": 25740.8,
+      "roce_latest": 16.56,
+      "roe_latest": 34.4,
+      "debt_to_equity_latest": 0.24,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating margin down three straight years (10.69% to 9.51%)",
+        "2025 opex +22.8% vs gross profit +6.0%",
+        "Net income flat in 2025 (+0.03%)",
+        "CFO below net income in 2024",
+        "Yahoo trailing ratios inconsistent with statements (P/E, ROE, FCF, current ratio)",
+        "Rich valuation vs flat earnings",
+        "Only 4 years of data; interest expense not reported 2024-25"
+      ],
+      "one_line": "High-return, net-cash, shareholder-friendly forwarder with strong FCF, but flat earnings, eroding margins and a rich valuation limit the margin of safety."
+    },
+    "report_file": "reports/us/EXPD.md"
   }
 }

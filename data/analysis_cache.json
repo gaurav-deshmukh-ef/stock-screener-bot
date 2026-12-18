@@ -1910,5 +1910,138 @@
       "one_line": "Deep discount to book (0.28x) and low leverage, but weak ROE/ROCE, persistent negative FCF and other-income-driven earnings limit quality."
     },
     "report_file": "reports/DVL.md"
+  },
+  "APARINDS": {
+    "date": "2026-12-18T01:12:58.073351",
+    "summary": {
+      "symbol": "APARINDS",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 64873,
+      "roce_latest": 31.8,
+      "roe_latest": 20.3,
+      "debt_to_equity_latest": 0.18,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "Promoter holding down from 60.64% (FY23) to 55.42% (Sep-26)",
+        "CFO below net profit in 5 of 10 years incl. FY26; FY24 CFO negative",
+        "Cash conversion cycle worsened from -5 to 30 days (FY23-FY26)",
+        "Thin OPM (8-10%)",
+        "Rich valuation: P/E 46.3, P/BV ~7.6",
+        "Unexplained jump in reserves between Mar-26 and Sep-26"
+      ],
+      "one_line": "High-quality, low-debt compounder with 29% sales CAGR and 30%+ ROCE, but thin margins, weaker cash conversion, falling promoter stake and a rich valuation warrant a long-term, valuation-disciplined approach."
+    },
+    "report_file": "reports/APARINDS.md"
+  },
+  "IPCALAB": {
+    "date": "2026-12-18T01:14:09.688406",
+    "summary": {
+      "symbol": "IPCALAB",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 47795,
+      "roce_latest": 17.0,
+      "roe_latest": 15.7,
+      "debt_to_equity_latest": 0.09,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not available - verify",
+        "Cash conversion cycle worsened to 308 days (inventory days 353)",
+        "Negative other income of Rs 114 Cr in FY25",
+        "Unexplained FY24 balance-sheet step-up (total assets 8,623 to 11,097 Cr)",
+        "Net profit 5-yr CAGR only 0.7% off FY21 peak",
+        "CFO below net profit in FY20, FY21, FY22, FY26",
+        "Promoter holding fell 1.58 pp in FY25"
+      ],
+      "one_line": "Low-debt pharma compounder with recovering margins and returns and positive FCF, offset by a stretched cash cycle, cyclical earnings, rich valuation and unverified pledge data."
+    },
+    "report_file": "reports/IPCALAB.md"
+  },
+  "BAJFINANCE": {
+    "date": "2026-12-18T01:15:55.669457",
+    "summary": {
+      "symbol": "BAJFINANCE",
+      "score": 8,
+      "suitable_for": "Long-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 680565,
+      "roce_latest": 10.9,
+      "roe_latest": 18.2,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in all 10 years (structural for lender, funding-dependent)",
+        "Revenue and profit growth decelerating (profit +26% FY24 to +15% FY26)",
+        "Opex/revenue rising (29.3% FY24 to 31.7% FY26) and revenue yield on assets compressing",
+        "Borrowings about 3.8x net worth in FY26 (about 4.1x at Sep 2026)",
+        "Other income negative in FY26 (-263 Cr), unexplained in data",
+        "Rich valuation: P/E 31.1x, P/BV about 5.4x",
+        "FII holding down to 19.78% from 21.33%",
+        "Promoter pledge and asset-quality data not provided"
+      ],
+      "one_line": "High-quality scaled lending compounder (about 31% 10-yr profit CAGR, ROE about 18%) but priced at about 5.4x book with decelerating growth and unverified asset-quality and pledge data."
+    },
+    "report_file": "reports/BAJFINANCE.md"
+  },
+  "ARROWGREEN": {
+    "date": "2026-12-18T01:17:01.102836",
+    "summary": {
+      "symbol": "ARROWGREEN",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 1090,
+      "roce_latest": 29.6,
+      "roe_latest": 21.7,
+      "debt_to_equity_latest": 0.01,
+      "pledge_pct": null,
+      "red_flags": [
+        "Highly volatile revenue and profit history (losses in FY19, FY20, FY22)",
+        "Revenue fell 18% in FY26 after +64% in FY25",
+        "Cash conversion cycle worsened to 141 days in FY26",
+        "CFO below net profit in most years",
+        "Negligible FII/DII holding",
+        "Promoter stake cut by about 3.8 pts in FY25",
+        "Investments rose to \u20b9129 Cr (about 42% of assets) by Sep-26",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Debt-free, high-margin and high-ROCE small-cap with a strong recent recovery, but erratic earnings history, heavy working capital and unverified pledge status limit conviction to a medium-term view."
+    },
+    "report_file": "reports/ARROWGREEN.md"
+  },
+  "WEWORK": {
+    "date": "2026-12-18T01:18:18.615918",
+    "summary": {
+      "symbol": "WEWORK",
+      "score": 5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 9601,
+      "roce_latest": 12.7,
+      "roe_latest": 29.8,
+      "debt_to_equity_latest": 16.5,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY25-26 net profit driven by tax credits (FY25 PBT -157 Cr vs PAT +128 Cr)",
+        "Net profit fell 41% in FY26 despite 25% revenue growth",
+        "Debt/Equity ~16-19x and interest coverage ~1.1x",
+        "ROCE below 15% and declining (21% to 13%)",
+        "P/E 93.7x and P/BV ~28x",
+        "FII holding down 20.37% to 17.44% and promoter holding down 49.42% to 48.20%",
+        "Negative net worth until FY24, so historical ROE/ROCE unreliable",
+        "Promoter pledge data not provided"
+      ],
+      "one_line": "Strong operating margins and cash flow, but extreme leverage, ~1.1x interest cover, tax-aided profits and a 93.7x P/E limit the margin of safety."
+    },
+    "report_file": "reports/WEWORK.md"
   }
 }
