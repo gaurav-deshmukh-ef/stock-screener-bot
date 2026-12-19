@@ -2043,5 +2043,31 @@
       "one_line": "Strong operating margins and cash flow, but extreme leverage, ~1.1x interest cover, tax-aided profits and a 93.7x P/E limit the margin of safety."
     },
     "report_file": "reports/WEWORK.md"
+  },
+  "KPIL": {
+    "date": "2026-12-19T01:01:28.604001",
+    "summary": {
+      "symbol": "KPIL",
+      "score": 7,
+      "suitable_for": "Long-term",
+      "checklist_passed": 11,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 22899,
+      "roce_latest": 18.3,
+      "roe_latest": 13.7,
+      "debt_to_equity_latest": 0.35,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter holding fell from 59.45% (FY17) to 33.58% (Sep 2026)",
+        "Promoter pledge data not available - unverified",
+        "OPM compressed from ~13% to ~9% (8.2% TTM)",
+        "ROE below 15% (13.3% FY26)",
+        "Interest coverage at or below ~2.8x in FY17-FY25",
+        "Earnings volatility with three down years in ten",
+        "Heavy reliance on payables and advances (CCC -94 days)"
+      ],
+      "one_line": "Fast-growing, cash-generative, deleveraging EPC player with 18% ROCE, held back by ~9% margins, sub-15% ROE and a sharply reduced, pledge-unverified promoter stake."
+    },
+    "report_file": "reports/KPIL.md"
   }
 }

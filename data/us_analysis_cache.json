@@ -1603,5 +1603,56 @@
       "one_line": "High-return, net-cash, shareholder-friendly forwarder with strong FCF, but flat earnings, eroding margins and a rich valuation limit the margin of safety."
     },
     "report_file": "reports/us/EXPD.md"
+  },
+  "AME": {
+    "date": "2026-12-19T01:02:52.402238",
+    "summary": {
+      "symbol": "AME",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 55036.3,
+      "roce_latest": 9.21,
+      "roe_latest": 13.93,
+      "debt_to_equity_latest": 0.22,
+      "pledge_pct": null,
+      "red_flags": [
+        "Goodwill and intangibles about 70% of total assets; negative tangible book value",
+        "Thin current ratio (1.06 in FY2025); current debt up to $1.21B",
+        "Premium valuation (trailing P/E 33.85, EV/EBITDA 23.49)",
+        "Revenue CAGR 6.4%, below the 10% threshold",
+        "Yahoo ratios (D/E, current ratio, P/E, P/B, FCF, revenue growth) do not reconcile with annual statements",
+        "Only 4 years of history available"
+      ],
+      "one_line": "High-margin, cash-rich, low-leverage compounder with moderate growth and a premium valuation; suited to long-term accumulation."
+    },
+    "report_file": "reports/us/AME.md"
+  },
+  "CMG": {
+    "date": "2026-12-19T01:04:01.120433",
+    "summary": {
+      "symbol": "CMG",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 45197.6,
+      "roce_latest": 17.07,
+      "roe_latest": 54.26,
+      "debt_to_equity_latest": 1.79,
+      "pledge_pct": null,
+      "red_flags": [
+        "FY25 buybacks ($2.43B) far exceeded FCF ($1.45B); equity down 22.6%",
+        "ROE inflated by shrinking equity",
+        "Revenue growth slowed to 5.4% and net income flat (+0.1%) in FY25",
+        "Current ratio declined to 1.23 (Yahoo trailing 0.81)",
+        "Lease-driven debt/equity of 1.79x (Yahoo trailing 2.28x)",
+        "Premium valuation: P/E 33.4, EV/EBITDA 22.1",
+        "Data inconsistencies in Yahoo summary ratios and holding percentages"
+      ],
+      "one_line": "Highly profitable, cash-generative business with improving ROA, but FY25 growth stalled, buybacks outran FCF and the valuation is premium."
+    },
+    "report_file": "reports/us/CMG.md"
   }
 }
