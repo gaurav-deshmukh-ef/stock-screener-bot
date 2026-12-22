@@ -2069,5 +2069,163 @@
       "one_line": "Fast-growing, cash-generative, deleveraging EPC player with 18% ROCE, held back by ~9% margins, sub-15% ROE and a sharply reduced, pledge-unverified promoter stake."
     },
     "report_file": "reports/KPIL.md"
+  },
+  "GLAXO": {
+    "date": "2026-12-22T03:01:11.366967",
+    "summary": {
+      "symbol": "GLAXO",
+      "score": 7.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 10,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 46954,
+      "roce_latest": 61.4,
+      "roe_latest": 45.6,
+      "debt_to_equity_latest": 0.02,
+      "pledge_pct": null,
+      "red_flags": [
+        "Volatile other income distorting PAT (FY20 -262 Cr, FY22 +1,401 Cr)",
+        "CFO below net profit in 6 of 10 years, including FY26",
+        "5-yr revenue CAGR only ~5.5%",
+        "Premium valuation: P/E 41.4x, P/BV ~25x",
+        "Promoter pledge data not available",
+        "Heavy payout reducing reserves (Mar-26 2,098 Cr to Sep-26 1,712 Cr)"
+      ],
+      "one_line": "Debt-free, high-ROCE (~61%) pharma franchise with 34% OPM, but low historical revenue growth, uneven cash conversion and a premium valuation cap the margin of safety."
+    },
+    "report_file": "reports/GLAXO.md"
+  },
+  "ABCAPITAL": {
+    "date": "2026-12-22T03:02:39.749751",
+    "summary": {
+      "symbol": "ABCAPITAL",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 9,
+      "market_cap_cr": 111225,
+      "roce_latest": 8.72,
+      "roe_latest": 12.0,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in 8 of last 10 years (FY26: -36,544 Cr)",
+        "Borrowings about 5.2x net worth (FY26); borrowings up 3.2x since FY20",
+        "Interest coverage only about 1.45x",
+        "ROE about 12% and ROCE 8.72%, below 15% thresholds",
+        "Financing margin compressed from 18% (FY23) to 11% (FY26)",
+        "Equity dilution in 2026 (equity capital and reserves jump)",
+        "Promoter pledge data not available",
+        "No dividends in any year"
+      ],
+      "one_line": "High-growth group-backed financial platform with strong revenue compounding, but low returns, thin interest coverage, high leverage, negative operating cash flow and a rich 2.6x P/BV limit the margin of safety."
+    },
+    "report_file": "reports/ABCAPITAL.md"
+  },
+  "EMKAY": {
+    "date": "2026-12-22T03:03:54.054119",
+    "summary": {
+      "symbol": "EMKAY",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 721,
+      "roce_latest": 8.01,
+      "roe_latest": 4.52,
+      "debt_to_equity_latest": 0.29,
+      "pledge_pct": null,
+      "red_flags": [
+        "10-yr cumulative CFO Rs 26 Cr vs net profit Rs 200 Cr; CFO negative in 5 of 10 years",
+        "FY26 CFO -Rs 72 Cr and FCF -Rs 80 Cr",
+        "Very high debtor days (95-218)",
+        "Borrowings up from Rs 10 Cr (FY20) to Rs 179 Cr (Sep-26); FY26 interest coverage 2.6x",
+        "FY26 net profit down ~74%; ROE 4.5%, ROCE 8%",
+        "Asset turnover declining as balance sheet outgrows equity",
+        "Promoter pledge data not available - unverified",
+        "Negligible institutional (FII/DII) ownership",
+        "Equity dilution (capital 25 to 28 Cr) and TTM growth data inconsistency"
+      ],
+      "one_line": "Cyclical small-cap broker with high growth and low debt but weak ROE/ROCE, poor cash conversion and unverified pledge status; medium-term tactical only."
+    },
+    "report_file": "reports/EMKAY.md"
+  },
+  "SKMEGGPROD": {
+    "date": "2026-12-22T03:05:03.590669",
+    "summary": {
+      "symbol": "SKMEGGPROD",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 1243,
+      "roce_latest": 30.7,
+      "roe_latest": 29.7,
+      "debt_to_equity_latest": 0.35,
+      "pledge_pct": null,
+      "red_flags": [
+        "Highly cyclical earnings (FY18-FY20 profit of only Rs 1-5 Cr)",
+        "FY26 CFO only about 51% of net profit",
+        "High inventory days (99) and cash conversion cycle of 102 days",
+        "Promoter pledge data not available - verify",
+        "Negligible FII/DII holding",
+        "TTM depreciation inconsistent with annual figure",
+        "Valuation on near-peak earnings"
+      ],
+      "one_line": "Low-debt, high-ROCE egg-products exporter with cyclical, peak-like earnings and heavy working capital; suitable only for medium-term exposure pending verification of promoter pledge."
+    },
+    "report_file": "reports/SKMEGGPROD.md"
+  },
+  "JAYAGROGN": {
+    "date": "2026-12-22T03:06:07.872978",
+    "summary": {
+      "symbol": "JAYAGROGN",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 699,
+      "roce_latest": 11.6,
+      "roe_latest": 8.53,
+      "debt_to_equity_latest": 0.71,
+      "pledge_pct": null,
+      "red_flags": [
+        "Borrowings jumped from Rs 131 Cr (Mar-26) to Rs 459 Cr (Sep-26)",
+        "Thin OPM of about 4-5% and FY20 operating loss",
+        "ROE declined from 19.7% (FY22) to about 8-10%",
+        "CFO below net profit in 6 of last 10 years",
+        "Working capital days rose from 2 (FY15) to 47 (FY26)",
+        "Negligible FII/DII holding (about 0.06%)",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Low-margin castor derivatives processor near book value with flat profits, falling ROE/ROCE, erratic cash conversion and a recent debt-funded working-capital build; pledge status unverified."
+    },
+    "report_file": "reports/JAYAGROGN.md"
+  },
+  "PARADEEP": {
+    "date": "2026-12-22T03:07:11.853410",
+    "summary": {
+      "symbol": "PARADEEP",
+      "score": 5.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 15433,
+      "roce_latest": 15.4,
+      "roe_latest": 14.7,
+      "debt_to_equity_latest": 1.38,
+      "pledge_pct": null,
+      "red_flags": [
+        "Negative FY26 CFO (-1,012 Cr) and FCF (-1,878 Cr) despite record profit",
+        "Borrowings rose to 9,879 Cr by Sep-2026 from 6,906 Cr in Mar-2026",
+        "TTM interest coverage 2.97x; TTM profit down ~15% vs FY26",
+        "Thin and volatile OPM of 6-11%; FY24 profit fell 67%",
+        "FII holding fell from 8.36% to 4.79% in six months",
+        "Equity dilution of about 81% since FY22",
+        "Promoter pledge data not available"
+      ],
+      "one_line": "Strong scale-driven growth at a reasonable 17.8x P/E, but thin margins, negative FY26 operating cash flow and rapidly rising debt make it a cyclical, working-capital-heavy medium-term holding."
+    },
+    "report_file": "reports/PARADEEP.md"
   }
 }
