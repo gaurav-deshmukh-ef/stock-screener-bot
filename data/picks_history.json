@@ -12,7 +12,7 @@
     "rsi": 50.9,
     "macd_bullish": false,
     "last_price": 4245.5,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -101,16 +101,16 @@
     "market": "IN",
     "symbol": "THYROCARE",
     "first_picked": "2026-12-08",
-    "pick_count": 5,
+    "pick_count": 6,
     "name": "Thyrocare Technologies Ltd",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, debt-free, cash-rich diagnostics business with recovering margins, but premium valuation, earnings cyclicality and a rapid promoter stake reduction warrant disciplined long-term accumulation.",
-    "rsi": 52.5,
+    "rsi": 54.1,
     "macd_bullish": false,
-    "last_price": 516.2,
-    "updated_at": "2026-12-22",
+    "last_price": 519.45,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -196,16 +196,16 @@
     "market": "US",
     "symbol": "ABNB",
     "first_picked": "2026-12-08",
-    "pick_count": 13,
+    "pick_count": 14,
     "name": "Airbnb, Inc. (ABNB)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-rich marketplace with strong returns and buybacks, but decelerating growth, falling net income and a rich valuation favour patient long-term accumulation.",
     "rsi": 54.6,
     "macd_bullish": false,
     "last_price": 185.18,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -303,7 +303,7 @@
     "rsi": 43.4,
     "macd_bullish": false,
     "last_price": 180.44,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -398,7 +398,7 @@
     "rsi": 49.4,
     "macd_bullish": false,
     "last_price": 342.01,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -489,16 +489,16 @@
     "market": "US",
     "symbol": "ANET",
     "first_picked": "2026-12-08",
-    "pick_count": 12,
+    "pick_count": 13,
     "name": "Arista Networks, Inc. (ANET)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-rich networking compounder with ~27% revenue CAGR and 43% operating margins, but richly valued with working-capital build-up to monitor.",
     "rsi": 69.7,
     "macd_bullish": true,
     "last_price": 230.67,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -587,16 +587,16 @@
     "market": "US",
     "symbol": "CBOE",
     "first_picked": "2026-12-08",
-    "pick_count": 13,
+    "pick_count": 14,
     "name": "Cboe Global Markets, Inc. (CBOE)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative exchange operator with expanding margins, 21% ROE and low leverage, tempered by goodwill-heavy assets, data inconsistencies and a rich valuation.",
     "rsi": 53.3,
     "macd_bullish": false,
     "last_price": 368.13,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -685,16 +685,16 @@
     "market": "IN",
     "symbol": "POWERINDIA",
     "first_picked": "2026-12-09",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Hitachi Energy India Ltd",
-    "last_picked": "2026-12-17",
+    "last_picked": "2026-12-23",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "Strong growth, margin recovery, 29% ROCE and virtually no debt, but valuation and pledge data are unavailable and margin sustainability is unproven.",
-    "rsi": 56.6,
+    "rsi": 55.6,
     "macd_bullish": false,
-    "last_price": 32000.0,
-    "updated_at": "2026-12-22",
+    "last_price": 31860.0,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -779,16 +779,16 @@
     "market": "IN",
     "symbol": "SJS",
     "first_picked": "2026-12-09",
-    "pick_count": 9,
+    "pick_count": 10,
     "name": "S J S Enterprises Ltd",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 8,
     "suitable_for": "Long-term",
     "one_line": "High-ROCE, near-debt-free compounder with strong cash conversion, but premium valuation, a falling promoter stake with unverified pledge status, and other-income-boosted TTM profit warrant disciplined entry.",
-    "rsi": 55.1,
+    "rsi": 56.7,
     "macd_bullish": true,
-    "last_price": 2163.8,
-    "updated_at": "2026-12-22",
+    "last_price": 2178.9,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -881,10 +881,10 @@
     "score": 7,
     "suitable_for": "Long-term",
     "one_line": "Low-debt, cash-generative specialty rubber and latex compounder with ~22% 5-yr revenue CAGR and ROCE near 20% at ~16x TTM earnings, but cyclical margins, volatile returns and unverified pledge status warrant discipline.",
-    "rsi": 43.8,
+    "rsi": 41.6,
     "macd_bullish": false,
-    "last_price": 488.5,
-    "updated_at": "2026-12-22",
+    "last_price": 480.9,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -983,7 +983,7 @@
     "rsi": 57.8,
     "macd_bullish": false,
     "last_price": 1250.0,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1068,16 +1068,16 @@
     "market": "US",
     "symbol": "CTAS",
     "first_picked": "2026-12-11",
-    "pick_count": 6,
+    "pick_count": 7,
     "name": "Cintas Corporation (CTAS)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 8.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality compounder with 23% operating margins, 38.9% ROE and strong cash conversion, but the 43x P/E leaves little margin of safety.",
     "rsi": 52.1,
     "macd_bullish": false,
     "last_price": 223.06,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1169,7 +1169,7 @@
     "rsi": 40.5,
     "macd_bullish": false,
     "last_price": 218.71,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1255,16 +1255,16 @@
     "market": "US",
     "symbol": "BR",
     "first_picked": "2026-12-12",
-    "pick_count": 8,
+    "pick_count": 9,
     "name": "Broadridge Financial Solutions, Inc. (BR)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-quality, cash-generative compounder with expanding margins and falling leverage, tempered by moderate growth, leverage above 1x, heavy goodwill and a one-off boost to FY26 earnings.",
     "rsi": 57.6,
     "macd_bullish": true,
     "last_price": 192.26,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1362,7 +1362,7 @@
     "rsi": 70.3,
     "macd_bullish": true,
     "last_price": 195.13,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1392,7 +1392,7 @@
     "rsi": 63.9,
     "macd_bullish": true,
     "last_price": 71.76,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1422,7 +1422,7 @@
     "rsi": 60.9,
     "macd_bullish": false,
     "last_price": 719.28,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1452,7 +1452,7 @@
     "rsi": 46.3,
     "macd_bullish": false,
     "last_price": 116.26,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1479,10 +1479,10 @@
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "High-margin, low-debt Mumbai developer with ~28% 5-yr profit CAGR, held back by moderate ROE, weak cash conversion and premium valuation; verify promoter pledge.",
-    "rsi": 47.6,
+    "rsi": 42.5,
     "macd_bullish": false,
-    "last_price": 1840.3,
-    "updated_at": "2026-12-22",
+    "last_price": 1803.0,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Bullish",
       "support": [
@@ -1512,7 +1512,7 @@
     "rsi": 54.6,
     "macd_bullish": true,
     "last_price": 15635.0,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1542,7 +1542,7 @@
     "rsi": 47.6,
     "macd_bullish": true,
     "last_price": 1818.3,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1572,7 +1572,7 @@
     "rsi": 47.0,
     "macd_bullish": true,
     "last_price": 1310.1,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1593,16 +1593,16 @@
     "market": "US",
     "symbol": "CMG",
     "first_picked": "2026-12-19",
-    "pick_count": 2,
+    "pick_count": 3,
     "name": "Chipotle Mexican Grill, Inc. (CMG)",
-    "last_picked": "2026-12-22",
+    "last_picked": "2026-12-23",
     "score": 7.5,
     "suitable_for": "Long-term",
     "one_line": "Highly profitable, cash-generative business with improving ROA, but FY25 growth stalled, buybacks outran FCF and the valuation is premium.",
     "rsi": 47.6,
     "macd_bullish": false,
     "last_price": 36.08,
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
@@ -1629,10 +1629,10 @@
     "score": 7.5,
     "suitable_for": "Medium-term",
     "one_line": "Debt-free, high-ROCE (~61%) pharma franchise with 34% OPM, but low historical revenue growth, uneven cash conversion and a premium valuation cap the margin of safety.",
-    "rsi": 49.8,
+    "rsi": 47.1,
     "macd_bullish": false,
-    "last_price": 2799.5,
-    "updated_at": "2026-12-22",
+    "last_price": 2771.7,
+    "updated_at": "2026-12-23",
     "technical": {
       "trend": "Sideways",
       "support": [
