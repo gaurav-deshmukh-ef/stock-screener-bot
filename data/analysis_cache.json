@@ -2329,5 +2329,88 @@
       "one_line": "Low-debt small-cap polymer maker with improving ROE/ROCE and growth, held back by thin ~10% margins, uneven cash conversion and an unverified pledge status."
     },
     "report_file": "reports/TPLPLASTEH.md"
+  },
+  "THEJO": {
+    "date": "2026-12-25T02:08:44.023264",
+    "summary": {
+      "symbol": "THEJO",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 7,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 2155,
+      "roce_latest": 19.4,
+      "roe_latest": 15.7,
+      "debt_to_equity_latest": 0.12,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO below net profit in FY26 and FCF only Rs 5 Cr",
+        "Cash conversion cycle ~153 days; inventory days 234",
+        "ROCE down from 33% (FY20) to 19% (FY26)",
+        "Asset turnover declining to 1.15x",
+        "OPM stuck at 13-18%, below 20%",
+        "P/E 35x vs ~11% 5-yr profit CAGR",
+        "Promoter pledge data not available",
+        "Negligible FII holding (0.84%)"
+      ],
+      "one_line": "High-growth, low-debt small cap with ~19% ROCE, but heavy working capital, weakening cash conversion and a 35x P/E limit the margin of safety."
+    },
+    "report_file": "reports/THEJO.md"
+  },
+  "UNICHEMLAB": {
+    "date": "2026-12-25T02:10:08.853643",
+    "summary": {
+      "symbol": "UNICHEMLAB",
+      "score": 4,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 3629,
+      "roce_latest": 4.13,
+      "roe_latest": 9.3,
+      "debt_to_equity_latest": 0.18,
+      "pledge_pct": null,
+      "red_flags": [
+        "Promoter pledge data not provided - unverified",
+        "Other income ~89% of FY26 PBT (78% of TTM PBT); core earnings weak",
+        "Cumulative CFO FY17-FY26 about -653 Cr and FCF about -1,971 Cr",
+        "CFO 4 Cr vs net profit 253 Cr in FY26",
+        "Cash conversion cycle 358 days; inventory days 349",
+        "ROCE 4% and ROE below cost of capital for most of the decade",
+        "FY18 profit driven by one-off other income of 2,735 Cr",
+        "Borrowings rose from 119 Cr (FY21) to 500 Cr (FY26) with no operating cash generation",
+        "Screener headline P/E 30.5 and ROE 3.17% inconsistent with TTM EPS 48.14"
+      ],
+      "one_line": "Debt-light and recovering operationally, but a decade of negative cash flow, ~4% ROCE and other-income-driven profits make it a medium-term watch-list turnaround, not a quality compounder."
+    },
+    "report_file": "reports/UNICHEMLAB.md"
+  },
+  "AEQUS": {
+    "date": "2026-12-25T02:11:11.883261",
+    "summary": {
+      "symbol": "AEQUS",
+      "score": 3,
+      "suitable_for": "Avoid",
+      "checklist_passed": 3,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": 15768,
+      "roce_latest": 1.69,
+      "roe_latest": -9.96,
+      "debt_to_equity_latest": 0.6,
+      "pledge_pct": null,
+      "red_flags": [
+        "Net losses in every reported period; TTM loss Rs 202 Cr",
+        "Interest coverage below 1x (TTM -0.52x)",
+        "Cumulative FCF about -Rs 915 Cr over FY22-FY26",
+        "Cash conversion cycle worsened to 290 days; inventory days 450",
+        "OPM compressed from 13% (FY24) to 4.1% TTM",
+        "P/BV about 11.3x against negative ROE and 1.69% ROCE",
+        "Borrowings rising again (Rs 701 Cr to Rs 836 Cr, Sep 2026)",
+        "Promoter pledge data not provided",
+        "Volatile other income and erratic tax rates"
+      ],
+      "one_line": "Fast-growing but loss-making and cash-consuming precision manufacturer; 11.3x P/BV is unsupported by 1.69% ROCE and negative earnings."
+    },
+    "report_file": "reports/AEQUS.md"
   }
 }
