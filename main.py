@@ -205,8 +205,10 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
     for key in market_keys:
         entry = picks_history[key]
         sym = entry["symbol"]
+        force = os.getenv("FORCE_REANALYSE", "false").lower() == "true"
         already_done = (
-            entry.get("technical_date") == today
+            not force
+            and entry.get("technical_date") == today
             and entry.get("swing_date") == today
             and entry.get("long_date") == today
         )

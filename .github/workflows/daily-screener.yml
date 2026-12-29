@@ -4,7 +4,12 @@ on:
   schedule:
     # 22:00 UTC = 3:30 AM IST next day — after NYSE close (21:00 UTC) and before NSE open (03:45 UTC)
     - cron: "0 22 * * 1-5"
-  workflow_dispatch: {}        # "Run workflow" button for manual runs
+  workflow_dispatch:
+    inputs:
+      force_reanalyse:
+        description: "Force re-run all analyses even if done today (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write              # lets the job commit reports + cache back to the repo
@@ -29,6 +34,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          FORCE_REANALYSE: ${{ github.event.inputs.force_reanalyse || 'false' }}
           ENABLE_US_MARKET: "true"
           MIN_SCORE: "7"
           MIN_CHECKLIST: "10"
