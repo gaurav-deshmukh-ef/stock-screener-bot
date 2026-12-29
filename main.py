@@ -38,7 +38,7 @@ PICKS_FILE    = ROOT / "data" / "picks_history.json"
 MODEL_NAME     = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 TECH_CACHE_DAYS  = 31  # days between Claude technical-analysis refreshes per stock
 LONG_CACHE_DAYS  = 31  # days between Claude long-analysis refreshes per stock
-SWING_CACHE_DAYS = 1   # SWING signals refreshed daily
+SWING_CACHE_DAYS = 14  # SWING signals refreshed every 2 weeks
 
 
 def load_cache(path: Path | None = None) -> dict:
@@ -205,6 +205,14 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
     for key in market_keys:
         entry = picks_history[key]
         sym = entry["symbol"]
+        already_done = (
+            entry.get("technical_date") == today
+            and entry.get("swing_date") == today
+            and entry.get("long_date") == today
+        )
+        if already_done:
+            print(f"  {sym}: all analyses done today, skipping")
+            continue
         try:
             tech = compute_technicals(f"{sym}{suffix}")
             ohlcv_text = ""
@@ -232,49 +240,48 @@ def update_picks_history(picks_history: dict, results: list, market: str, today:
                     except Exception as te:
                         print(f"    {sym}: technical analysis failed: {te}")
 
-            # ── Decision engine (disabled during paper-trade phase) ───────────
-            # Uncomment the block below to re-enable LONG/SWING Claude calls.
-            # from analyst import analyse_long, analyse_swing
-            # tech_summary = json.dumps(entry.get("technical", {}))
-            # rsi_val   = entry.get("rsi")
-            # macd_val  = entry.get("macd_bullish", False)
-            # price_val = entry.get("last_price")
-            # name_val  = entry.get("name", sym)
-            # report_file = (REPORT_DIR / "us" / f"{sym}.md") if market == "US" else (REPORT_DIR / f"{sym}.md")
-            # fund_report = report_file.read_text(encoding="utf-8") if report_file.exists() else ""
-            #
-            # # SWING — daily
-            # swing_date = entry.get("swing_date")
-            # swing_stale = swing_date is None or (
-            #     date.today() - date.fromisoformat(swing_date)
-            # ).days >= SWING_CACHE_DAYS
-            # if swing_stale:
-            #     try:
-            #         sw = analyse_swing(sym, name_val, market, ohlcv_text, tech_summary,
-            #                            price_val, rsi_val, macd_val)
-            #         if sw:
-            #             entry["swing"] = sw
-            #             entry["swing_date"] = today
-            #             print(f"    {sym}: SWING={sw.get('recommendation')} ({sw.get('score')})")
-            #     except Exception as e:
-            #         print(f"    {sym}: swing analysis failed: {e}")
-            #
-            # # LONG — monthly
-            # long_date = entry.get("long_date")
-            # long_stale = long_date is None or (
-            #     date.today() - date.fromisoformat(long_date)
-            # ).days >= LONG_CACHE_DAYS
-            # if long_stale:
-            #     print(f"    {sym}: running LONG analysis…")
-            #     try:
-            #         lg = analyse_long(sym, name_val, market, fund_report, tech_summary,
-            #                           price_val, rsi_val, macd_val)
-            #         if lg:
-            #             entry["long"] = lg
-            #             entry["long_date"] = today
-            #             print(f"    {sym}: LONG={lg.get('recommendation')} ({lg.get('score')})")
-            #     except Exception as e:
-            #         print(f"    {sym}: long analysis failed: {e}")
+            # ── Decision engine ───────────────────────────────────────────────
+            from analyst import analyse_long, analyse_swing
+            tech_summary = json.dumps(entry.get("technical", {}))
+            rsi_val   = entry.get("rsi")
+            macd_val  = entry.get("macd_bullish", False)
+            price_val = entry.get("last_price")
+            name_val  = entry.get("name", sym)
+            report_file = (REPORT_DIR / "us" / f"{sym}.md") if market == "US" else (REPORT_DIR / f"{sym}.md")
+            fund_report = report_file.read_text(encoding="utf-8") if report_file.exists() else ""
+
+            # SWING — daily
+            swing_date = entry.get("swing_date")
+            swing_stale = swing_date is None or (
+                date.today() - date.fromisoformat(swing_date)
+            ).days >= SWING_CACHE_DAYS
+            if swing_stale:
+                try:
+                    sw = analyse_swing(sym, name_val, market, ohlcv_text, tech_summary,
+                                       price_val, rsi_val, macd_val)
+                    if sw:
+                        entry["swing"] = sw
+                        entry["swing_date"] = today
+                        print(f"    {sym}: SWING={sw.get('recommendation')} ({sw.get('score')})")
+                except Exception as e:
+                    print(f"    {sym}: swing analysis failed: {e}")
+
+            # LONG — monthly
+            long_date = entry.get("long_date")
+            long_stale = long_date is None or (
+                date.today() - date.fromisoformat(long_date)
+            ).days >= LONG_CACHE_DAYS
+            if long_stale:
+                print(f"    {sym}: running LONG analysis…")
+                try:
+                    lg = analyse_long(sym, name_val, market, fund_report, tech_summary,
+                                      price_val, rsi_val, macd_val)
+                    if lg:
+                        entry["long"] = lg
+                        entry["long_date"] = today
+                        print(f"    {sym}: LONG={lg.get('recommendation')} ({lg.get('score')})")
+                except Exception as e:
+                    print(f"    {sym}: long analysis failed: {e}")
 
         except Exception as e:
             print(f"  Technicals refresh failed for {sym}: {e}")
