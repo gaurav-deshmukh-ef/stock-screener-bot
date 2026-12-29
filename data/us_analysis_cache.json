@@ -1654,5 +1654,34 @@
       "one_line": "Highly profitable, cash-generative business with improving ROA, but FY25 growth stalled, buybacks outran FCF and the valuation is premium."
     },
     "report_file": "reports/us/CMG.md"
+  },
+  "CCL": {
+    "date": "2026-12-29T04:12:08.071121",
+    "summary": {
+      "symbol": "CCL",
+      "score": 6,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 9,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 39943.2,
+      "roce_latest": 5.34,
+      "roe_latest": 22.47,
+      "debt_to_equity_latest": 2.28,
+      "pledge_pct": null,
+      "red_flags": [
+        "High leverage: D/E 2.28x, net debt $24.7B",
+        "Current ratio 0.32, working capital -$8.9B",
+        "Interest coverage only 3.3x",
+        "Beta 2.43, cyclical discretionary exposure",
+        "Revenue growth decelerating to 6.4%",
+        "ROE flattered by depleted equity base",
+        "Recurring unusual charges ($409M in FY25)",
+        "Near-zero effective tax rate (about 0.4%)",
+        "Share dilution of about 19% since FY22",
+        "Yahoo ratio fields inconsistent in scale and period"
+      ],
+      "one_line": "Strong post-COVID earnings and deleveraging recovery, but high leverage, thin liquidity and cyclicality limit quality; medium-term holding only."
+    },
+    "report_file": "reports/us/CCL.md"
   }
 }

@@ -2412,5 +2412,85 @@
       "one_line": "Fast-growing but loss-making and cash-consuming precision manufacturer; 11.3x P/BV is unsupported by 1.69% ROCE and negative earnings."
     },
     "report_file": "reports/AEQUS.md"
+  },
+  "STYLAMIND": {
+    "date": "2026-12-29T04:08:24.392781",
+    "summary": {
+      "symbol": "STYLAMIND",
+      "score": 7.5,
+      "suitable_for": "Long-term",
+      "checklist_passed": 8,
+      "checklist_total_applicable": 13,
+      "market_cap_cr": 5491,
+      "roce_latest": 26.6,
+      "roe_latest": 20.2,
+      "debt_to_equity_latest": 0.05,
+      "pledge_pct": null,
+      "red_flags": [
+        "CFO below net profit in 6 of last 10 years",
+        "Cash conversion cycle worsened from 106 to 150 days (FY21-FY26)",
+        "Free cash flow about zero in FY25-FY26 due to heavy capex",
+        "Other liabilities rising sharply (85 to 186 Cr, FY25 to Sep-26)",
+        "Promoter pledge data unavailable - must be verified",
+        "Low FII holding (2.6%)",
+        "FY15-FY18 standalone vs later consolidated data reduces comparability",
+        "Premium valuation (P/E 31.4x, P/BV ~6.1x)"
+      ],
+      "one_line": "High-ROCE, near debt-free growth compounder, but weak cash conversion, zero FCF during capex and a premium valuation temper the score."
+    },
+    "report_file": "reports/STYLAMIND.md"
+  },
+  "NUVAMA": {
+    "date": "2026-12-29T04:09:46.891905",
+    "summary": {
+      "symbol": "NUVAMA",
+      "score": 6.5,
+      "suitable_for": "Medium-term",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 8,
+      "market_cap_cr": 32915,
+      "roce_latest": 17.5,
+      "roe_latest": 27.4,
+      "debt_to_equity_latest": null,
+      "pledge_pct": null,
+      "red_flags": [
+        "Operating cash flow negative in 9 of last 10 years (FY26: -3,014 Cr)",
+        "Borrowings rising fast; borrowings/net worth about 2.9x (Sep-26, derived)",
+        "Interest coverage thin at about 2.4x",
+        "FY21 loss and FY22 profit driven by large non-operating other income swings",
+        "Profit growth slowed to +6% and revenue growth to +11% in FY26",
+        "Promoter holding declining (55.81% to 53.40%); pledge data not available",
+        "Rich valuation: P/E 29.1, P/BV about 7.2"
+      ],
+      "one_line": "High-ROE, fast-growing wealth and capital-markets franchise, but negative operating cash flow, rising leverage, slowing growth and a rich valuation limit the score."
+    },
+    "report_file": "reports/NUVAMA.md"
+  },
+  "LAGNAM": {
+    "date": "2026-12-29T04:10:44.504851",
+    "summary": {
+      "symbol": "LAGNAM",
+      "score": 4,
+      "suitable_for": "Avoid",
+      "checklist_passed": 5,
+      "checklist_total_applicable": 12,
+      "market_cap_cr": null,
+      "roce_latest": 10,
+      "roe_latest": 10.3,
+      "debt_to_equity_latest": 2.63,
+      "pledge_pct": null,
+      "red_flags": [
+        "Debt/Equity 2.63 (FY26); above 2.5x for 3 straight years",
+        "Interest coverage 1.6x; interest consumes ~46% of operating profit",
+        "ROCE/ROE stuck near 10%; OPM only 11%",
+        "Net profit flat over last 4 years despite sales growth",
+        "Cash conversion cycle 123 days; inventory 98 days",
+        "Borrowings rose to Rs 407 Cr and CWIP to Rs 35 Cr by Sep 2026",
+        "No FII/DII holding",
+        "Promoter pledge data not provided - verify"
+      ],
+      "one_line": "Debt-funded 11x sales scale-up with ~10% ROCE/ROE, 1.6x interest cover and flat profits; valuation and pledge data unavailable, so avoid until leverage and returns improve."
+    },
+    "report_file": "reports/LAGNAM.md"
   }
 }
